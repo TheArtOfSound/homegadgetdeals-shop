@@ -1,0 +1,49 @@
+import { execFileSync } from "node:child_process";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const [outputDirectory] = process.argv.slice(2);
+if (!outputDirectory) {
+  throw new Error("Usage: node build-pages.mjs <output-directory>");
+}
+
+const sourceDirectory = fileURLToPath(new URL(".", import.meta.url));
+const git = (...args) => execFileSync("git", args, {
+  cwd: sourceDirectory,
+  encoding: "utf8"
+}).trim();
+const commit = git("rev-parse", "HEAD");
+const modified = git("status", "--porcelain", "--", "index.html", "pages-release.mjs", "build-pages.mjs", "art");
+const version = modified ? `${commit}-dirty` : commit;
+
+const [template, catalog] = await Promise.all([
+  readFile(new URL("./pages-release.mjs", import.meta.url), "utf8"),
+  readFile(new URL("./index.html", import.meta.url), "utf8")
+]);
+const editorialAssets = Object.fromEntries(await Promise.all([
+  ["house-arrival-v1.jpg", "image/jpeg"],
+  ["house-arrival-small-v1.jpg", "image/jpeg"],
+  ["fonts/dm-sans-latin-v17.woff2", "font/woff2"],
+  ["fonts/instrument-serif-latin-v5.woff2", "font/woff2"]
+].map(async ([name, mediaType]) => {
+  const bytes = await readFile(new URL("./art/" + name, import.meta.url));
+  return ["/art/" + name, { mediaType, base64: bytes.toString("base64") }];
+})));
+
+let worker = template;
+for (const [marker, content] of [
+  ['"__HGD_CATALOG_HTML__"', catalog],
+  ['"__HGD_EDITORIAL_ASSETS__"', editorialAssets],
+  ['"__HGD_RELEASE_SHA__"', version]
+]) {
+  if (worker.split(marker).length !== 2) {
+    throw new Error(`Expected one template marker ${marker}`);
+  }
+  worker = worker.replace(marker, () => JSON.stringify(content));
+}
+
+const destination = resolve(outputDirectory);
+await mkdir(destination, { recursive: true });
+await writeFile(resolve(destination, "_worker.js"), worker);
+console.log(`Built Cloudflare Pages worker for ${version}`);
