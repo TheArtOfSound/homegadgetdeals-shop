@@ -76,7 +76,7 @@ const styles = `
   .hero { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); padding: clamp(2.75rem, 7vw, 7rem) 0; }
   .kicker { font-size: .73rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--soft-ink); }
   h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.03; }
-  h1 { margin-block: .8rem 1.1rem; font-size: clamp(3.15rem, 5.45vw, 6.6rem); letter-spacing: -.065em; max-width: 11ch; }
+  h1 { margin-bottom: 1.1rem; font-size: clamp(3.15rem, 5.45vw, 6.6rem); letter-spacing: -.065em; max-width: 11ch; }
   h1 em { color: var(--accent); font-weight: 400; }
   h2 { font-size: clamp(2.6rem, 5vw, 5rem); letter-spacing: -.055em; }
   h3 { font-size: clamp(1.85rem, 2.6vw, 3rem); letter-spacing: -.035em; }
@@ -111,10 +111,11 @@ const styles = `
     .nav { gap: .6rem; }
     .nav .shop-link { padding-inline: .6rem; }
     .top-inner { min-height: 62px; }
+    .footer .wrap { flex-direction: column; gap: .45rem; }
     h1 { font-size: clamp(3.1rem, 10vw, 4.6rem); }
   }
   @media (max-width: 370px) {
-    .brand { max-width: 10ch; }
+    .brand { font-size: 1.06rem; }
   }
   @media (prefers-reduced-motion: reduce) {
     .enter svg, .shop-link svg, .note a svg { transition: none; }
@@ -169,7 +170,6 @@ function layout(content, { missing = false } = {}) {
 const home = layout(`<main id="main" class="wrap">
   <section class="hero" id="discover" aria-labelledby="home-title">
     <div>
-      <p class="kicker">Home Gadget Deals</p>
       <h1 id="home-title">Small things for <em>everyday rooms.</em></h1>
       <p class="lede">Ideas for lighting, kitchen routines, and daily upkeep. Explore The Everyday House to see how the collection fits into the rooms you use.</p>
       <a class="enter" href="${shop}/">Explore The Everyday House ${arrow}</a>
