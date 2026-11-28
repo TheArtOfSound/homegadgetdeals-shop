@@ -1,8 +1,12 @@
 const release = "__HGD_MAIN_RELEASE__";
-const artwork = "__HGD_MAIN_ARTWORK__";
+const arrivalLarge = "__HGD_MAIN_ARRIVAL_LARGE__";
+const arrivalSmall = "__HGD_MAIN_ARRIVAL_SMALL__";
 const brand = "https://homegadgetdeals.com";
 const shop = "https://shop.homegadgetdeals.com";
-const artPath = "/material-studies/still-life.jpg";
+const arrivalLargePath = "/material-studies/house-arrival.jpg";
+const arrivalSmallPath = "/material-studies/house-arrival-small.jpg";
+const arrivalAlt = "Sunlight falls across a timber bench and terracotta floor beyond an olive-green arch";
+const editorialImages = new Map([[arrivalLargePath, arrivalLarge], [arrivalSmallPath, arrivalSmall]]);
 const title = "Home Gadget Deals | Everyday home, thoughtfully edited";
 const description = "Practical buying guides and ideas for lighting, kitchen routines, and everyday upkeep. Explore The Everyday House, our interactive storefront.";
 const arrow = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M4 12 12 4m-6.5 0H12v6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -136,8 +140,8 @@ function layout(content, { missing = false } = {}) {
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:url" content="${brand}/">
-  <meta property="og:image" content="${brand}${artPath}">
-  <meta property="og:image:alt" content="An illustrated terracotta vase, mug, and books on a table">`}
+  <meta property="og:image" content="${brand}${arrivalLargePath}">
+  <meta property="og:image:alt" content="${arrivalAlt}">`}
   <meta name="theme-color" content="#f5efe5">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <style>${styles}</style>
@@ -175,8 +179,10 @@ const home = layout(`<main id="main" class="wrap">
       <a class="enter" href="${shop}/">Explore The Everyday House ${arrow}</a>
     </div>
     <figure class="hero-art">
-      <img src="${artPath}" width="800" height="560" alt="An illustrated terracotta vase, mug, and books on a table" fetchpriority="high">
-      <figcaption>Material Studies, a Home Gadget Deals studio illustration.</figcaption>
+      <img src="${arrivalLargePath}" srcset="${arrivalSmallPath} 720w, ${arrivalLargePath} 1360w"
+        sizes="(max-width: 400px) calc(100vw - 32px), (max-width: 675px) 92vw, (max-width: 1500px) 53vw, 760px"
+        width="1360" height="906" alt="${arrivalAlt}" fetchpriority="high">
+      <figcaption>The Everyday House, an architectural illustration.</figcaption>
     </figure>
   </section>
   <section class="editorial" id="guides" aria-labelledby="guides-title">
@@ -221,8 +227,8 @@ export default {
     if (request.method !== "GET" && request.method !== "HEAD") return send("Method not allowed", 405, { ...plain, Allow: "GET, HEAD" });
     if (hostname === "www.homegadgetdeals.com") return redirect(brand + pathname + search, 308);
     if (pathname === "/") return send(home, 200, html);
-    if (pathname === artPath) {
-      const bytes = request.method === "HEAD" ? null : Uint8Array.from(atob(artwork), (character) => character.charCodeAt(0));
+    if (editorialImages.has(pathname)) {
+      const bytes = request.method === "HEAD" ? null : Uint8Array.from(atob(editorialImages.get(pathname)), (character) => character.charCodeAt(0));
       return send(bytes, 200, { "content-type": "image/jpeg", "cache-control": "public, max-age=86400" });
     }
     if (pathname === "/robots.txt") {
