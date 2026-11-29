@@ -35,7 +35,7 @@ export async function createCheckout(request,env,fetcher=fetch){
  const claim=await env.HGD_LIVE_ORDERS_DB.prepare("INSERT OR IGNORE INTO hgd_live_checkout_attempts(request_id,product_id,zip,created_at) VALUES(?,?,?,?)").bind(key,input.id,input.zip,nowIso()).run();
  if(claim.meta?.changes!==1)return fail(409,"Checkout request was already processed");
  try{
-  const row=await env.HGD_CATALOG_DB.prepare("SELECT record_json FROM reviewed_supplier_products WHERE product_id=?").bind(input.id.slice(3)).first();
+  const row=await env.HGD_CATALOG_DB.prepare("SELECT record_json FROM reviewed_supplier_products WHERE lower(product_id)=?").bind(input.id.slice(3)).first();
   if(!row)return fail(409,"Product no longer available");
   const record=JSON.parse(row.record_json);
   const listing=projectVerifiedListing(record);
@@ -46,7 +46,7 @@ export async function createCheckout(request,env,fetcher=fetch){
   const auth={Authorization:"Bearer "+config.key};
   const acc=await fetcher("https://api.stripe.com/v1/account",{headers:auth,redirect:"error"});
   if(!acc.ok||(await acc.json()).id!==config.account)return fail(503,"Payment account unavailable");
-  const form=new URLSearchParams({mode:"payment",success_url:"https://shop.homegadgetdeals.com/?order=received",cancel_url:"https://shop.homegadgetdeals.com/new-arrivals/",expires_at:String(Math.floor(Date.now()/1000)+1800)});
+  const form=new URLSearchParams({mode:"payment",success_url:"https://shop.homegadgetdeals.com/?order=received",cancel_url:"https://shop.homegadgetdeals.com/new-arrivals/",expires_at:String(Math.floor(Date.now()/1000)+2100)});
   form.set("line_items[0][price_data][currency]","usd");
   form.set("line_items[0][price_data][unit_amount]",String(eligible.amountCents));
   form.set("line_items[0][price_data][product_data][name]",listing.name+" — "+listing.variant);
