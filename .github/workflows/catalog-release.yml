@@ -1,0 +1,35 @@
+name: Catalog release checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'catalog-intake/**'
+      - 'build-pages.mjs'
+      - 'pages-release.mjs'
+      - 'index.html'
+      - 'art/**'
+      - '.github/workflows/catalog-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Native regression tests
+        run: node --test catalog-intake/*.test.mjs
+      - name: Generate staging catalog
+        run: node catalog-intake/generate.mjs catalog-intake/products.json "$RUNNER_TEMP/hgd-stage"
+      - name: Build Pages worker including binary assets
+        run: node build-pages.mjs "$RUNNER_TEMP/hgd-pages"
+      - name: Validate worker syntax
+        run: cp "$RUNNER_TEMP/hgd-pages/_worker.js" "$RUNNER_TEMP/hgd-pages/worker.mjs" && node --check "$RUNNER_TEMP/hgd-pages/worker.mjs"
+      - name: Report build size
+        run: wc -c "$RUNNER_TEMP/hgd-pages/_worker.js"
