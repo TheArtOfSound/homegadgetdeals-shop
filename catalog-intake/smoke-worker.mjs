@@ -6,11 +6,14 @@ const file=process.argv[2];
 if(!file)throw Error("Pass built worker .mjs path");
 const {default:worker}=await import(pathToFileURL(resolve(file)).href);
 const ledger=JSON.parse(readFileSync(new URL("./products.json",import.meta.url),"utf8"));
+const legacyIds=new Set([...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/<article class="product" id="([^"]+)"/g)].map(m=>m[1]));
+const visible=ledger.products.filter(p=>legacyIds.has(p.id)||p.publication?.state==="reviewed");
+const privateIds=ledger.products.filter(p=>!visible.includes(p));
 const origin="https://shop.homegadgetdeals.com",preview="https://qa.homegadgetdeals.pages.dev";
 const request=(host,path,options)=>worker.fetch(new Request(host+path,options),{});
 let checked=0;
 for(const host of [origin,preview]){
- for(const path of ["/",...ledger.products.map(p=>"/guides/"+p.id+"/")]){
+ for(const path of ["/",...visible.map(p=>"/guides/"+p.id+"/")]){
   const res=await request(host,path);
   assert.equal(res.status,200,path);
   assert.match(res.headers.get("content-type"),/text\/html/);
@@ -22,7 +25,7 @@ for(const host of [origin,preview]){
   if(path!=="/")assert.match(body,/id="purchase-panel"/);
   else {
    assert.match(body,/<body class="simple-shop">/);
-   assert.equal([...body.matchAll(/<article class="product" id="([^"]+)"/g)].length,ledger.products.length);
+   assert.equal([...body.matchAll(/<article class="product" id="([^"]+)"/g)].length,visible.length);
    assert.match(body,/id="simple-search"/);
    assert.match(body,/id="simple-sort"/);
    assert.match(body,/id="simple-count"/);
@@ -33,10 +36,11 @@ for(const host of [origin,preview]){
  }
  const sitemap=await request(host,"/sitemap.xml");
  assert.equal(sitemap.status,200);
- assert.equal((await sitemap.text()).match(/<loc>/g).length,ledger.products.length+1);
+ assert.equal((await sitemap.text()).match(/<loc>/g).length,visible.length+1);
  const robots=await request(host,"/robots.txt");
  assert.match(await robots.text(),host===preview?/Disallow: \//:/Allow: \//);
  assert.equal((await request(host,"/guides/qa-cable-organizer/")).status,404);
+ for(const p of privateIds)assert.equal((await request(host,"/guides/"+p.id+"/")).status,404);
 }
 for(const path of ["/art/house-arrival-v1.jpg","/art/house-arrival-small-v1.jpg","/art/room-light-v1.jpg","/art/room-prep-v1.jpg","/art/room-sink-v1.jpg","/art/room-rest-v1.jpg","/art/room-order-v1.jpg","/art/fonts/dm-sans-latin-v17.woff2","/art/fonts/instrument-serif-latin-v5.woff2"]){
  const res=await request(origin,path);

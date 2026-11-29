@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { compileCatalog } from "./catalog-intake/compile.mjs";
 import { integrateCatalog } from "./catalog-intake/runtime.mjs";
+import { expandCatalog } from "./catalog-intake/expand.mjs";
 
 const [outputDirectory] = process.argv.slice(2);
 if (!outputDirectory) {
@@ -38,10 +39,11 @@ const ledger = JSON.parse(await readFile(ledgerFile, "utf8"));
 const validation = JSON.parse(execFileSync(process.execPath, [
   fileURLToPath(new URL("./catalog-intake/validate.mjs", import.meta.url)), ledgerFile
 ], { encoding: "utf8" }));
-const compiled = compileCatalog(ledger, validation, template, catalog);
-let worker = integrateCatalog(template, compiled.publicCatalog);
+const expanded = expandCatalog(template, catalog, ledger);
+const compiled = compileCatalog(ledger, validation, expanded.worker, expanded.html);
+let worker = integrateCatalog(expanded.worker, compiled.publicCatalog);
 for (const [marker, content] of [
-  ['"__HGD_CATALOG_HTML__"', catalog],
+  ['"__HGD_CATALOG_HTML__"', expanded.html],
   ['"__HGD_EDITORIAL_ASSETS__"', editorialAssets],
   ['"__HGD_RELEASE_SHA__"', version]
 ]) {
