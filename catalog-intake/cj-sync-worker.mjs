@@ -9,10 +9,11 @@ export async function syncCatalog(env, scheduledTime=Date.now()){
  const day=slot.slice(0,10), now=new Date().toISOString();
  const page=1+((Math.max(0,Math.floor((Date.parse(day+"T00:00:00Z")-Date.parse("2026-11-29T00:00:00Z"))/86400000)))%3);
  const claim=await env.CATALOG_DB.prepare(`INSERT OR IGNORE INTO supplier_sync_batches(slot,day,query_index,page,started_at,status)
- SELECT ?,?,(SELECT count(*) FROM supplier_sync_batches WHERE day=?),?,?,'running'
+ SELECT ?,?,(SELECT count(*) FROM supplier_sync_batches WHERE day=? AND status='complete'),?,?,'running'
  WHERE (SELECT count(*) FROM supplier_sync_batches WHERE day=?)<12
- AND NOT EXISTS(SELECT 1 FROM supplier_sync_batches WHERE day=? AND status IN ('running','failed'))
- AND NOT EXISTS(SELECT 1 FROM supplier_sync_runs WHERE day=?)`).bind(slot,day,day,page,now,day,day,day).run();
+ AND NOT EXISTS(SELECT 1 FROM supplier_sync_batches WHERE day=? AND (status='running' OR (status='failed' AND (COALESCE(json_extract(result_json,'$.requests[0].code'),0)!=1600200 OR julianday(slot)>julianday(?,'-30 minutes')))))
+ AND NOT EXISTS(SELECT 1 FROM supplier_variant_checks WHERE day=? AND (status='running' OR (status='supplier_error' AND julianday(slot)>julianday(?,'-30 minutes'))))
+ AND NOT EXISTS(SELECT 1 FROM supplier_sync_runs WHERE day=?)`).bind(slot,day,day,page,now,day,day,slot,day,slot,day).run();
  if(claim.meta?.changes!==1)return {status:"skipped",day};
  const job=await env.CATALOG_DB.prepare("SELECT query_index,page FROM supplier_sync_batches WHERE slot=?").bind(slot).first();
  try{
