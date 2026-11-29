@@ -6,7 +6,7 @@ import { discoverViaService } from "./cj-service-discovery.mjs";
 export async function syncCatalog(env, scheduledTime=Date.now()){
  const slot=new Date(Math.floor(scheduledTime/600000)*600000).toISOString();
  const day=slot.slice(0,10), now=new Date().toISOString();
- const page=1+Math.floor(Date.parse(day+"T00:00:00Z")/86400000)%3;
+ const page=1+((Math.max(0,Math.floor((Date.parse(day+"T00:00:00Z")-Date.parse("2026-11-29T00:00:00Z"))/86400000)))%3);
  const claim=await env.CATALOG_DB.prepare(`INSERT OR IGNORE INTO supplier_sync_batches(slot,day,query_index,page,started_at,status)
  SELECT ?,?,(SELECT count(*) FROM supplier_sync_batches WHERE day=?),?,?,'running'
  WHERE (SELECT count(*) FROM supplier_sync_batches WHERE day=?)<12
