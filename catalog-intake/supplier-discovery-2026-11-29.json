@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-29",
+  "purpose": "Supplier-specific discovery evidence; not sale approval or a public catalog.",
+  "sources": {
+    "supplierCategory": "https://cjdropshipping.com/list/wholesale-home-storage-l-ED8E61AA-2260-4E03-BA66-DEAE3DF02CDC.html?fromPage=visitorService&hasCertification=0&pageNum=1&productType=10&selfPickUp=",
+    "supplierAppliances": "https://cjdropshipping.com/list/wholesale-home-appliances-l-85EF081C-819E-448F-BD5C-C5D3F4CFAADA.html?addMarkStatus=&defaultArea=1&feildType=2&from=CN&fromPage=visitorService&hasCertification=0&pageNum=1&productType=10&selfPickUp=1&shipTo=US&verifiedWarehouse=2",
+    "demand": [
+      "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+      "https://findniche.com/aliexpress/best-selling-home-and-garden-products",
+      "https://productscore.si/winning-products/kitchen-gadgets",
+      "https://www.cjdropshipping.com/blogs/selling-strategies/dropshipping-product-trends"
+    ]
+  },
+  "caveats": [
+    "CJ Lists is merchant listing activity, not retail orders or search volume. Price ranges are displayed product costs, not landed costs.",
+    "Stock, shipping, repeat cost, rights and exact variant remain unverified; never create a checkout or claim availability using this file.",
+    "Existing storefront has 13 candidate products, 300 discovery-only concepts, and a parity-only runtime bridge. New records require runtime migration."
+  ],
+  "leads": [
+    {
+      "id": "dual-oil-sprayer",
+      "name": "Dual-mode oil dispenser",
+      "department": "kitchen",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
+      "merchantLists": 9744,
+      "costRangeCents": [
+        301,
+        566
+      ],
+      "sku": "CJYD187611401AZ",
+      "review": "food contact; glass shipping",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "reusable-lint-roller",
+      "name": "Washable gel lint roller",
+      "department": "clean",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/lint-roller-hair-remover-ball-reusable-gel-lint-roller-for-pet-hair-upgrading-reusable-lint-rollers-washable-sticky-roller-ball-p-1525299716655951872.html",
+      "merchantLists": 3230,
+      "costRangeCents": [
+        391,
+        1548
+      ],
+      "sku": null,
+      "review": "pin pack size",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "liquid-cleaning-brush",
+      "name": "Soap dispensing shoe brush",
+      "department": "clean",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/multifunctional-automatic-liquid-cleaning-brush-soft-shoe-brush-clean-wash-shoe-artifact-laundry-brush-household-brush-clothes-p-94C32618-5E6E-48ED-99A8-65B35A459022.html",
+      "merchantLists": 1554,
+      "costRangeCents": [
+        151,
+        183
+      ],
+      "sku": null,
+      "review": "pin brush material",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "fruit-drain-basket",
+      "name": "Covered produce wash basket",
+      "department": "kitchen",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/fruit-drain-basket-with-lid-vegetable-washing-bowl-foldable-handle-cleaning-colander-plastic-refrigerator-crisper-kitchen-box-kitchen-gadgets-p-2407160828401622500.html",
+      "merchantLists": 931,
+      "costRangeCents": [
+        211,
+        422
+      ],
+      "sku": null,
+      "review": "food contact",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "cascading-clothes-hangers",
+      "name": "Nine-slot folding hanger",
+      "department": "organize",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
+      "merchantLists": 359,
+      "costRangeCents": [
+        27,
+        216
+      ],
+      "sku": null,
+      "review": "pin quantity; load rating",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "flameglow-aroma-diffuser",
+      "name": "130 ml RGB flame diffuser",
+      "department": "comfort",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/newest-rgb-flame-aroma-diffuser-130ml-3d-colorful-flame-humidifier-fire-volcano-diffuser-flame-p-1578948189683077120.html",
+      "merchantLists": 5206,
+      "costRangeCents": [
+        633,
+        633
+      ],
+      "sku": null,
+      "review": "possible replacement only; match existing exact spec and electrical safety before photo use",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "led-message-board",
+      "name": "LED message board",
+      "department": "light",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/creative-note-board-creative-led-night-light-usb-message-board-holiday-light-with-pen-gift-for-children-girlfriend-decoration-night-lamp-p-1598607168314953728.html",
+      "merchantLists": 28190,
+      "costRangeCents": [
+        688,
+        688
+      ],
+      "sku": null,
+      "review": "electrical safety; avoid child-use claims",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "folding-drying-rack",
+      "name": "Fold-away wall drying rack",
+      "department": "organize",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/non-perforated-space-aluminum-foldable-invisible-thick-drying-rack-p-AF61B5DA-1063-4FBC-A422-77596E09EC13.html",
+      "merchantLists": 947,
+      "costRangeCents": [
+        292,
+        860
+      ],
+      "sku": null,
+      "review": "mounting and load rating",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "pet-hair-remover-brush",
+      "name": "Reusable upholstery fur remover",
+      "department": "clean",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/pet-hair-remover-and-reusable-lint-roller-cat-and-dog-hair-remover-for-furniture-couch-carpet-clothing-and-bedding---portable-multi-surface-fur-removal-tool-p-1820830464652234752.html",
+      "merchantLists": null,
+      "costRangeCents": null,
+      "sku": "CJMY210365701AZ",
+      "review": "compare against gel roller; distinct mechanism",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    },
+    {
+      "id": "vacuum-storage-bags-with-hand-pump",
+      "name": "20-pack compression bags with hand pump",
+      "department": "organize",
+      "supplier": "CJdropshipping",
+      "url": "https://cjdropshipping.com/product/20-pack-vacuum-storage-bags-with-hand-pump-space-saver-bags-compression-for-comforters-and-blankets-sealer-clothes-storage-travel-essentials-p-1895322443570647042.html",
+      "merchantLists": null,
+      "costRangeCents": null,
+      "sku": null,
+      "review": "verify bag sizes and repeat cost",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found"
+    }
+  ],
+  "priorityThemes": [
+    "cleaning and pet hair",
+    "small-space organization",
+    "food prep",
+    "giftable lighting"
+  ],
+  "thumbnailRecovery": {
+    "existingWithoutVerifiedPhotos": [
+      "astronaut-projector",
+      "galaxy-projector",
+      "mini-humidifier",
+      "doorpocket-organizer",
+      "flameglow-aroma-diffuser"
+    ],
+    "policy": "Confirm exact variant and image rights before adding actual supplier photos; never substitute unrelated imagery."
+  }
+}
