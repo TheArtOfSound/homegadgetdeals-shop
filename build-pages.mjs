@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { compileCatalog } from "./catalog-intake/compile.mjs";
 import { integrateCatalog } from "./catalog-intake/runtime.mjs";
 import { expandCatalog } from "./catalog-intake/expand.mjs";
+import { integrateArrivals } from "./catalog-intake/cj-arrivals.mjs";
 
 const [outputDirectory] = process.argv.slice(2);
 if (!outputDirectory) {
@@ -42,6 +43,7 @@ const validation = JSON.parse(execFileSync(process.execPath, [
 const expanded = expandCatalog(template, catalog, ledger);
 const compiled = compileCatalog(ledger, validation, expanded.worker, expanded.html);
 let worker = integrateCatalog(expanded.worker, compiled.publicCatalog);
+worker = integrateArrivals(worker, await readFile(new URL("./catalog-intake/cj-publication.mjs", import.meta.url),"utf8"), await readFile(new URL("./catalog-intake/cj-arrivals.mjs",import.meta.url),"utf8"));
 for (const [marker, content] of [
   ['"__HGD_CATALOG_HTML__"', expanded.html],
   ['"__HGD_EDITORIAL_ASSETS__"', editorialAssets],
