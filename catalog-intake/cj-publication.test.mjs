@@ -1,0 +1,11 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {priceVerifiedCosts,projectVerifiedListing,publicListings} from "./cj-publication.mjs";
+const now=Date.parse("2026-11-29T12:00:00Z");
+const product={provider:"CJdropshipping",productId:"1234567890123456789",variantId:"1234567890123456790",sku:"CJTEST1234",name:"Test cable organizer",description:"A desk cable organizer.",variantName:"Black",room:"entryway",image:"https://cf.cjdropshipping.com/fixture.jpg"};
+const evidence={imageVariantId:product.variantId,photoRights:"confirmed",productSafety:"confirmed",fulfillment:"confirmed",stockCountry:"US",stockVariantId:product.variantId,stockQuantity:12,shippingVariantId:product.variantId,shippingMinDays:3,shippingMaxDays:7,verifiedAt:new Date(now).toISOString(),reviewReference:"fixture-only",costs:{unitCostCents:300,shippingCents:200,dutiesCents:0,fixedPaymentFeeCents:30,returnsReserveCents:75,paymentFeeBps:290}};
+const record={product,evidence,state:"reviewed"};
+test("complete costs, round to .99 and maintain minimum contribution and margin",()=>{const x=priceVerifiedCosts(evidence.costs);assert.equal(x.retailCents%100,99);assert.ok(x.contributionCents>=400);assert.ok(x.contributionCents/x.retailCents>=.35);assert.equal(priceVerifiedCosts({...evidence.costs,shippingCents:null}),null)});
+test("raw discoveries cannot be made public",()=>assert.equal(projectVerifiedListing({product,state:"supplier_discovery"},now),null));
+test("reject stale evidence, wrong variants, missing rights and unsafe image hosts",()=>{for(const patch of [{stockVariantId:"wrong"},{shippingVariantId:"wrong"},{photoRights:null},{stockQuantity:0},{verifiedAt:"2026-11-27T00:00:00Z"},{productSafety:null}])assert.equal(projectVerifiedListing({...record,evidence:{...evidence,...patch}},now),null);assert.equal(projectVerifiedListing({...record,product:{...product,image:"https://example.net/x.jpg"}},now),null)});
+test("public projection strips costs, stock, SKU and source evidence and leaves checkout paused",()=>{const p=projectVerifiedListing(record,now);assert.ok(p);assert.equal(p.orderStatus,"paused");assert.equal(publicListings([record,record],now).length,1);for(const key of ["costs","stockQuantity","sku","reviewReference","checkoutUrl"])assert.ok(!Object.hasOwn(p,key));});
