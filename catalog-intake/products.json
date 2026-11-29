@@ -577,6 +577,258 @@
         }
       },
       "approval": null
+    },
+    {
+      "id": "cascading-clothes-hangers",
+      "name": "Nine-Slot Cascading Hanger",
+      "room": "entryway",
+      "retailCents": 799,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "1450401413535502336",
+        "url": "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
+        "seller": "CJdropshipping",
+        "sku": "CJJT132431901AZ",
+        "variant": "White, 1PC",
+        "variantPinned": true,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/e367142b-8c52-4f60-8df0-d034618636ab.jpg",
+            "alt": "White nine-slot plastic hanger organizer"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": "2026-11-29",
+        "sourceRefs": [
+          "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
+          "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "publicListingObservation": {
+          "advertisedCostRangeCents": [
+            27,
+            216
+          ],
+          "photoInspected": true,
+          "inventory": "not displayed",
+          "shipping": "login required",
+          "retailPriceProvisional": true,
+          "photoRights": "vendor authorization unconfirmed"
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Closet organization",
+        "use": "Group several existing hangers on a single hanging organizer.",
+        "fit": "Closets with limited horizontal rail space.",
+        "limit": "Check available vertical clearance and avoid heavy garments until load capacity is verified.",
+        "spec": "Supplier describes polypropylene; approximately 33.5 × 1.6 × 17.5 cm; one white organizer.",
+        "intro": "A nine-slot organizer for grouping hangers together on a closet rail.",
+        "title": "Nine-slot hanger organizer: fit and configuration",
+        "different": "Groups existing hangers rather than replacing them.",
+        "related": "doorpocket-organizer",
+        "fieldNotes": [
+          "One organizer, not nine separate hangers.",
+          "Check vertical clearance.",
+          "Load rating not yet verified."
+        ],
+        "sections": [
+          [
+            "Configuration",
+            "White polypropylene organizer with nine openings."
+          ],
+          [
+            "Fit",
+            "Check rail and vertical space before choosing a cascading arrangement."
+          ],
+          [
+            "Care",
+            "Use with appropriate garment weight; verified load rating pending."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dual-oil-sprayer",
+      "name": "550 ml Pour & Spray Oil Bottle",
+      "room": "kitchen",
+      "retailCents": 1699,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "1715574082122551296",
+        "url": "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
+        "seller": "CJdropshipping",
+        "sku": "CJYD187611401AZ",
+        "variant": "550ml Warm Gray, 1PC",
+        "variantPinned": true,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/17164224/2405230229510324400.jpg",
+            "alt": "Warm gray 550 ml glass oil dispenser with pour and spray modes"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": "2026-11-29",
+        "sourceRefs": [
+          "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
+          "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "publicListingObservation": {
+          "advertisedCostRangeCents": [
+            301,
+            566
+          ],
+          "photoInspected": true,
+          "inventory": "not displayed",
+          "shipping": "login required",
+          "retailPriceProvisional": true,
+          "photoRights": "vendor authorization unconfirmed"
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Cooking accessories",
+        "use": "Dispense cooking oil through a pour or spray opening.",
+        "fit": "Home kitchens with room for an upright 550 ml bottle.",
+        "limit": "Food-contact and heat compliance are not independently verified; avoid direct heat.",
+        "spec": "Supplier lists a glass bottle, plastic lid, 550 ml, warm gray, one bottle.",
+        "intro": "A glass oil dispenser with two dispensing modes in a single container.",
+        "title": "550 ml oil bottle: configuration and care",
+        "different": "Combines pouring and spraying in one bottle.",
+        "related": "chopbox-vegetable-chopper",
+        "fieldNotes": [
+          "One bottle.",
+          "Glass body.",
+          "Food-contact documentation pending."
+        ],
+        "sections": [
+          [
+            "Configuration",
+            "Warm gray lid and 550 ml glass container."
+          ],
+          [
+            "Use",
+            "Two dispensing modes are described by the supplier."
+          ],
+          [
+            "Care",
+            "Verify cleaning and food-contact specifications before use."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "screen-cleaner-kit",
+      "name": "Pocket Screen Spray & Wipe",
+      "room": "cleaning",
+      "retailCents": 799,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "1387288749452431360",
+        "url": "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
+        "seller": "CJdropshipping",
+        "sku": "CJJT110380101AZ",
+        "variant": "Black, Without shell",
+        "variantPinned": true,
+        "photos": [
+          {
+            "url": "https://cc-west-usa.oss-accelerate.aliyuncs.com/7334376f-6e5d-4c06-93f3-52d6c334cf1d.jpg",
+            "alt": "Supplier gallery shows black and pink screen wiping devices; selected configuration black"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": "2026-11-29",
+        "sourceRefs": [
+          "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
+          "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "publicListingObservation": {
+          "advertisedCostRangeCents": [
+            26,
+            70
+          ],
+          "photoInspected": true,
+          "inventory": "not displayed",
+          "shipping": "login required",
+          "retailPriceProvisional": true,
+          "photoRights": "vendor authorization unconfirmed"
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Device care",
+        "use": "Compact screen-cleaning device with a spray and wipe surface.",
+        "fit": "Users seeking a pocket-size device care tool.",
+        "limit": "Check device manufacturer cleaning instructions and confirm whether liquid is included.",
+        "spec": "Supplier describes 9 × 2.7 cm body and 10 ml capacity; black without shell variant selected.",
+        "intro": "A compact screen cleaning tool combining a wiping surface and spray container.",
+        "title": "Pocket screen cleaning tool: configuration and compatibility",
+        "different": "Compact integrated container rather than a standalone cloth.",
+        "related": "microfiber-cleaning-cloths",
+        "fieldNotes": [
+          "Black without shell selected.",
+          "Photo shows multiple colors; exact SKU image pending.",
+          "Liquid compatibility and contents require confirmation."
+        ],
+        "sections": [
+          [
+            "Configuration",
+            "Black without shell selected in supplier listing."
+          ],
+          [
+            "Compatibility",
+            "Follow the device manufacturer’s approved cleaning process."
+          ],
+          [
+            "Contents",
+            "Confirm liquid and package contents before publication."
+          ]
+        ]
+      }
     }
   ]
 }
