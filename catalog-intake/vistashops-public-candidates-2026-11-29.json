@@ -1,0 +1,4684 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-29",
+  "source": "Public VistaShops storefront catalog (not approved reseller feed)",
+  "terms": "https://vistashops.com/pages/dropship-program",
+  "notes": "Public availability and retail prices are observations, not wholesale prices or guaranteed stock. Starter account approval, exact SKU pricing, photo permission and shipping confirmation are required before publication. Title filter is preliminary; deduplicate near-identical products before selection.",
+  "products": [
+    {
+      "provider": "VistaShops",
+      "productId": "15541079867665",
+      "title": "Cool Bamboo Fiber Bedding Sheet Set 6-Pcs With Deep Pockets",
+      "category": "Home & Kitchen",
+      "handle": "cooling-bamboo-fiber-bedding-sheet-set-6-pcs-with-deep-pockets",
+      "url": "https://vistashops.com/products/cooling-bamboo-fiber-bedding-sheet-set-6-pcs-with-deep-pockets",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "68154597671185",
+          "sku": "752881011704",
+          "name": "White / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597703953",
+          "sku": "752881011711",
+          "name": "White / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597736721",
+          "sku": "752881011728",
+          "name": "White / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597769489",
+          "sku": "752881011735",
+          "name": "White / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597802257",
+          "sku": "752881011742",
+          "name": "Black / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597835025",
+          "sku": "752881011759",
+          "name": "Black / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597867793",
+          "sku": "752881011766",
+          "name": "Black / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597900561",
+          "sku": "752881011773",
+          "name": "Black / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597933329",
+          "sku": "752881011780",
+          "name": "Gray / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597966097",
+          "sku": "752881011797",
+          "name": "Gray / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154597998865",
+          "sku": "752881011803",
+          "name": "Gray / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598031633",
+          "sku": "752881011810",
+          "name": "Gray / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598064401",
+          "sku": "752881011827",
+          "name": "Light Gray / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598097169",
+          "sku": "752881011834",
+          "name": "Light Gray / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598129937",
+          "sku": "752881011841",
+          "name": "Light Gray / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598162705",
+          "sku": "752881011858",
+          "name": "Light Gray / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598195473",
+          "sku": "752881011865",
+          "name": "Lake Blue / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598228241",
+          "sku": "752881011872",
+          "name": "Lake Blue / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598261009",
+          "sku": "752881011889",
+          "name": "Lake Blue / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598293777",
+          "sku": "752881011896",
+          "name": "Lake Blue / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598326545",
+          "sku": "752881011902",
+          "name": "Sage Green / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598359313",
+          "sku": "752881011919",
+          "name": "Sage Green / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598392081",
+          "sku": "752881011926",
+          "name": "Sage Green / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598424849",
+          "sku": "752881011933",
+          "name": "Sage Green / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598457617",
+          "sku": "752881011940",
+          "name": "navy / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598490385",
+          "sku": "752881011957",
+          "name": "navy / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598523153",
+          "sku": "752881011964",
+          "name": "navy / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598555921",
+          "sku": "752881011971",
+          "name": "navy / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598588689",
+          "sku": "752881011988",
+          "name": "Purple / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598621457",
+          "sku": "752881011995",
+          "name": "Purple / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598654225",
+          "sku": "752881012008",
+          "name": "Purple / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598686993",
+          "sku": "752881012015",
+          "name": "Purple / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598719761",
+          "sku": "752881012022",
+          "name": "pink / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598752529",
+          "sku": "752881012039",
+          "name": "pink / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598785297",
+          "sku": "752881012046",
+          "name": "pink / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598818065",
+          "sku": "752881012053",
+          "name": "pink / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598850833",
+          "sku": "752881012060",
+          "name": "Beige / Twin",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598883601",
+          "sku": "752881012077",
+          "name": "Beige / Full",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598916369",
+          "sku": "752881012084",
+          "name": "Beige / Queen",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "68154598949137",
+          "sku": "752881012091",
+          "name": "Beige / King",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0e753c16-12.jpg?v=1795285123",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0e753c16-1.jpg?v=1795285104",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0e753c16-2.jpg?v=1795285104"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11008932184337",
+      "title": "GlowLink Micro Bluetooth Speaker",
+      "category": "Old Catalog",
+      "handle": "glowlink-micro-bluetooth-speaker",
+      "url": "https://vistashops.com/products/glowlink-micro-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "53394348441873",
+          "sku": "752881010035",
+          "name": "Purple",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "68010182803729",
+          "sku": "752881010042",
+          "name": "Light Pink",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "68010182967569",
+          "sku": "752881010059",
+          "name": "Black",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "68010183000337",
+          "sku": "752881010066",
+          "name": "Purple Ombre",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "68010183164177",
+          "sku": "752881010073",
+          "name": "Pink Ombre",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-1-1775767503859.jpg?v=1775769458",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-2-1775767504405.jpg?v=1775769461",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-3-1775767505151.jpg?v=1775769464"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "15484971319569",
+      "title": "SoundX Mini Bluetooth Speaker",
+      "category": "Electronics",
+      "handle": "soundx-mini-bluetooth-speaker",
+      "url": "https://vistashops.com/products/soundx-mini-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "67977571762449",
+          "sku": "752881009763",
+          "name": "Black",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "67977571795217",
+          "sku": "752881009770",
+          "name": "Silver",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "67977571827985",
+          "sku": "752881009787",
+          "name": "Gold",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "67977571860753",
+          "sku": "752881009794",
+          "name": "Red",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "67977571893521",
+          "sku": "752881009800",
+          "name": "Sky Blue",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "67977571926289",
+          "sku": "752881009817",
+          "name": "Rose",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142403-5.jpg?v=1794032186",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142403-6.jpg?v=1794032187",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142403-7.jpg?v=1794032189"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "15476977467665",
+      "title": "Stand Tall Fold Down Vanity Organizer",
+      "category": "Luggage & Bags",
+      "handle": "stand-tall-fold-down-vanity-organizer",
+      "url": "https://vistashops.com/products/stand-tall-fold-down-vanity-organizer",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "67947891786001",
+          "sku": "752881009404",
+          "name": "Light Pink",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "67947891818769",
+          "sku": "752881009411",
+          "name": "Sky Blue",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "67947891851537",
+          "sku": "752881009428",
+          "name": "Beige",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "67947891884305",
+          "sku": "752881009435",
+          "name": "Brown",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "67947891917073",
+          "sku": "752881009442",
+          "name": "Royal Blue",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "67947891949841",
+          "sku": "752881009459",
+          "name": "Black",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142378-2.jpg?v=1793657731",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142378-4.jpg?v=1793657732",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142378-5.jpg?v=1793657733"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10217488875793",
+      "title": "Scented Fresh Ultrasonic Essential Oil Diffuser With Remote Control",
+      "category": "Diffuser",
+      "handle": "mistyrious-essential-oil-humidifier-natural-oak-design-with-easy-remote-copy",
+      "url": "https://vistashops.com/products/mistyrious-essential-oil-humidifier-natural-oak-design-with-easy-remote-copy",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "50894285340945",
+          "sku": "723466571166",
+          "name": "OAK LIKE",
+          "publicPriceCents": 11995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "50894285373713",
+          "sku": "723466571159",
+          "name": "MAHOGANY LOOK",
+          "publicPriceCents": 11995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_efbad906-e6d0-4ea9-aaf8-8875f2b04a94.jpg?v=1736368182",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/6_58abc403-995d-4ffc-9a23-8968820f8386.jpg?v=1736368185",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/9_a9f546bc-39fb-42e3-a109-c22bb90a0208.jpg?v=1736368189"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11235211116817",
+      "title": "Mini Shade Table Lamp W/Remote",
+      "category": "Home & Kitchen",
+      "handle": "mini-shade-table-lamp-w-remote",
+      "url": "https://vistashops.com/products/mini-shade-table-lamp-w-remote",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "54693187092753",
+          "sku": "752881007479",
+          "name": "Black",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "54693197480209",
+          "sku": "752881007486",
+          "name": "Beige",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "54693197512977",
+          "sku": "752881008711",
+          "name": "Light Oak",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "54693197545745",
+          "sku": "752881008728",
+          "name": "Dark Oak",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "54693197578513",
+          "sku": "752881007516",
+          "name": "Light Pink",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "54693197611281",
+          "sku": "752881007523",
+          "name": "Green",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "67620804231441",
+          "sku": "752881008735",
+          "name": "Marble",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "67620850368785",
+          "sku": "752881008742",
+          "name": "Red",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/sgimg-1od4xsf.jpg?v=1790972735",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/sgimg-14ak8vd.jpg?v=1790972742",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/sgimg-1rg455y.jpg?v=1790972748"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11228564783377",
+      "title": "Scrubby Pro Rechargeable Handheld Cleaning Brush for Kitchen and Bathrooms",
+      "category": "Kitchen & Dining",
+      "handle": "grimeaway-pro-rechargeable-handheld-cleaning-brush-for-kitchen-and-bathrooms",
+      "url": "https://vistashops.com/products/grimeaway-pro-rechargeable-handheld-cleaning-brush-for-kitchen-and-bathrooms",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "54671202222353",
+          "sku": "752881007431",
+          "name": "Green",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "54693213077777",
+          "sku": "752881007448",
+          "name": "White",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1789660433511-cwls2ix04bl_b6a0439c-6ac2-4635-9c54-bf4cddd8dcda.jpg?v=1789686677",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1789660432272-k8jt9uokag9_b4eedb1e-c5fd-4b5f-8a7a-091007a4d89d.jpg?v=1789686679",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1789660432892-3t6xfko3wr8_c6acf45f-e9e6-4939-b406-5d4036dd1a98.jpg?v=1789686679"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11208660517137",
+      "title": "EcoSpin Pro Cleaner Rechargeable Multipurpose Electric Kitchen and Bath Scrubber",
+      "category": "Home & Kitchen",
+      "handle": "ecospin-pro-cleaner-rechargeable-multipurpose-electric-kitchen-and-bath-scrubber",
+      "url": "https://vistashops.com/products/ecospin-pro-cleaner-rechargeable-multipurpose-electric-kitchen-and-bath-scrubber",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "54558162977041",
+          "sku": "752881007103",
+          "name": "Gray",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "54558167007505",
+          "sku": "752881007110",
+          "name": "White",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/sgimg-p0zngl_e00f0615-f56b-476b-b480-01d8732d15f8.jpg?v=1790895046",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/sgimg-14wu8rz_9730377c-ec09-4758-98fa-8c3f91e14fbe.jpg?v=1790895052",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/sgimg-wau771_4d8b7581-3cee-49b2-b3a1-aef01e0268ae.jpg?v=1790895060"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11205506760977",
+      "title": "MistiQ Whisper-Quiet Pure Mist Humidifier",
+      "category": "Electronics",
+      "handle": "mistiq-whisper-quiet-pure-mist-humidifier",
+      "url": "https://vistashops.com/products/mistiq-whisper-quiet-pure-mist-humidifier",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "54527516541201",
+          "sku": "752881006793",
+          "name": "White",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142281-1.jpg?v=1791727222",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142281-2.jpg?v=1791727223",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142281-3.jpg?v=1791727225"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11202794160401",
+      "title": "BrewMaster Portable Coffee Carafe Brewer",
+      "category": "Electronics",
+      "handle": "brewmaster-portable-coffee-carafe-brewer",
+      "url": "https://vistashops.com/products/brewmaster-portable-coffee-carafe-brewer",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        14995,
+        14995
+      ],
+      "variants": [
+        {
+          "id": "54472047231249",
+          "sku": "752881006663",
+          "name": "White",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142264-1.jpg?v=1791684942",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142264-7.jpg?v=1791684944",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142264-8.jpg?v=1791684945"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11175900250385",
+      "title": "BreezyBeats 3-in-1 Station with Bluetooth Speaker, Mini Fan and Phone Holder",
+      "category": "Electronics",
+      "handle": "breezybeats-3-in-1-station-with-bluetooth-speaker-mini-fan-and-phone-holder",
+      "url": "https://vistashops.com/products/breezybeats-3-in-1-station-with-bluetooth-speaker-mini-fan-and-phone-holder",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        14995,
+        14995
+      ],
+      "variants": [
+        {
+          "id": "54216975057169",
+          "sku": "752881006144",
+          "name": "White",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        },
+        {
+          "id": "54266234306833",
+          "sku": "752881006151",
+          "name": "Black",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        },
+        {
+          "id": "54266234339601",
+          "sku": "752881006175",
+          "name": "Sand",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        },
+        {
+          "id": "54266234372369",
+          "sku": "752881006182",
+          "name": "Green",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142122-1.jpg?v=1793773878",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142122-2.jpg?v=1793773879",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142122-3.jpg?v=1793773882"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11150961738001",
+      "title": "PureStream  Rainfall Filtered Shower Head For Better Hair And Skin",
+      "category": "Health & Wellness",
+      "handle": "purestream-rainfall-filtered-shower-head-for-better-hair-and-skin",
+      "url": "https://vistashops.com/products/purestream-rainfall-filtered-shower-head-for-better-hair-and-skin",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        13995,
+        13995
+      ],
+      "variants": [
+        {
+          "id": "54029218709777",
+          "sku": "752881005413",
+          "name": "CHROME",
+          "publicPriceCents": 13995,
+          "msrpCents": 13995
+        },
+        {
+          "id": "54049537098001",
+          "sku": "752881005420",
+          "name": "NICKEL",
+          "publicPriceCents": 13995,
+          "msrpCents": 13995
+        },
+        {
+          "id": "54049537130769",
+          "sku": "752881005437",
+          "name": "BLACK",
+          "publicPriceCents": 13995,
+          "msrpCents": 13995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1785226010890-dc79dmt2vn.jpg?v=1785227438",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1785226012925-zxkp4x2g1w.jpg?v=1785227812",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142162-3.jpg?v=1791665718"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11150681080081",
+      "title": "Pristine Oasis Universal Multi-Layer Shower Filter+Head",
+      "category": "Health & Wellness",
+      "handle": "pristine-oasis-multi-layer-any-shower-filter",
+      "url": "https://vistashops.com/products/pristine-oasis-multi-layer-any-shower-filter",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "54024536949009",
+          "sku": "752881005383",
+          "name": "CHROME -FILTER+SHOWER HEAD",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54019218440465",
+          "sku": "752881005352",
+          "name": "CHROME -FILTER ONLY",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54024536981777",
+          "sku": "752881005390",
+          "name": "NICKEL- FILTER + SHOWER HEAD",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54024536621329",
+          "sku": "752881005369",
+          "name": "NICKEL- FILTER ONLY",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54024537276689",
+          "sku": "752881005406",
+          "name": "BLACK- FILTER+SHOWER HEAD",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54024536916241",
+          "sku": "752881005376",
+          "name": "BLACK-FILTER ONLY",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142154-1.jpg?v=1793769954",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142154-2.jpg?v=1793769956",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/142154-3.jpg?v=1793769957"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11116270092561",
+      "title": "Kitchen Gadgets - Mystery Box Deal - 5 Pcs In Every Deal",
+      "category": "Fashion Accessories > Wallets & Card Holders",
+      "handle": "kitchen-gadgets-mystery-box-deal-5-pcs-in-every-deal",
+      "url": "https://vistashops.com/products/kitchen-gadgets-mystery-box-deal-5-pcs-in-every-deal",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        17500,
+        17500
+      ],
+      "variants": [
+        {
+          "id": "53733673402641",
+          "sku": "752881004713",
+          "name": "5- PCS Kitchen Gadgets Deal",
+          "publicPriceCents": 17500,
+          "msrpCents": 17500
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1783124480760-smyklwwfj3a_70c85640-1d72-43f9-9862-8f720fee6d29.png?v=1783125838",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1783124480760-smyklwwfj3a.png?v=1783124703"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11114779214097",
+      "title": "Essential Oil Humidifier in Six Natural Design With Remote + Bonus Three Aroma Oils",
+      "category": "Old Catalog",
+      "handle": "essential-oil-humidifier-in-six-natural-design-with-remote-bonus-three-aroma-oils",
+      "url": "https://vistashops.com/products/essential-oil-humidifier-in-six-natural-design-with-remote-bonus-three-aroma-oils",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "54049422868753",
+          "sku": "846553944640",
+          "name": "DARK OAK SOLID",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54049422901521",
+          "sku": "623382670243",
+          "name": "LIGHT OAK SOLID",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54049422999825",
+          "sku": "752881004645",
+          "name": "SOLID WHITE MARBLE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54049423032593",
+          "sku": "752881004652",
+          "name": "SOLID BLACK MARBLE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54049423065361",
+          "sku": "752881004669",
+          "name": "SOLID SAND STONE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "54049423098129",
+          "sku": "752881004676",
+          "name": "SOLID RIVER STONE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/11295-26.jpg?v=1793789458",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/11295-27.jpg?v=1793789460",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/11295-28.jpg?v=1793789461"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11084970656017",
+      "title": "Symphony Stream Player Premium Bluetooth Speaker",
+      "category": "Electronics",
+      "handle": "symphony-stream-player-premium-fabric-bluetooth-speaker",
+      "url": "https://vistashops.com/products/symphony-stream-player-premium-fabric-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "53654388113681",
+          "sku": "752881003075",
+          "name": "Orange",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53654393159953",
+          "sku": "752881003082",
+          "name": "Blue",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53654393192721",
+          "sku": "752881003099",
+          "name": "Black",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53654393225489",
+          "sku": "752881003105",
+          "name": "Ivory",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-4-1780518056990.jpg?v=1781309449",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-5-1780518057549.jpg?v=1781309450",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-7-1780518058589.jpg?v=1781309451"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11022309523729",
+      "title": "Crease Release Elite 1200W Portable Garment Steamer with Aluminum Core",
+      "category": "Home Appliances > Garment Care > Garment Steamers",
+      "handle": "crease-release-elite-1200w-portable-garment-steamer-with-aluminum-core",
+      "url": "https://vistashops.com/products/crease-release-elite-1200w-portable-garment-steamer-with-aluminum-core",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1449,
+        1449
+      ],
+      "variants": [
+        {
+          "id": "53446546194705",
+          "sku": "752881001293",
+          "name": "Default Title",
+          "publicPriceCents": 1449,
+          "msrpCents": 1449
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/12264-1.webp?v=1791692115",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/12264-2.webp?v=1791692117",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/12264-3.webp?v=1791692120"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11012750410001",
+      "title": "Smart Sonic 8 Powered Teeth Cleaner",
+      "category": "Old Catalog",
+      "handle": "smart-sonic-8-powered-teeth-cleaner",
+      "url": "https://vistashops.com/products/smart-sonic-8-powered-teeth-cleaner",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        17995,
+        17995
+      ],
+      "variants": [
+        {
+          "id": "53410640298257",
+          "sku": "643667771120",
+          "name": "Black",
+          "publicPriceCents": 17995,
+          "msrpCents": 17995
+        },
+        {
+          "id": "53410732540177",
+          "sku": "780990994977",
+          "name": "White",
+          "publicPriceCents": 17995,
+          "msrpCents": 17995
+        },
+        {
+          "id": "53410732572945",
+          "sku": "231825766011",
+          "name": "Blue",
+          "publicPriceCents": 17995,
+          "msrpCents": 17995
+        },
+        {
+          "id": "53410732605713",
+          "sku": "206340760592",
+          "name": "Pink",
+          "publicPriceCents": 17995,
+          "msrpCents": 17995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-0-1776293098170.jpg?v=1776297087",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-1-1776293098641.jpg?v=1776297089",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-4-1776293099382.jpg?v=1776297090"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "11005141254417",
+      "title": "Max Task Lap Desk Mobile Station",
+      "category": "Car Accessories / Interior Organizers",
+      "handle": "car-multi-functional-folding-backseat-computer-table-and-storage-rack-for-car-and-home-use",
+      "url": "https://vistashops.com/products/car-multi-functional-folding-backseat-computer-table-and-storage-rack-for-car-and-home-use",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "53380737302801",
+          "sku": "8997372676",
+          "name": "BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53381079761169",
+          "sku": "6646217381",
+          "name": "GREEN",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53381079793937",
+          "sku": "8888559012",
+          "name": "ORANGE",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53381079826705",
+          "sku": "9729328437",
+          "name": "BLUE",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "53381079859473",
+          "sku": "6367020296",
+          "name": "PINK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/scraped-5-1775249966290.webp?v=1775512744",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/box-1775503788438-8gndf0n3uoe.jpg?v=1775512745",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/box-1775503805447-srn956vqoej.jpg?v=1775512749"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10991177629969",
+      "title": "Majestic Sound Wireless Pocket Bluetooth Speaker",
+      "category": "Electronics",
+      "handle": "majestic-sound-wireless-pocket-bluetooth-speaker",
+      "url": "https://vistashops.com/products/majestic-sound-wireless-pocket-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "53334481207569",
+          "sku": "752881001361",
+          "name": "EMERALD SEA",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481273105",
+          "sku": "752881001378",
+          "name": "SPECTRUM",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334421995793",
+          "sku": "752881001385",
+          "name": "SILVER",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334422028561",
+          "sku": "752881001392",
+          "name": "Red",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334422061329",
+          "sku": "752881001408",
+          "name": "Brown",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334422094097",
+          "sku": "752881001415",
+          "name": "Teal",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334422126865",
+          "sku": "752881001422",
+          "name": "PURPLE",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334480978193",
+          "sku": "752881001439",
+          "name": "GOLDEN",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481010961",
+          "sku": "752881001446",
+          "name": "Black",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481043729",
+          "sku": "752881001453",
+          "name": "ROSE GOLD",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481076497",
+          "sku": "752881001460",
+          "name": "PINK",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481109265",
+          "sku": "752881001477",
+          "name": "Navy",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481142033",
+          "sku": "752881001484",
+          "name": "ICEE BLUE",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481174801",
+          "sku": "752881001491",
+          "name": "SUNRISE ORANGE",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481240337",
+          "sku": "752881001507",
+          "name": "RED MOON",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        },
+        {
+          "id": "53334481600785",
+          "sku": "752881001514",
+          "name": "WINTER SKY",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_ef5cba74-eb54-4a17-a6e5-31781179870d.jpg?v=1778834896",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/11_af3550a9-b8d2-4b81-920a-754e68400c15.jpg?v=1778834905",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/16_25eadd2c-ed4f-4a38-84dd-eeb65b41e77c.jpg?v=1778834909"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10942654316817",
+      "title": "Movie Night Magic 120-inch Portable Projector Screen Unfold and Enjoy",
+      "category": null,
+      "handle": "movie-night-magic-120-inch-portable-projector-screen-unfold-and-enjoy",
+      "url": "https://vistashops.com/products/movie-night-magic-120-inch-portable-projector-screen-unfold-and-enjoy",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "53113724436753",
+          "sku": "752881001903",
+          "name": "Default Title",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_b1864c20-de5f-4104-af52-491c284e5f6c.jpg?v=1770798770",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3_9023e4ea-4918-42da-b599-072db40ad93e.jpg?v=1770798770",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/6_a9307808-170d-40bc-a4f5-fac562743373.jpg?v=1770798771"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10686793810193",
+      "title": "Orby Indoor/Outdoor Water Resistant Bluetooth Speaker Radio and Subwoofer",
+      "category": null,
+      "handle": "orby-outdoor-water-resistant-bluetooth-speaker-radio-and-subwoofer",
+      "url": "https://vistashops.com/products/orby-outdoor-water-resistant-bluetooth-speaker-radio-and-subwoofer",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "52709136728337",
+          "sku": "723466600255",
+          "name": "BLUE",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3832_1.jpg?v=1762809859",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_6dfe08f0-a1f7-4175-957e-c19663bf1f38.jpg?v=1762810465",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2_0604ae09-52ec-44f5-aa64-b0620518e49b.jpg?v=1762810468"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10629681185041",
+      "title": "Smooth Edge One-Touch Automatic Can Opener USB Rechargeable And Hands-Free",
+      "category": null,
+      "handle": "smooth-edge-one-touch-electric-can-opener-usb-rechargeable-and-hands-free",
+      "url": "https://vistashops.com/products/smooth-edge-one-touch-electric-can-opener-usb-rechargeable-and-hands-free",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        5995,
+        5995
+      ],
+      "variants": [
+        {
+          "id": "52499316801809",
+          "sku": "723466599054",
+          "name": "WHITE",
+          "publicPriceCents": 5995,
+          "msrpCents": 5995
+        },
+        {
+          "id": "52499316834577",
+          "sku": "723466599061",
+          "name": "RED",
+          "publicPriceCents": 5995,
+          "msrpCents": 5995
+        },
+        {
+          "id": "52499316736273",
+          "sku": "723466599030",
+          "name": "BLACK",
+          "publicPriceCents": 5995,
+          "msrpCents": 5995
+        },
+        {
+          "id": "52499316769041",
+          "sku": "723466599047",
+          "name": "GRAY",
+          "publicPriceCents": 5995,
+          "msrpCents": 5995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3804_1.jpg?v=1760119653",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_49d831fe-f837-4bff-902a-71c6dd4a51bd.jpg?v=1760119790",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/11_8f3b21d0-4d86-4465-80a9-4bf1d3fe255c.jpg?v=1760119793"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10616950685969",
+      "title": "Spin And Scrub Mate Multi-functional Household Cordless Cleaning Brush",
+      "category": null,
+      "handle": "spin-and-scrub-mate-cordless-multi-functional-household-cleaning-brush",
+      "url": "https://vistashops.com/products/spin-and-scrub-mate-cordless-multi-functional-household-cleaning-brush",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "52462312653073",
+          "sku": "723466598750",
+          "name": "BLUE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "52462312685841",
+          "sku": "723466598767",
+          "name": "GREY",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "52462312718609",
+          "sku": "723466598774",
+          "name": "WHITE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3795_1.jpg?v=1759521117",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/pict_10.jpg?v=1759522332",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/pict_11.jpg?v=1759522339"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10475318214929",
+      "title": "Super Breeze Pro Portable Fan 3 Smart Ways to Stay Cool On-the-Go",
+      "category": null,
+      "handle": "super-breeze-pro-3-smart-ways-to-stay-cool-on-the-go",
+      "url": "https://vistashops.com/products/super-breeze-pro-3-smart-ways-to-stay-cool-on-the-go",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4995,
+        4995
+      ],
+      "variants": [
+        {
+          "id": "51713624473873",
+          "sku": "723466596725",
+          "name": "WHISPER PINK",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        },
+        {
+          "id": "51713624506641",
+          "sku": "723466596732",
+          "name": "QUIET WHITE",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        },
+        {
+          "id": "51713624539409",
+          "sku": "723466596749",
+          "name": "COOL GREEN",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_ea46da70-c1cb-4442-8f04-173c1cd9f9f7.jpg?v=1751999594",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2_cba817a1-6cce-484a-8c39-ddd868978013.jpg?v=1751999597",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3_87adae78-8de8-41d7-9ed8-bf2f52e8a064.jpg?v=1751999602"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10439717224721",
+      "title": "Picnic Basket Bluetooth Speaker In 4 Colors",
+      "category": null,
+      "handle": "picnic-basket-bluetooth-speaker-in-4-colors",
+      "url": "https://vistashops.com/products/picnic-basket-bluetooth-speaker-in-4-colors",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        12900,
+        12900
+      ],
+      "variants": [
+        {
+          "id": "51609139609873",
+          "sku": "723466564335",
+          "name": "LIGHT HONEY",
+          "publicPriceCents": 12900,
+          "msrpCents": 12900
+        },
+        {
+          "id": "51609139642641",
+          "sku": "723466564342",
+          "name": "DARK MAHOGANY",
+          "publicPriceCents": 12900,
+          "msrpCents": 12900
+        },
+        {
+          "id": "51609139675409",
+          "sku": "723466564359",
+          "name": "CLEAR WHITE",
+          "publicPriceCents": 12900,
+          "msrpCents": 12900
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9_167ad6f7-d429-43da-8f86-29917295ce42.jpg?v=1748543180",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_eddec961-a9af-4d47-bd93-1c5c26445c1c.jpg?v=1748543193",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2_571ec8db-a044-44c5-be51-8a7d7ddb4cc1.jpg?v=1748543207"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "5975038277",
+      "title": "Ocean Wave Bluetooth Speaker , Clock and Wireless Phone Charger",
+      "category": "Speaker",
+      "handle": "ocean-wave-bluetooth-speaker-clock-and-wireless-phone-charger",
+      "url": "https://vistashops.com/products/ocean-wave-bluetooth-speaker-clock-and-wireless-phone-charger",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        57495,
+        57495
+      ],
+      "variants": [
+        {
+          "id": "19212125637",
+          "sku": "702921574812",
+          "name": "Default Title",
+          "publicPriceCents": 57495,
+          "msrpCents": 57495
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/fe5c0094-1.jpg?v=1793382021",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/fe5c0094-2.jpg?v=1793382024",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/fe5c0094-3.jpg?v=1793382041"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4808670543958",
+      "title": "Bike Speaker and Light With Bluetooth Speaker",
+      "category": "bluetooth speaker",
+      "handle": "bike-speaker-and-light-with-bluetooth-speaker",
+      "url": "https://vistashops.com/products/bike-speaker-and-light-with-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "33014872539222",
+          "sku": "723466572637",
+          "name": "BLACK",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "33014872571990",
+          "sku": "723466572644",
+          "name": "BLUE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "33014872604758",
+          "sku": "723466572651",
+          "name": "GREEN",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2958_1.jpg?v=1594609758",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_bab2bb4e-a27e-4ba9-81d7-600230debe2c.jpg?v=1594610089",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_a095626c-215d-442a-a71b-b2f3c9e84b25.jpg?v=1594610090"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8011635556625",
+      "title": "Kitchen Queen Do It All With This 11-In-1 Kitchen Tool",
+      "category": "KITCHEN TOOLS",
+      "handle": "kitchen-queen-do-it-all-with-this-11-in-1-kitchen-tool",
+      "url": "https://vistashops.com/products/kitchen-queen-do-it-all-with-this-11-in-1-kitchen-tool",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "44021281718545",
+          "sku": "723466584357",
+          "name": "BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "44021281751313",
+          "sku": "723466584364",
+          "name": "WHITE",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "67703352918289",
+          "sku": "929946271315",
+          "name": "Green",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3380-1.jpg?v=1791722130",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3380-2.jpg?v=1791722133"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10055226720529",
+      "title": "Party Starter Wine Bottle Opener",
+      "category": null,
+      "handle": "party-starter-wine-bottle-opener",
+      "url": "https://vistashops.com/products/party-starter-wine-bottle-opener",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        10000,
+        10000
+      ],
+      "variants": [
+        {
+          "id": "50281355444497",
+          "sku": "723466589222",
+          "name": "BLACK",
+          "publicPriceCents": 10000,
+          "msrpCents": 10000
+        },
+        {
+          "id": "50281355477265",
+          "sku": "723466589239",
+          "name": "RED",
+          "publicPriceCents": 10000,
+          "msrpCents": 10000
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3526_1.jpg?v=1725660194"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10344087355665",
+      "title": "Scoop EZ LED Heated Ice Cream Scoop Thermostatic And Rechargeable",
+      "category": "ICECREAM SCOOPER",
+      "handle": "scoop-ezy-led-heated-ice-cream-scoop-thermostatic-and-rechargeable",
+      "url": "https://vistashops.com/products/scoop-ezy-led-heated-ice-cream-scoop-thermostatic-and-rechargeable",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "51307882578193",
+          "sku": "723466593724",
+          "name": "VANILLA WHITE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "51307882610961",
+          "sku": "723466593649",
+          "name": "SILVER",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "51307882643729",
+          "sku": "723466593731",
+          "name": "BLUEBERRY BLUE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "51307882676497",
+          "sku": "723466593717",
+          "name": "NIGHT DELIGHT BLACK",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "51559757709585",
+          "sku": "723466596350",
+          "name": "STRAWBERRY RED",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "51559764459793",
+          "sku": "723466596367",
+          "name": "ORANGE SORBET",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4eb729b7-1.jpg?v=1793782546",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4eb729b7-2.jpg?v=1793782547",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4eb729b7-3.jpg?v=1793782549"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10138247069969",
+      "title": "LED Stereo Bluetooth Speaker Dance To The Beat",
+      "category": null,
+      "handle": "led-stereo-bluetooth-speaker-dance-to-the-beat",
+      "url": "https://vistashops.com/products/led-stereo-bluetooth-speaker-dance-to-the-beat",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        10000,
+        10000
+      ],
+      "variants": [
+        {
+          "id": "50564200595729",
+          "sku": "723466585958",
+          "name": "Default Title",
+          "publicPriceCents": 10000,
+          "msrpCents": 10000
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3427_1.jpg?v=1729898831"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "10123807818001",
+      "title": "CLINGOMATIC Charging Station 3 In 1 Wireless Charger Stand With Halo Light",
+      "category": "CHARGER ACCESSORY",
+      "handle": "clingomatic-charging-station-3-in-1-wireless-charger-stand-with-halo-light",
+      "url": "https://vistashops.com/products/clingomatic-charging-station-3-in-1-wireless-charger-stand-with-halo-light",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "50497400078609",
+          "sku": "723466589260",
+          "name": "WHITE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b8bab75a-1.jpg?v=1793480742",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b8bab75a-2.jpg?v=1793480743",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b8bab75a-3.jpg?v=1793480744"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "2018104965",
+      "title": "Portable Stand And Bluetooth Speaker For Your Smartphone",
+      "category": "Stand",
+      "handle": "portable-stand-and-bluetooth-speaker-for-your-smartphone",
+      "url": "https://vistashops.com/products/portable-stand-and-bluetooth-speaker-for-your-smartphone",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11295,
+        11295
+      ],
+      "variants": [
+        {
+          "id": "5791479237",
+          "sku": "723466565660",
+          "name": "Red",
+          "publicPriceCents": 11295,
+          "msrpCents": 11295
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/16a3be75-1.jpg?v=1793697030",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/16a3be75-2.jpg?v=1793697029"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9398234480913",
+      "title": "Double Sided Touchless Garlic Chopper And Slicer",
+      "category": "Garlic Slicer",
+      "handle": "double-sided-touchless-garlic-chopper-and-slicer",
+      "url": "https://vistashops.com/products/double-sided-touchless-garlic-chopper-and-slicer",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        2595,
+        2595
+      ],
+      "variants": [
+        {
+          "id": "48564679082257",
+          "sku": "723466546638",
+          "name": "Default Title",
+          "publicPriceCents": 2595,
+          "msrpCents": 2595
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1779-1.jpg?v=1791733812",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1779-2.jpg?v=1791733818"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "450395332",
+      "title": "Blink And Slice Speedy Slicer - Slice Your Fruits And Veggies In The Blink Of An Eye",
+      "category": "Slicer",
+      "handle": "blink-and-slice-speedy-slicer-slice-your-fruits-and-veggies-in-the-blink-of-an-eye",
+      "url": "https://vistashops.com/products/blink-and-slice-speedy-slicer-slice-your-fruits-and-veggies-in-the-blink-of-an-eye",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3695,
+        3695
+      ],
+      "variants": [
+        {
+          "id": "1259062300",
+          "sku": "740016265023",
+          "name": "Default Title",
+          "publicPriceCents": 3695,
+          "msrpCents": 3695
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/22dd2b57-1.jpg?v=1793495719",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/22dd2b57-2.jpg?v=1793495721"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4808779923542",
+      "title": "Keep It Cool Mini Personal Air Cooler",
+      "category": "Air Cooler",
+      "handle": "mini-portable-personal-air-cooler",
+      "url": "https://vistashops.com/products/mini-portable-personal-air-cooler",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "33015314088022",
+          "sku": "723466572675",
+          "name": "BLACK",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4e1d272c-1.jpg?v=1793628327",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4e1d272c-2.jpg?v=1793628343",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4e1d272c-3.jpg?v=1793628344"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4836396859478",
+      "title": "Patio Party Solar Bluetooth Speaker",
+      "category": "BLuetooth speaker",
+      "handle": "patio-party-solar-bluetooth-speaker",
+      "url": "https://vistashops.com/products/patio-party-solar-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        5000,
+        5000
+      ],
+      "variants": [
+        {
+          "id": "33111577198678",
+          "sku": "723466573214",
+          "name": "BLACK",
+          "publicPriceCents": 5000,
+          "msrpCents": 5000
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/ddb56236-1.jpg?v=1793726134"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9707791712529",
+      "title": "Thunder Bluetooth Speaker Mini With Dual Connect",
+      "category": null,
+      "handle": "mini-thunder-bluetooth-speaker-with-dual-connect",
+      "url": "https://vistashops.com/products/mini-thunder-bluetooth-speaker-with-dual-connect",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "49316259266833",
+          "sku": "723466588072",
+          "name": "BASIC BLACK",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259299601",
+          "sku": "723466588089",
+          "name": "OCEAN BLUE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259332369",
+          "sku": "723466588096",
+          "name": "SILVER MOON",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259365137",
+          "sku": "723466588102",
+          "name": "GOLDEN NUGGET",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259397905",
+          "sku": "723466588119",
+          "name": "RUBY RED",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259430673",
+          "sku": "723466588126",
+          "name": "ROSE GOLD PINK",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259463441",
+          "sku": "723466588133",
+          "name": "OCEAN BREEZE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259496209",
+          "sku": "723466588140",
+          "name": "SUNRISE GOLD",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259528977",
+          "sku": "723466588157",
+          "name": "SUNSET ORANGE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "49316259561745",
+          "sku": "723466588164",
+          "name": "BLUE SPECTRE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3493_1.jpg?v=1716882533",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/11_bbf73c65-c773-426b-b0a4-0f0215f39331.jpg?v=1725903330",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/13_5e22e11f-242b-4196-beaa-bad269b95211.jpg?v=1725903373"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8917387837713",
+      "title": "Led Light Cluster",
+      "category": null,
+      "handle": "led-light-cluster-1",
+      "url": "https://vistashops.com/products/led-light-cluster-1",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4995,
+        4995
+      ],
+      "variants": [
+        {
+          "id": "47325718053137",
+          "sku": "723466587266",
+          "name": "Default Title",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1_f00a0ac3-8d7d-4753-9527-920423366c68.jpg?v=1696543842",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2_2a7ace64-ba2d-457b-a254-6aca5de1f902.jpg?v=1696543840",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3_8ad5df8e-2e56-4550-ad20-d06f58603f98.jpg?v=1696543841"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1868507316259",
+      "title": "Power Juicer With USB Make Unique Sweet Blends Safely and Quickly HSM",
+      "category": "KITCHEN TOOLS",
+      "handle": "power-juicer-with-usb-make-unique-sweet-blends-safely-and-quickly",
+      "url": "https://vistashops.com/products/power-juicer-with-usb-make-unique-sweet-blends-safely-and-quickly",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        12995,
+        12995
+      ],
+      "variants": [
+        {
+          "id": "15536529408035",
+          "sku": "723466567824",
+          "name": "BLUE",
+          "publicPriceCents": 12995,
+          "msrpCents": 12995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b1e59643-1.jpg?v=1793699133",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b1e59643-2.jpg?v=1793699132",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b1e59643-3.jpg?v=1793699134"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8018926403857",
+      "title": "SOLO Bluetooth Speaker With MP3 Player",
+      "category": null,
+      "handle": "solo-bluetooth-speaker-with-mp3-player",
+      "url": "https://vistashops.com/products/solo-bluetooth-speaker-with-mp3-player",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4995,
+        4995
+      ],
+      "variants": [
+        {
+          "id": "44044436111633",
+          "sku": "740016268048",
+          "name": "LIME GREEN",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        },
+        {
+          "id": "44044436144401",
+          "sku": "740016268031",
+          "name": "CARROT ORANGE",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        },
+        {
+          "id": "44092929179921",
+          "sku": "740016268055",
+          "name": "YELLOW",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/speakers.jpg?v=1669048246"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8018376786193",
+      "title": "Boomerang Ultra High-Quality Bluetooth Speaker With NFC",
+      "category": "Old Catalog",
+      "handle": "boomerang-ultra-high-quality-bluetooth-speaker-with-nfc",
+      "url": "https://vistashops.com/products/boomerang-ultra-high-quality-bluetooth-speaker-with-nfc",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "44042994516241",
+          "sku": "723466584760",
+          "name": "BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/3_22e0679c-36e9-4496-96bf-9533f31067ba.jpg?v=1669194123",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_4a4d1657-6b64-4f8c-9fac-4817a476def3.png?v=1669194123",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/boomberang.png?v=1669194123"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8445798480",
+      "title": "Spiralizer The 3 In 1 Tube Style Grater",
+      "category": "Kitchen Tool",
+      "handle": "spiralizer-the-3-in-1-tube-style-grater",
+      "url": "https://vistashops.com/products/spiralizer-the-3-in-1-tube-style-grater",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3895,
+        3895
+      ],
+      "variants": [
+        {
+          "id": "31024460112",
+          "sku": "723466539333",
+          "name": "Default Title",
+          "publicPriceCents": 3895,
+          "msrpCents": 3895
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f5360380-1.jpg?v=1793762726",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f5360380-2.jpg?v=1793762728",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f5360380-3.jpg?v=1793762729"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6716558661",
+      "title": "I Heart Wine Crystal Heart Wine Stopper",
+      "category": "Wine Stopper",
+      "handle": "i-heart-wine-crystal-heart-wine-stopper",
+      "url": "https://vistashops.com/products/i-heart-wine-crystal-heart-wine-stopper",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3295,
+        3295
+      ],
+      "variants": [
+        {
+          "id": "22577216389",
+          "sku": "702921586129",
+          "name": "Default Title",
+          "publicPriceCents": 3295,
+          "msrpCents": 3295
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/484ccf02-1.jpg?v=1793616317",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/484ccf02-2.jpg?v=1793616330"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1753675989027",
+      "title": "Crunchy Munchy Restaurant Style Vertical Veggie Chopper",
+      "category": "Slicer",
+      "handle": "crunchy-munchy-restaurant-style-vertical-veggie-chopper-1",
+      "url": "https://vistashops.com/products/crunchy-munchy-restaurant-style-vertical-veggie-chopper-1",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        2995,
+        2995
+      ],
+      "variants": [
+        {
+          "id": "14932890124323",
+          "sku": "723466564656",
+          "name": "Default Title",
+          "publicPriceCents": 2995,
+          "msrpCents": 2995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/18b95877-1.jpg?v=1793482815"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6715887877",
+      "title": "Wine And Shine Diamond Wine Stopper",
+      "category": "Wine Stopper",
+      "handle": "wine-and-shine-diamond-wine-stopper",
+      "url": "https://vistashops.com/products/wine-and-shine-diamond-wine-stopper",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3295,
+        3295
+      ],
+      "variants": [
+        {
+          "id": "22574090949",
+          "sku": "702921586143",
+          "name": "Default Title",
+          "publicPriceCents": 3295,
+          "msrpCents": 3295
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/ae64b08e-1.jpg?v=1793450427",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/ae64b08e-2.jpg?v=1793450427"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1687979950115",
+      "title": "5 In 1 Ultimo Multimo Multi Functional Bluetooth Speaker And More",
+      "category": "Electronics",
+      "handle": "5-in-1-ultimo-multimo-multi-functional-bluetooth-speaker-and-more",
+      "url": "https://vistashops.com/products/5-in-1-ultimo-multimo-multi-functional-bluetooth-speaker-and-more",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "14538797482019",
+          "sku": "723466563734",
+          "name": "BLACK",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/6fc35485-1.jpg?v=1793481339",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/6fc35485-2.jpg?v=1793481340",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/6fc35485-3.jpg?v=1793481342"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "449576428",
+      "title": "TULIP Magic Wand -  A Portable Personal Humidifier & Diffuser that fits in your purse or pouch",
+      "category": "Humidifier",
+      "handle": "tulip-magic-wand-a-portable-personal-humidifier-diffuser-that-fits-in-your-purse-or-pouch",
+      "url": "https://vistashops.com/products/tulip-magic-wand-a-portable-personal-humidifier-diffuser-that-fits-in-your-purse-or-pouch",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4395,
+        4395
+      ],
+      "variants": [
+        {
+          "id": "1254540908",
+          "sku": "740016272786",
+          "name": "Pink",
+          "publicPriceCents": 4395,
+          "msrpCents": 4395
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/55d85bf8-1.jpg?v=1793424341",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/55d85bf8-2.jpg?v=1793424343",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/55d85bf8-3.jpg?v=1793424344"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6337540805",
+      "title": "Dual Port Micro USB Flash Storage Memory Drive",
+      "category": "Flash Drive",
+      "handle": "dual-port-micro-usb-flash-storage-memory-drive",
+      "url": "https://vistashops.com/products/dual-port-micro-usb-flash-storage-memory-drive",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3895,
+        3895
+      ],
+      "variants": [
+        {
+          "id": "20839371589",
+          "sku": "702921579336",
+          "name": "8GB",
+          "publicPriceCents": 3895,
+          "msrpCents": 3895
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/27fc8114-1.jpg?v=1793486764",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/27fc8114-2.jpg?v=1793486767",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/27fc8114-3.jpg?v=1793486769"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9125584848",
+      "title": "Salad Lover's Spiral Slicer 2 Blades Handheld And Compact",
+      "category": "Kitchen Tool",
+      "handle": "salad-lovers-spiral-slicer-2-blades-handheld-and-compact",
+      "url": "https://vistashops.com/products/salad-lovers-spiral-slicer-2-blades-handheld-and-compact",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4595,
+        4595
+      ],
+      "variants": [
+        {
+          "id": "36221417552",
+          "sku": "723466544313",
+          "name": "Default Title",
+          "publicPriceCents": 4595,
+          "msrpCents": 4595
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8139d058-1.jpg?v=1793727634",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8139d058-2.jpg?v=1793727636",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8139d058-3.jpg?v=1793727637"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "455522808",
+      "title": "Space Saver 4 in 1 Foldable Slicer and Grater",
+      "category": "Slicer",
+      "handle": "space-saver-4-in-1-foldable-slicer-and-grater",
+      "url": "https://vistashops.com/products/space-saver-4-in-1-foldable-slicer-and-grater",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6895,
+        6895
+      ],
+      "variants": [
+        {
+          "id": "1288404960",
+          "sku": "700000017076",
+          "name": "Default Title",
+          "publicPriceCents": 6895,
+          "msrpCents": 6895
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/33bab801-1.jpg?v=1793759125",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/33bab801-2.jpg?v=1793759127",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/33bab801-3.jpg?v=1793759128"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "2229847365",
+      "title": "Picture Perfect Selfie Clip On LED Light With 4X Wide Angle Lens",
+      "category": "Photo",
+      "handle": "picture-perfect-selfie-clip-on-led-light-with-4x-wide-angle-lens",
+      "url": "https://vistashops.com/products/picture-perfect-selfie-clip-on-led-light-with-4x-wide-angle-lens",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9395,
+        9395
+      ],
+      "variants": [
+        {
+          "id": "6409738693",
+          "sku": "740016248163",
+          "name": "Default Title",
+          "publicPriceCents": 9395,
+          "msrpCents": 9395
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/afa35924-1.jpg?v=1793761816",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/afa35924-2.jpg?v=1793761826",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/afa35924-3.jpg?v=1793761826"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "7736525584",
+      "title": "Seashell Topper Wine Stopper",
+      "category": "Wine Stopper",
+      "handle": "seashell-topper-wine-stopper",
+      "url": "https://vistashops.com/products/seashell-topper-wine-stopper",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        2795,
+        2795
+      ],
+      "variants": [
+        {
+          "id": "24946990352",
+          "sku": "702921586136",
+          "name": "Default Title",
+          "publicPriceCents": 2795,
+          "msrpCents": 2795
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/c5a8b6c8-1.jpg?v=1793729416",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/c5a8b6c8-2.jpg?v=1793729427"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "435791024",
+      "title": "VEGGIE MAGICAL SLICER and Salad Decorator",
+      "category": "Slicer",
+      "handle": "740016239369",
+      "url": "https://vistashops.com/products/740016239369",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1395,
+        1395
+      ],
+      "variants": [
+        {
+          "id": "1267312652",
+          "sku": "740016239369",
+          "name": "Default Title",
+          "publicPriceCents": 1395,
+          "msrpCents": 1395
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/bea6268a-1.jpg?v=1793434523",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/bea6268a-2.png?v=1793434526",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/bea6268a-3.jpg?v=1793434526"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6715952645",
+      "title": "Fine Wine Wine Stopper With A Star",
+      "category": "Wine Stopper",
+      "handle": "fine-wine-wine-stopper-with-a-star",
+      "url": "https://vistashops.com/products/fine-wine-wine-stopper-with-a-star",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3295,
+        3295
+      ],
+      "variants": [
+        {
+          "id": "22574418309",
+          "sku": "702921586112",
+          "name": "Default Title",
+          "publicPriceCents": 3295,
+          "msrpCents": 3295
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4aaea846-1.jpg?v=1793625619",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/4aaea846-2.jpg?v=1793625624"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6716570181",
+      "title": "Love Wine Wine Stopper",
+      "category": "Wine Stopper",
+      "handle": "love-wine-wine-stopper",
+      "url": "https://vistashops.com/products/love-wine-wine-stopper",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        2995,
+        2995
+      ],
+      "variants": [
+        {
+          "id": "22577262917",
+          "sku": "702921586150",
+          "name": "Default Title",
+          "publicPriceCents": 2995,
+          "msrpCents": 2995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/95852245-1.jpg?v=1793646621",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/95852245-2.jpg?v=1793646623"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1185278277",
+      "title": "iPhone and iWatch Docking and Charging Station in Natural Wood",
+      "category": "Charging Dock",
+      "handle": "iphone-and-iwatch-docking-and-charging-station-in-natural-wood",
+      "url": "https://vistashops.com/products/iphone-and-iwatch-docking-and-charging-station-in-natural-wood",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3695,
+        3695
+      ],
+      "variants": [
+        {
+          "id": "3714036933",
+          "sku": "740016253891",
+          "name": "Default Title",
+          "publicPriceCents": 3695,
+          "msrpCents": 3695
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/e86d96c2-1.jpg?v=1793619920",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/e86d96c2-2.jpg?v=1793619921",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/e86d96c2-3.jpg?v=1793619932"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "435793256",
+      "title": "Light Us Stylus with 3 in 1  Features - Stylus, Pen and LED Light",
+      "category": "Stylus",
+      "handle": "740016247135",
+      "url": "https://vistashops.com/products/740016247135",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        2295,
+        2295
+      ],
+      "variants": [
+        {
+          "id": "1201551604",
+          "sku": "740016265887",
+          "name": "Black",
+          "publicPriceCents": 2295,
+          "msrpCents": 2295
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2de0991c-1.jpg?v=1793638834",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2de0991c-23.jpg?v=1793638834",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2de0991c-24.jpg?v=1793638837"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8003495231761",
+      "title": "Dual Boom Bang Bluetooth Speaker",
+      "category": "Old Catalog",
+      "handle": "dual-boom-bluetooth-speaker",
+      "url": "https://vistashops.com/products/dual-boom-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        14995,
+        14995
+      ],
+      "variants": [
+        {
+          "id": "43738271383825",
+          "sku": "723466584036",
+          "name": "Default Title",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3370-1.jpg?v=1791666052",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3370-2.jpg?v=1791666056",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/3370-3.jpg?v=1791666058"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6831150694486",
+      "title": "Bluetooth Speaker With Phone Stand",
+      "category": null,
+      "handle": "bluetooth-speaker-with-phone-stand",
+      "url": "https://vistashops.com/products/bluetooth-speaker-with-phone-stand",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        15000,
+        15000
+      ],
+      "variants": [
+        {
+          "id": "40124001845334",
+          "sku": "702921585368",
+          "name": "BLACK",
+          "publicPriceCents": 15000,
+          "msrpCents": 10000
+        },
+        {
+          "id": "40124001878102",
+          "sku": "702921585375",
+          "name": "BLUE",
+          "publicPriceCents": 15000,
+          "msrpCents": 10000
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1190_1.png?v=1667420605"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "435791572",
+      "title": "Mini Boom Bluetooth Speaker With Touch Screen Controls",
+      "category": "Speaker",
+      "handle": "740016247517",
+      "url": "https://vistashops.com/products/740016247517",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        10795,
+        10795
+      ],
+      "variants": [
+        {
+          "id": "1267883044",
+          "sku": "740016267041",
+          "name": "Default Title",
+          "publicPriceCents": 10795,
+          "msrpCents": 10795
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0ce5bf17-1.jpg?v=1793658321",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0ce5bf17-2.jpg?v=1793658321"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4428584190038",
+      "title": "Cool And Fresh On The Go Humidifier",
+      "category": "Electronics",
+      "handle": "cool-and-fresh-on-the-go-humidifier-with-battery",
+      "url": "https://vistashops.com/products/cool-and-fresh-on-the-go-humidifier-with-battery",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6995,
+        6995
+      ],
+      "variants": [
+        {
+          "id": "40124515024982",
+          "sku": "723466570060",
+          "name": "White",
+          "publicPriceCents": 6995,
+          "msrpCents": 6995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/fa2a2816-1.jpg?v=1793545527"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6831108751446",
+      "title": "Smart Multi Space Saver Grater and chopper",
+      "category": null,
+      "handle": "smart-multi-space-saver-grater-and-chopper",
+      "url": "https://vistashops.com/products/smart-multi-space-saver-grater-and-chopper",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "40123892662358",
+          "sku": "702921569535",
+          "name": "Default Title",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/3_0d7d9457-e024-4084-a68f-61e8a5214cdc.png?v=1667410477",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_c457e440-bd1d-4ef1-b690-a27491acf0a8.jpg?v=1667410477",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_0646009c-3281-4def-9b90-188ba87fa179.png?v=1667410477"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4945066557526",
+      "title": "Mr. Dustbuster Handheld  Cordless Mini Vacume Cleaner For Car And Home",
+      "category": "Car Vaccume",
+      "handle": "mr-dustbuster-handheld-cordless-mini-vacume-cleaner-for-car-and-home",
+      "url": "https://vistashops.com/products/mr-dustbuster-handheld-cordless-mini-vacume-cleaner-for-car-and-home",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "33324548882518",
+          "sku": "723466575140",
+          "name": "BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/21_3793b6d4-9fba-4192-b668-94710cfac63f.jpg?v=1604560692",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/19_20c53a99-4f33-41f7-a752-42a96e26c95b.jpg?v=1604560692",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/4_47511be0-459d-4073-ad57-58cb14281b2c.jpg?v=1604560692"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9914679312",
+      "title": "Misty Mood Maker Humidifier With Aroma Essential Oil Free",
+      "category": "Humidifier",
+      "handle": "misty-mood-maker-humidifier-with-aroma-essential-oil-free",
+      "url": "https://vistashops.com/products/misty-mood-maker-humidifier-with-aroma-essential-oil-free",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9895,
+        9895
+      ],
+      "variants": [
+        {
+          "id": "42393410320",
+          "sku": "723466547697",
+          "name": "Default Title",
+          "publicPriceCents": 9895,
+          "msrpCents": 9895
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2675693f-1.jpg?v=1793662232",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2675693f-2.jpg?v=1793662233",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2675693f-3.jpg?v=1793662234"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6640715205",
+      "title": "Cornucopia Aromatherapy And Humidifier For Fresh Feeling Anytime",
+      "category": "Humidifier",
+      "handle": "cornucopia-aromatherapy-and-humidifier-for-fresh-feeling-anytime",
+      "url": "https://vistashops.com/products/cornucopia-aromatherapy-and-humidifier-for-fresh-feeling-anytime",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7495,
+        7495
+      ],
+      "variants": [
+        {
+          "id": "22247069637",
+          "sku": "702921582305",
+          "name": "Default Title",
+          "publicPriceCents": 7495,
+          "msrpCents": 7495
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8e0a23f1-1.jpg?v=1793550323",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8e0a23f1-2.jpg?v=1793550325",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8e0a23f1-3.jpg?v=1793550326"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4715726209110",
+      "title": "ElePod Magna Sound Bluetooth Speaker And MP3 Player",
+      "category": "BLUETOOTH SPEAKER",
+      "handle": "ele-pod-magna-sound-bluetooth-speaker-and-mp3-player",
+      "url": "https://vistashops.com/products/ele-pod-magna-sound-bluetooth-speaker-and-mp3-player",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6995,
+        6995
+      ],
+      "variants": [
+        {
+          "id": "32567742693462",
+          "sku": "723466571609",
+          "name": "BLACK BEAUTY",
+          "publicPriceCents": 6995,
+          "msrpCents": 6995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/7cf6aacd-1.jpg?v=1793648740",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/7cf6aacd-2.jpg?v=1793648742",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/7cf6aacd-3.jpg?v=1793648743"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "3141642693",
+      "title": "Smart Power Tower for Every Desk at Home or Office Charge any Gadget",
+      "category": "Usb Port Charger",
+      "handle": "smart-power-tower-for-every-desk-at-home-or-office-charge-any-gadget",
+      "url": "https://vistashops.com/products/smart-power-tower-for-every-desk-at-home-or-office-charge-any-gadget",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6395,
+        6395
+      ],
+      "variants": [
+        {
+          "id": "9274328965",
+          "sku": "723466565516",
+          "name": "White",
+          "publicPriceCents": 6395,
+          "msrpCents": 6395
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/SmartPower_Tower_for_every_desk_at_home_or_office_charge3.jpg?v=1464818947",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/SmartPower_Tower_for_every_desk_at_home_or_office_charge1.jpg?v=1464818945",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/SmartPower_Tower_for_every_desk_at_home_or_office_charge2.jpg?v=1464818946"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "5782420805",
+      "title": "Pretty Prickly Pineapple Peeler The 4P Tool",
+      "category": "Peeler",
+      "handle": "pretty-prickly-pineapple-peeler-the-4p-tool",
+      "url": "https://vistashops.com/products/pretty-prickly-pineapple-peeler-the-4p-tool",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3595,
+        3595
+      ],
+      "variants": [
+        {
+          "id": "18332885829",
+          "sku": "702921569153",
+          "name": "Default Title",
+          "publicPriceCents": 3595,
+          "msrpCents": 3595
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f3f93de8-1.jpg?v=1793702424",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f3f93de8-2.jpg?v=1793702424",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f3f93de8-3.jpg?v=1793702426"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1748283457571",
+      "title": "Music Manager Bluetooth Speaker And Subwoofer",
+      "category": null,
+      "handle": "music-manager-bluetooth-speaker-and-subwoofer-1",
+      "url": "https://vistashops.com/products/music-manager-bluetooth-speaker-and-subwoofer-1",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3995,
+        3995
+      ],
+      "variants": [
+        {
+          "id": "14887251443747",
+          "sku": "723466566209",
+          "name": "GEOMETRIC RED",
+          "publicPriceCents": 3995,
+          "msrpCents": 3995
+        },
+        {
+          "id": "14887251476515",
+          "sku": "723466566216",
+          "name": "GEOMETRIC BLUE",
+          "publicPriceCents": 3995,
+          "msrpCents": 3995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/MAIN_8a1916ca-477f-4b51-a940-016e664b6473.jpg?v=1579541612",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/9_d990fd47-0d1c-43c0-8947-8c0b93b663ec.jpg?v=1579541618",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/10_18c2a8a3-bb33-416a-b049-d7146df2c1c6.jpg?v=1579541618"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "592665215011",
+      "title": "LED LIGHT BULB W/ RADAR MOTION SENSOR 180 Deg 5w/50 Watts",
+      "category": "Electronics",
+      "handle": "led-light-bulb-w-radar-motion-sensor-180-deg-5w-50-watts",
+      "url": "https://vistashops.com/products/led-light-bulb-w-radar-motion-sensor-180-deg-5w-50-watts",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        3500,
+        3500
+      ],
+      "variants": [
+        {
+          "id": "7192733024291",
+          "sku": "723466557092",
+          "name": "BRIGHT WHITE (DAYLIGHT) / SINGLE",
+          "publicPriceCents": 3500,
+          "msrpCents": 3500
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0c74efd7-1.jpg?v=1793635242",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0c74efd7-2.jpg?v=1793635243",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0c74efd7-3.jpg?v=1793635244"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6817027850326",
+      "title": "Cork Mill Easy Wine Bottle Opener",
+      "category": null,
+      "handle": "cork-mill-easy-wine-bottle-opener",
+      "url": "https://vistashops.com/products/cork-mill-easy-wine-bottle-opener",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        5995,
+        5995
+      ],
+      "variants": [
+        {
+          "id": "40083738755158",
+          "sku": "723466539326",
+          "name": "Default Title",
+          "publicPriceCents": 5995,
+          "msrpCents": 5995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_4a255fb0-85cc-4e9a-b80d-75133be56c18.jpg?v=1664808827",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_d3a62c3a-8baf-4735-91ff-e009d78c1eb3.jpg?v=1664808826",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/3_3a9a0960-db3b-498a-bf1a-ad7675ee5234.jpg?v=1664808829"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6781237723222",
+      "title": "PureTech Ultrasonic Fruits And Veggie Cleaner",
+      "category": "Veggie Cleaner",
+      "handle": "puretech-ultrasonic-fruits-and-veggie-cleaner",
+      "url": "https://vistashops.com/products/puretech-ultrasonic-fruits-and-veggie-cleaner",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        17995,
+        17995
+      ],
+      "variants": [
+        {
+          "id": "39934788894806",
+          "sku": "723466582728",
+          "name": "BLUE",
+          "publicPriceCents": 17995,
+          "msrpCents": 17995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/49ca7440-1.jpg?v=1793423740",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/49ca7440-2.jpg?v=1793423741",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/49ca7440-3.jpg?v=1793423743"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6771903004758",
+      "title": "3 IN 1 360 Self Videographer Bluetooth Speaker And Remote Control",
+      "category": "360 Auto Stand",
+      "handle": "3-in-1-360-self-videographer-with-remote-control",
+      "url": "https://vistashops.com/products/3-in-1-360-self-videographer-with-remote-control",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        14995,
+        14995
+      ],
+      "variants": [
+        {
+          "id": "39905143849046",
+          "sku": "723466582483",
+          "name": "WHITE",
+          "publicPriceCents": 14995,
+          "msrpCents": 14995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/12_46b8acc3-6e9e-4133-bfc0-96b4179bef24.jpg?v=1655188329",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_b66083e3-e915-4e90-8e60-3771bf6f99ab.jpg?v=1655188329",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_a5dd26a9-fd2b-4615-8cef-7270381b5496.jpg?v=1655188329"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6771788021846",
+      "title": "Retro Look FM Radio And Bluetooth Speaker",
+      "category": null,
+      "handle": "retro-look-fm-radio-and-bluetooth-speaker",
+      "url": "https://vistashops.com/products/retro-look-fm-radio-and-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "39904876691542",
+          "sku": "723466582391",
+          "name": "BLACK",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876658774",
+          "sku": "723466582384",
+          "name": "BLUE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876724310",
+          "sku": "723466582407",
+          "name": "GRAY",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876626006",
+          "sku": "723466582377",
+          "name": "GREEN",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876822614",
+          "sku": "723466582421",
+          "name": "ORANGE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876986454",
+          "sku": "723466582476",
+          "name": "BLACK W/HANDLE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876953686",
+          "sku": "723466582469",
+          "name": "GREEN W/HANDLE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876855382",
+          "sku": "723466582438",
+          "name": "MINT W/HANDLE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876789846",
+          "sku": "723466582414",
+          "name": "PINK W/HANDLE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "39904876920918",
+          "sku": "723466582452",
+          "name": "TAN W/HANDLE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/3329_1.jpg?v=1655164336",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_3ef8ac54-8cee-4bee-af0f-8271baa81494.jpg?v=1655164475",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_f542f3a3-2fcc-4b0c-a370-14e8c78338b4.jpg?v=1655164476"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4928232915030",
+      "title": "Quick Chop Powered Herbs,Veggie Chopper And Salsa Maker",
+      "category": "VEGGIE CHOPPER SALSA MAKER",
+      "handle": "quick-chop-powered-herbs-veggie-chopper-and-salsa-maker",
+      "url": "https://vistashops.com/products/quick-chop-powered-herbs-veggie-chopper-and-salsa-maker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "33296584376406",
+          "sku": "723466574839",
+          "name": "WHITE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/29937561-1.jpg?v=1793425230",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/29937561-2.jpg?v=1793425232",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/29937561-3.jpg?v=1793425233"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6763759599702",
+      "title": "Wood Look Retro Bluetooth Speaker",
+      "category": null,
+      "handle": "wood-look-retro-bluetooth-speaker",
+      "url": "https://vistashops.com/products/wood-look-retro-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "39855586771030",
+          "sku": "723466582162",
+          "name": "PINE YELLOW",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "39855586738262",
+          "sku": "723466582155",
+          "name": "MAHOGANY BROWN",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "39855586803798",
+          "sku": "723466582179",
+          "name": "BIRCHWOOD  BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/11_5e74458c-af5e-4639-b822-e4aef3365b55.jpg?v=1653611472",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_962f67e5-d531-4385-b0f4-7e9571a84466.jpg?v=1653611472",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_84a160a8-d8df-441c-8ea1-dede3e51f2ce.jpg?v=1653611472"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6742017409110",
+      "title": "Broadcaster Bluetooth Speaker Great Portable Sound",
+      "category": null,
+      "handle": "broadcaster-bluetooth-speaker-great-portable-sound",
+      "url": "https://vistashops.com/products/broadcaster-bluetooth-speaker-great-portable-sound",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        15000,
+        15000
+      ],
+      "variants": [
+        {
+          "id": "39806437458006",
+          "sku": "723466581615",
+          "name": "Black",
+          "publicPriceCents": 15000,
+          "msrpCents": 15000
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/3283_1.jpg?v=1650655111"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6739406454870",
+      "title": "Deep Clean Apple Airpod Cleaner",
+      "category": null,
+      "handle": "deep-clean-apple-airpod-cleaner-1",
+      "url": "https://vistashops.com/products/deep-clean-apple-airpod-cleaner-1",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1995,
+        1995
+      ],
+      "variants": [
+        {
+          "id": "39807915262038",
+          "sku": "723466583725",
+          "name": "WHITE / Single",
+          "publicPriceCents": 1995,
+          "msrpCents": 1995
+        },
+        {
+          "id": "39807915294806",
+          "sku": "723466583718",
+          "name": "BLACK / Single",
+          "publicPriceCents": 1995,
+          "msrpCents": 1995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/7_ce6a420c-517b-4431-8864-f4f0107b2d73.jpg?v=1650859446",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_3ca8209c-0b26-4b94-9a92-6f92b3b14d0d.jpg?v=1650859446",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_60523ae1-eebc-45fa-a4f9-e60ac12ea201.jpg?v=1650859446"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6547221938262",
+      "title": "Bass Booster Bluetooth Speaker",
+      "category": null,
+      "handle": "bass-booster-bluetooth-speaker",
+      "url": "https://vistashops.com/products/bass-booster-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6995,
+        6995
+      ],
+      "variants": [
+        {
+          "id": "39277312442454",
+          "sku": "723466577236",
+          "name": "BASIC BLACK",
+          "publicPriceCents": 6995,
+          "msrpCents": 6995
+        },
+        {
+          "id": "39277312475222",
+          "sku": "723466577243",
+          "name": "ROYAL BLUE",
+          "publicPriceCents": 6995,
+          "msrpCents": 6995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/8_c42605cd-a263-4985-9dcb-3c62498ad506.jpg?v=1626215126",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/Groupshot.jpg?v=1626215242",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/12_1f24d1ba-2bbf-42d9-bd4b-0cbeda6297bc.jpg?v=1626215242"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1749023195171",
+      "title": "Olden Golden Bluetooth Speaker",
+      "category": null,
+      "handle": "olden-golden-bluetooth-speaker",
+      "url": "https://vistashops.com/products/olden-golden-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "39358347477078",
+          "sku": "723466577458",
+          "name": "BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "39358347509846",
+          "sku": "723466577465",
+          "name": "BLUE",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "39358347542614",
+          "sku": "723466577472",
+          "name": "RED",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        },
+        {
+          "id": "39358347575382",
+          "sku": "723466577489",
+          "name": "WHITE",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/1_364c1c1d-dd1f-4c97-9c5d-7a4f4c69de12.jpg?v=1620365694",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/2_0b47bb82-0d38-47ae-942b-7ea274472c40.jpg?v=1620365694",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/3_e1f0d37e-2b94-4c1f-bac8-5688e7356380.jpg?v=1620365694"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6543629156438",
+      "title": "Moonlit Soft Glow LED Light, Wireless Phone Charger And Stand",
+      "category": "WIRELESS CHARGER",
+      "handle": "moonlit-wireless-phone-charger-and-soft-glow-led-light",
+      "url": "https://vistashops.com/products/moonlit-wireless-phone-charger-and-soft-glow-led-light",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        12995,
+        12995
+      ],
+      "variants": [
+        {
+          "id": "39268326047830",
+          "sku": "723466577083",
+          "name": "BLACK ECLIPSE",
+          "publicPriceCents": 12995,
+          "msrpCents": 12995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b054d10c-1.jpg?v=1793641262",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b054d10c-2.jpg?v=1793641262",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/b054d10c-3.jpg?v=1793641264"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4947795345494",
+      "title": "Magnetic Power Tiles 4 In 1 Wireless Charging Station",
+      "category": "CHARGING STATION",
+      "handle": "magnetic-power-tiles-4-in-1-wireless-charging-station",
+      "url": "https://vistashops.com/products/magnetic-power-tiles-4-in-1-wireless-charging-station",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        9995,
+        9995
+      ],
+      "variants": [
+        {
+          "id": "33329736613974",
+          "sku": "723466575270",
+          "name": "BLACK",
+          "publicPriceCents": 9995,
+          "msrpCents": 9995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/84fea987-1.jpg?v=1793652934",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/84fea987-2.jpg?v=1793652936",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/84fea987-3.jpg?v=1793652936"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4890119700566",
+      "title": "Self Video Portrait Soft Halo Light Stand With Dual LED Light And Bluetooth Remote",
+      "category": "LED light stand with Remote",
+      "handle": "self-video-portrait-with-dual-led-bluetooth-light-and-stand",
+      "url": "https://vistashops.com/products/self-video-portrait-with-dual-led-bluetooth-light-and-stand",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        12995,
+        12995
+      ],
+      "variants": [
+        {
+          "id": "33245317496918",
+          "sku": "723466574006",
+          "name": "BLACK",
+          "publicPriceCents": 12995,
+          "msrpCents": 12995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8037d7ae-1.jpg?v=1793730054",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8037d7ae-2.jpg?v=1793730056",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/8037d7ae-3.jpg?v=1793730058"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4655238250582",
+      "title": "Mistyrious Essential Oil Humidifier Natural Oak Design With Easy Remote",
+      "category": "Humidifier",
+      "handle": "mistyrious-essential-oil-humidifier-natural-oak-design-with-easy-remote",
+      "url": "https://vistashops.com/products/mistyrious-essential-oil-humidifier-natural-oak-design-with-easy-remote",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "33523679526998",
+          "sku": "723466571166",
+          "name": "OAK LIKE",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        },
+        {
+          "id": "33523679559766",
+          "sku": "723466571159",
+          "name": "MAHOGANY LOOK",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/94e10364-1.jpg?v=1793725290",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/94e10364-2.jpg?v=1793725291",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/94e10364-3.jpg?v=1793725293"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4629286649942",
+      "title": "Executive Shelf Multi Charge Wall Outlet",
+      "category": "Electronics",
+      "handle": "executive-shelf-multi-charge-wall-outlet-1",
+      "url": "https://vistashops.com/products/executive-shelf-multi-charge-wall-outlet-1",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "32207789850710",
+          "sku": "723466570992",
+          "name": "Default Title",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2986a850-1.jpg?v=1793576728",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2986a850-2.jpg?v=1793576728",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2986a850-3.jpg?v=1793576729"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4341097594966",
+      "title": "Tiki Tiki To To Outdoor LED Torch With Bluetooth Speaker",
+      "category": "Electronics",
+      "handle": "tiki-tiki-to-to-outdoor-led-torch-with-bluetooth-speaker",
+      "url": "https://vistashops.com/products/tiki-tiki-to-to-outdoor-led-torch-with-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        11995,
+        11995
+      ],
+      "variants": [
+        {
+          "id": "31105925873750",
+          "sku": "723466566865",
+          "name": "Default Title",
+          "publicPriceCents": 11995,
+          "msrpCents": 11995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2b237317-1.jpg?v=1793469943",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2b237317-2.jpg?v=1793469944",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2b237317-3.jpg?v=1793469946"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "4463528378454",
+      "title": "Pour And Preserve Set of 4 Foil Cutter Air Wine Opener Aerator And Wine Stopper",
+      "category": "BAR TOOLS",
+      "handle": "air-wine-opener-and-preserver",
+      "url": "https://vistashops.com/products/air-wine-opener-and-preserver",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4995,
+        4995
+      ],
+      "variants": [
+        {
+          "id": "31632717742166",
+          "sku": "723466570398",
+          "name": "Default Title",
+          "publicPriceCents": 4995,
+          "msrpCents": 4995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9d6a9a4f-1.jpg?v=1793697624",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9d6a9a4f-2.jpg?v=1793697625",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9d6a9a4f-3.jpg?v=1793697628"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1768105869347",
+      "title": "Little Wonder Solo Stereo Multi Connect Bluetooth Speaker",
+      "category": null,
+      "handle": "little-wonder-solo-stereo-multi-connect-bluetooth-speaker",
+      "url": "https://vistashops.com/products/little-wonder-solo-stereo-multi-connect-bluetooth-speaker",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "15013670322211",
+          "sku": "723466566964",
+          "name": "BLACK",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "15013670354979",
+          "sku": "723466566971",
+          "name": "GOLD",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "15013670387747",
+          "sku": "723466566988",
+          "name": "SILVER",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "15013670420515",
+          "sku": "723466566995",
+          "name": "ROSEGOLD",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "15013670453283",
+          "sku": "723466567008",
+          "name": "METALLIC BLUE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        },
+        {
+          "id": "51798826090769",
+          "sku": "723466597180",
+          "name": "RED",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/mini-speaker_7.jpg?v=1561065090",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/mini-speaker_1.jpg?v=1561065090",
+        "https://cdn.shopify.com/s/files/1/0778/5801/products/mini-speaker_2.jpg?v=1561065090"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1726847615011",
+      "title": "Latte Lover's Coffee Design Topper Tool In 2 Pak",
+      "category": "BAR TOOLS",
+      "handle": "latte-lovers-coffee-design-topper-tool",
+      "url": "https://vistashops.com/products/latte-lovers-coffee-design-topper-tool",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1695,
+        1695
+      ],
+      "variants": [
+        {
+          "id": "14741018411043",
+          "sku": "723466564663",
+          "name": "Default Title",
+          "publicPriceCents": 1695,
+          "msrpCents": 1695
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2b230bf3-1.jpg?v=1793633137",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2b230bf3-2.jpg?v=1793633138",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/2b230bf3-3.jpg?v=1793633139"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9876527056",
+      "title": "4 in 1 Expert Multitasker Wall Power Adapter Socket And Phone Charger With Night Light Function",
+      "category": "Wall Charger",
+      "handle": "4-in-1-expert-multitasker-wall-power-adapter-socket-and-phone-charger-with-night-light-function",
+      "url": "https://vistashops.com/products/4-in-1-expert-multitasker-wall-power-adapter-socket-and-phone-charger-with-night-light-function",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6495,
+        6495
+      ],
+      "variants": [
+        {
+          "id": "41888457808",
+          "sku": "723466547925",
+          "name": "Default Title",
+          "publicPriceCents": 6495,
+          "msrpCents": 6495
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1a1347d8-1.jpg?v=1793519426",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1a1347d8-2.jpg?v=1793519427",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1a1347d8-3.jpg?v=1793519428"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9623827600",
+      "title": "Master Chop The Quick Easy Food Prep Dicer And Chopper",
+      "category": "Kitchen Tool",
+      "handle": "master-chop-the-quick-easy-food-prep-dicer-and-chopper",
+      "url": "https://vistashops.com/products/master-chop-the-quick-easy-food-prep-dicer-and-chopper",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6895,
+        6895
+      ],
+      "variants": [
+        {
+          "id": "40210174416",
+          "sku": "723466546478",
+          "name": "Default Title",
+          "publicPriceCents": 6895,
+          "msrpCents": 6895
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/d4e5fd5b-1.jpg?v=1793655046",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/d4e5fd5b-2.jpg?v=1793655048",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/d4e5fd5b-3.jpg?v=1793655048"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "9306513488",
+      "title": "Aromita Humidifier And Scents Diffuser For Your Wellness",
+      "category": "Humidifier",
+      "handle": "aromita-diffuser-6-free-organic-aroma-scents-for-your-wellness",
+      "url": "https://vistashops.com/products/aromita-diffuser-6-free-organic-aroma-scents-for-your-wellness",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        4999,
+        4999
+      ],
+      "variants": [
+        {
+          "id": "40046390149206",
+          "sku": "723466543675",
+          "name": "MAHOGANY RED",
+          "publicPriceCents": 4999,
+          "msrpCents": 4999
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/a37eb728-1.jpg?v=1793591128",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/a37eb728-2.jpg?v=1793591130",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/a37eb728-3.jpg?v=1793591132"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "8712388944",
+      "title": "Tailgate Buddy Bottle Opener And Collector",
+      "category": "Kitchen Tool",
+      "handle": "bar-buddy-bottle-opener-and-collector",
+      "url": "https://vistashops.com/products/bar-buddy-bottle-opener-and-collector",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1995,
+        1995
+      ],
+      "variants": [
+        {
+          "id": "40076954370134",
+          "sku": "723466568715",
+          "name": "Single",
+          "publicPriceCents": 1995,
+          "msrpCents": 1995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f81efd9d-1.jpg?v=1793445664",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f81efd9d-2.jpg?v=1793445668",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/f81efd9d-3.jpg?v=1793445669"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "6069843589",
+      "title": "Smart Power 6 USB Colorful Tower for Every Desk at Home or Office charge any Gadget",
+      "category": "Electronics",
+      "handle": "smart-power-6-usb-colorful-tower-for-every-desk-at-home-or-office-charge-any-gadget",
+      "url": "https://vistashops.com/products/smart-power-6-usb-colorful-tower-for-every-desk-at-home-or-office-charge-any-gadget",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        7995,
+        7995
+      ],
+      "variants": [
+        {
+          "id": "19634426821",
+          "sku": "702921568224",
+          "name": "BLUE",
+          "publicPriceCents": 7995,
+          "msrpCents": 7995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9dceb8c0-1.jpg?v=1793742627",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9dceb8c0-2.jpg?v=1793742640",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9dceb8c0-3.jpg?v=1793742642"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "5782317445",
+      "title": "Slinky Waterproof Bluetooth Speaker Sports Edition",
+      "category": "Speaker",
+      "handle": "slinky-waterproof-bluetooth-speaker-sports-edition",
+      "url": "https://vistashops.com/products/slinky-waterproof-bluetooth-speaker-sports-edition",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        12995,
+        12995
+      ],
+      "variants": [
+        {
+          "id": "18332262149",
+          "sku": "723466564298",
+          "name": "Neon Blue",
+          "publicPriceCents": 12995,
+          "msrpCents": 12995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1e547795-1.jpg?v=1793736623",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1e547795-2.jpg?v=1793736624",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/1e547795-3.jpg?v=1793736631"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "5659910021",
+      "title": "WOWZY RED/STELL Watermelon or any Melon Slicer and Cake With Mellon Baller And Fruit Carver",
+      "category": "Slicer",
+      "handle": "wowzy-red-watermelon-or-any-melon-slicer-and-cake-cutter",
+      "url": "https://vistashops.com/products/wowzy-red-watermelon-or-any-melon-slicer-and-cake-cutter",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1995,
+        1995
+      ],
+      "variants": [
+        {
+          "id": "17897689989",
+          "sku": "702921568781",
+          "name": "w/ Red Silicone Grip Handle",
+          "publicPriceCents": 1995,
+          "msrpCents": 1995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9a61c80d-1.jpg?v=1793455241",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9a61c80d-2.jpg?v=1793455242",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/9a61c80d-3.jpg?v=1793455243"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "5504771525",
+      "title": "GO GREEN Veggie 4 in 1 Grinder, Slicer, Cutter And Shredder",
+      "category": "CHOPPER",
+      "handle": "go-green-veggie-4-in-1-grinder-slicer-cutter-and-shredder",
+      "url": "https://vistashops.com/products/go-green-veggie-4-in-1-grinder-slicer-cutter-and-shredder",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        6995,
+        6995
+      ],
+      "variants": [
+        {
+          "id": "17308985157",
+          "sku": "740016275336",
+          "name": "Default Title",
+          "publicPriceCents": 6995,
+          "msrpCents": 6995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/bdac5a0f-1.jpg?v=1793603720",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/bdac5a0f-2.jpg?v=1793603721"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "2644968645",
+      "title": "Super De Duper 3 In 1 Master Grater Peeler Slicer",
+      "category": "Slicer",
+      "handle": "super-de-duper-3-in-1-master-grater-peeler-slicer",
+      "url": "https://vistashops.com/products/super-de-duper-3-in-1-master-grater-peeler-slicer",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        2995,
+        2995
+      ],
+      "variants": [
+        {
+          "id": "7704949189",
+          "sku": "723466565561",
+          "name": "Sea Blue",
+          "publicPriceCents": 2995,
+          "msrpCents": 2995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0b8487ed-1.jpg?v=1793437547",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0b8487ed-2.jpg?v=1793437548",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0b8487ed-3.jpg?v=1793437549"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "2008576517",
+      "title": "Solar Powered DragonFly LED Light String",
+      "category": "LED Light",
+      "handle": "solar-powered-firefly-led-light-string",
+      "url": "https://vistashops.com/products/solar-powered-firefly-led-light-string",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        5995,
+        5995
+      ],
+      "variants": [
+        {
+          "id": "5747679557",
+          "sku": "740016249177",
+          "name": "Bright White",
+          "publicPriceCents": 5995,
+          "msrpCents": 5995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0c7ccb39-1.jpg?v=1793752239",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0c7ccb39-2.jpg?v=1793752241",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0c7ccb39-3.jpg?v=1793752243"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "1523895304227",
+      "title": "Essential Kitchen  Five Gadget Bundle",
+      "category": "Bundle",
+      "handle": "essential-kitchen-gadget-bundle-4-gadget-set",
+      "url": "https://vistashops.com/products/essential-kitchen-gadget-bundle-4-gadget-set",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        8995,
+        8995
+      ],
+      "variants": [
+        {
+          "id": "13828434296867",
+          "sku": "700000006407",
+          "name": "Default Title",
+          "publicPriceCents": 8995,
+          "msrpCents": 8995
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0a56bee9-1.jpg?v=1793575524",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0a56bee9-2.jpg?v=1793575524",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0a56bee9-3.jpg?v=1793575524"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    },
+    {
+      "provider": "VistaShops",
+      "productId": "680006212",
+      "title": "Go Bananas Over The Bite Size Banana Slicer",
+      "category": "Slicer",
+      "handle": "go-bananas-over-the-bite-size-banana-slicer",
+      "url": "https://vistashops.com/products/go-bananas-over-the-bite-size-banana-slicer",
+      "observedAt": "2026-11-29",
+      "publicAvailable": true,
+      "publicPriceRangeCents": [
+        1895,
+        1895
+      ],
+      "variants": [
+        {
+          "id": "2175118724",
+          "sku": "700000007435",
+          "name": "Default Title",
+          "publicPriceCents": 1895,
+          "msrpCents": 1895
+        }
+      ],
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0494908d-1.jpg?v=1793601022",
+        "https://cdn.shopify.com/s/files/1/0778/5801/files/0494908d-2.jpg?v=1793601025"
+      ],
+      "stock": null,
+      "wholesaleCost": null,
+      "shipping": null,
+      "photoRights": null,
+      "searchVolume": null,
+      "saleApproved": false,
+      "state": "public_catalog_candidate"
+    }
+  ]
+}
