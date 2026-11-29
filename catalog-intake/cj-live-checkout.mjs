@@ -6,7 +6,7 @@ const validZip=s=>typeof s==="string"&&/^\d{5}$/.test(s);
 const validRequest=s=>typeof s==="string"&&/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(s);
 const nowIso=()=>new Date().toISOString();
 export function liveConfig(env){
- if(env.HGD_LIVE_CHECKOUT!=="enabled"||env.HGD_LIVE_AUTOMATIC_TAX!=="enabled"||!env.HGD_LIVE_ORDERS_DB||!env.HGD_CATALOG_DB||!env.HOME_CATALOG||typeof env.HGD_STRIPE_LIVE_KEY!=="string"||!/^(?:sk|rk)_live_/.test(env.HGD_STRIPE_LIVE_KEY)||typeof env.HGD_LIVE_WEBHOOK_SECRET!=="string"||!env.HGD_LIVE_WEBHOOK_SECRET.startsWith("whsec_"))return null;
+ if(env.HGD_LIVE_CHECKOUT!=="enabled"||env.HGD_FULFILLMENT_READY!=="enabled"||env.HGD_LIVE_AUTOMATIC_TAX!=="enabled"||!env.HGD_LIVE_ORDERS_DB||!env.HGD_CATALOG_DB||!env.HOME_CATALOG||typeof env.HGD_STRIPE_LIVE_KEY!=="string"||!/^(?:sk|rk)_live_/.test(env.HGD_STRIPE_LIVE_KEY)||typeof env.HGD_LIVE_WEBHOOK_SECRET!=="string"||!env.HGD_LIVE_WEBHOOK_SECRET.startsWith("whsec_"))return null;
  return {key:env.HGD_STRIPE_LIVE_KEY,account:"acct_1TdqpyGz3eX0vCtE"};
 }
 export function checkoutQuote(record,quote,zip,now=Date.now()){
@@ -27,12 +27,14 @@ export async function createCheckout(request,env,fetcher=fetch){
  if(request.method!=="POST"||request.headers.get("Origin")!=="https://shop.homegadgetdeals.com")return fail(405,"Invalid checkout request");
  const key=request.headers.get("X-HGD-Checkout-Request");
  if(!validRequest(key))return fail(400,"Invalid checkout request");
- const raw=await request.text();
- if(raw.length>1024)return fail(413,"Invalid request");
+ if(!request.body||Number(request.headers.get("Content-Length")||0)>1024)return fail(413,"Invalid request");
+ const reader=request.body.getReader(),parts=[];let bytes=0;
+ try{while(true){const chunk=await reader.read();if(chunk.done)break;bytes+=chunk.value.byteLength;if(bytes>1024){await reader.cancel();return fail(413,"Invalid request")}parts.push(chunk.value)}}catch{return fail(400,"Invalid request")}
+ const payload=new Uint8Array(bytes);let offset=0;for(const chunk of parts){payload.set(chunk,offset);offset+=chunk.byteLength}const raw=new TextDecoder().decode(payload);
  let input;try{input=JSON.parse(raw)}catch{return fail(400,"Invalid request")}
  if(!validId(input?.id)||!validZip(input?.zip))return fail(400,"Invalid product or ZIP");
  // Durable claim precedes the supplier call and prevents accidental replay.
- const claim=await env.HGD_LIVE_ORDERS_DB.prepare("INSERT OR IGNORE INTO hgd_live_checkout_attempts(request_id,product_id,zip,created_at) VALUES(?,?,?,?)").bind(key,input.id,input.zip,nowIso()).run();
+ const claim=await env.HGD_LIVE_ORDERS_DB.prepare("INSERT OR IGNORE INTO hgd_live_checkout_attempts(request_id,product_id,zip,created_at) SELECT ?,?,?,? WHERE (SELECT count(*) FROM hgd_live_checkout_attempts WHERE created_at>=?)<120").bind(key,input.id,input.zip,nowIso(),new Date(Date.now()-3600000).toISOString()).run();
  if(claim.meta?.changes!==1)return fail(409,"Checkout request was already processed");
  try{
   const row=await env.HGD_CATALOG_DB.prepare("SELECT record_json FROM reviewed_supplier_products WHERE lower(product_id)=?").bind(input.id.slice(3)).first();
