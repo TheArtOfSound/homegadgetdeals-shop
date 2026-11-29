@@ -1,0 +1,6 @@
+{
+  "requestedAt": "2026-11-29",
+  "target": 500,
+  "mode": "read_only",
+  "purpose": "First authorized catalog discovery attempt; no payment or publishing"
+}
