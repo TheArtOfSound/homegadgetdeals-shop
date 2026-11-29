@@ -74,3 +74,42 @@ export function reconcilePaidSession(session,order){
  if(address?.country!=="US"||typeof address.postal_code!=="string")return {status:"manual_review",reason:"shipping_address_unavailable"};
  return address.postal_code.slice(0,5)===order.zip?{status:"paid_pending_fulfillment",reason:null}:{status:"manual_review",reason:"shipping_zip_changed"};
 }
+
+export async function receiveLiveWebhook(request,env,fetcher=fetch){
+ const reply=(status,body)=>Response.json(body,{status,headers:{"cache-control":"no-store"}});
+ const config=liveConfig(env);
+ if(!config)return reply(404,{error:"Not found"});
+ if(request.method!=="POST")return reply(405,{error:"POST required"});
+ const parts=(request.headers.get("Stripe-Signature")||"").split(",").map(p=>p.trim().split("="));
+ const t=parts.find(p=>p[0]==="t")?.[1],hashes=parts.filter(p=>p[0]==="v1"&&/^[a-f0-9]{64}$/i.test(p[1]||"")).map(p=>p[1]);
+ if(!t||!/^\d{1,12}$/.test(t)||Math.abs(Date.now()/1000-Number(t))>300||!hashes.length||!request.body)return reply(400,{error:"Invalid signature"});
+ const reader=request.body.getReader(),chunks=[];let n=0;
+ try{while(true){const v=await reader.read();if(v.done)break;n+=v.value.byteLength;if(n>262144){await reader.cancel();return reply(413,{error:"Payload too large"})}chunks.push(v.value)}}catch{return reply(400,{error:"Invalid payload"})}
+ const prefix=new TextEncoder().encode(t+"."),signed=new Uint8Array(prefix.length+n);signed.set(prefix);let offset=prefix.length;
+ for(const chunk of chunks){signed.set(chunk,offset);offset+=chunk.byteLength}
+ let verified=false;
+ try{const k=await crypto.subtle.importKey("raw",new TextEncoder().encode(env.HGD_LIVE_WEBHOOK_SECRET),{name:"HMAC",hash:"SHA-256"},false,["verify"]);for(const h of hashes){if(await crypto.subtle.verify("HMAC",k,Uint8Array.from(h.match(/../g),v=>parseInt(v,16)),signed))verified=true}}catch{}
+ if(!verified)return reply(400,{error:"Invalid signature"});
+ let event;try{event=JSON.parse(new TextDecoder().decode(signed.subarray(prefix.length)))}catch{return reply(400,{error:"Invalid JSON"})}
+ if(event.livemode!==true)return reply(400,{error:"Live events only"});
+ if(!["checkout.session.completed","checkout.session.async_payment_succeeded"].includes(event.type))return reply(200,{received:true});
+ const session=event.data?.object;
+ if(session?.metadata?.store!=="homegadgetdeals"||session.payment_status!=="paid")return reply(200,{received:true});
+ if(typeof event.id!=="string"||!event.id.startsWith("evt_")||typeof session.id!=="string"||!/^cs_live_[A-Za-z0-9_]+$/.test(session.id))return reply(400,{error:"Invalid event"});
+ try{
+  const db=env.HGD_LIVE_ORDERS_DB,auth={Authorization:"Bearer "+config.key};
+  const order=await db.prepare("SELECT * FROM hgd_live_orders WHERE session_id=?").bind(session.id).first();
+  if(!order)return reply(503,{error:"Order unavailable"});
+  const acc=await fetcher("https://api.stripe.com/v1/account",{headers:auth,redirect:"error"});
+  if(!acc.ok||(await acc.json()).id!==config.account)return reply(503,{error:"Account unavailable"});
+  const res=await fetcher("https://api.stripe.com/v1/checkout/sessions/"+encodeURIComponent(session.id),{headers:auth,redirect:"error"});
+  if(!res.ok)return reply(503,{error:"Receipt unavailable"});
+  const paid=await res.json(),result=reconcilePaidSession(paid,order);
+  if(!result)return reply(409,{error:"Receipt mismatch"});
+  await db.batch([
+   db.prepare("INSERT OR IGNORE INTO hgd_live_receipts(session_id,event_id,received_at,amount_total) VALUES(?,?,?,?)").bind(paid.id,event.id,nowIso(),paid.amount_total),
+   db.prepare("UPDATE hgd_live_orders SET status=? WHERE session_id=? AND status='awaiting_payment' AND EXISTS(SELECT 1 FROM hgd_live_receipts WHERE session_id=?)").bind(result.status,paid.id,paid.id)
+  ]);
+  return reply(200,{received:true});
+ }catch{return reply(503,{error:"Receipt unavailable"})}
+}
