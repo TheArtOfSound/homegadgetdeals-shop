@@ -21,7 +21,7 @@ export function compileCatalog(ledger,validation,worker,html){
   const id=guide.slug,p=intake.get(id),r=retail[id],s=photos[id],result=reportById.get(id);
   if(!p||!result){errors.push(id+": missing intake record or report");continue}
   if(p.name!==r.name||p.retailCents!==Math.round(Number(r.price)*100)||p.checkoutUrl!==r.url)errors.push(id+": name, price or checkout drift");
-  if(Boolean(p.supplier)!==Boolean(s)||(s&&(p.supplier.listingId!==s.listingId||p.supplier.url!==s.listingUrl||p.supplier.variantPinned!==s.pinned||!equal(p.supplier.photos,s.photos))))errors.push(id+": supplier provenance drift");
+  if(Boolean(p.supplier)!==Boolean(s)||(s&&(p.supplier.listingId!==s.listingId||p.supplier.url!==s.listingUrl||p.supplier.variantPinned!==s.pinned||(p.supplier.provider??"AliExpress")!==(s.provider??"AliExpress")||(p.supplier.sku??null)!==(s.sku??null)||!equal(p.supplier.photos,s.photos))))errors.push(id+": supplier provenance drift");
   if(!roomKeys[p.room]||!guideIds.includes(guide.related))errors.push(id+": invalid room or related product");
   const room=roomKeys[p.room];
   // Existing room assignments are explicit in worker; check by known room block.
