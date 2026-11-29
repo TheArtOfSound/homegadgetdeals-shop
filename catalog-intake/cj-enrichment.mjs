@@ -23,8 +23,8 @@ export async function enrichOne(env,scheduledTime=Date.now()){
  const candidate=available.results.find(row=>{try{return candidateSuitable(JSON.parse(row.record_json))}catch{return false}});
  if(!candidate)return {status:"no_suitable_candidates"};
  const claim=await env.CATALOG_DB.prepare(
- "INSERT OR IGNORE INTO supplier_variant_checks(slot,day,product_id,status,started_at,reserved_points) SELECT ?,?,?,'running',?,30 WHERE NOT EXISTS(SELECT 1 FROM supplier_variant_checks WHERE day=? AND (status='running' OR (status='supplier_error' AND (COALESCE(json_extract(result_json,'$.code'),0)!=1600200 OR julianday(started_at)>julianday('now','-30 minutes'))))) AND (SELECT count(*) FROM supplier_variant_checks WHERE day=?)<30"
- ).bind(slot,day,candidate.product_id,new Date().toISOString(),day,day).run();
+ "INSERT OR IGNORE INTO supplier_variant_checks(slot,day,product_id,status,started_at,reserved_points) SELECT ?,?,?,'running',?,30 WHERE NOT EXISTS(SELECT 1 FROM supplier_variant_checks WHERE day=? AND (status='running' OR (status='supplier_error' AND (COALESCE(json_extract(result_json,'$.code'),0)!=1600200 OR julianday(started_at)>julianday('now','-30 minutes'))))) AND NOT EXISTS(SELECT 1 FROM supplier_sync_batches WHERE day=? AND (status='running' OR (status='failed' AND (COALESCE(json_extract(result_json,'$.requests[0].code'),0)!=1600200 OR julianday(slot)>julianday(?,'-30 minutes'))))) AND (SELECT count(*) FROM supplier_variant_checks WHERE day=?)<30"
+ ).bind(slot,day,candidate.product_id,new Date().toISOString(),day,day,slot,day).run();
  if(claim.meta?.changes!==1)return {status:"skipped"};
  try{
   const row=await env.CATALOG_DB.prepare("SELECT p.record_json FROM supplier_variant_checks v JOIN supplier_candidates_latest p ON p.product_id=v.product_id WHERE v.slot=?").bind(slot).first();
