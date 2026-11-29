@@ -1,0 +1,968 @@
+{
+  "schemaVersion": 1,
+  "recoveredAt": "2026-11-29",
+  "source": "Cloudflare DataSupply catalog; read-only D1 extraction",
+  "notes": "Historical records only; stock flags omitted because import code assigned them automatically. Prices, exact image/variant matches, legal/compliance and delivery must be reverified. Similar models and replacements must be deduplicated before publication.",
+  "products": [
+    {
+      "productId": "2046252417272799234",
+      "name": "Data Cable Storage Bag-black-1 Piece",
+      "handle": "data-cable-storage-bag-black-1-piece",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 92,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/17766432/bee3b0d7-a13f-4a7e-ac68-52be0a09ab1e.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2046252417327325185",
+          "sku": "CJSJ28469320001",
+          "name": "Default",
+          "historicalCostCents": 92
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2046183532109688833",
+      "name": "Portable Data Cable Storage Box-transparent White-1 Piece",
+      "handle": "portable-data-cable-storage-box-transparent-white-1-piece",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 71,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/17766432/55965211-a000-42a8-99b5-d6d6140f1e96.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2046183532214546434",
+          "sku": "CJSJ28450780001",
+          "name": "Default",
+          "historicalCostCents": 71
+        },
+        {
+          "vid": "2046183532214546435",
+          "sku": "CJSJ28450780002",
+          "name": "Default",
+          "historicalCostCents": 71
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2604230836521610600",
+      "name": "Wireless Wall Lamp Led Sunset Light",
+      "handle": "wireless-wall-lamp-led-sunset-light",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 647,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/quick/product/1b6ca9e3-99f4-4c4e-834a-d3a70a23fef9.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2604230836521611200",
+          "sku": "CJJT285190101AZ",
+          "name": "Wireless Wall Lamp Led Sunset Light 5W One Piece Per Machine",
+          "historicalCostCents": 647
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2042478274867527681",
+      "name": "Galaxy Starry Sky Projector Night Light Rotating Led Planetarium Star ",
+      "handle": "galaxy-starry-sky-projector-night-light-rotating-led-planetarium-star",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1742,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/c4f13610-673d-4d87-b5cd-86fdd2b62989.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2042478274993356801",
+          "sku": "CJTY282702601AZ",
+          "name": "Default",
+          "historicalCostCents": 1742
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2062418969227157505",
+      "name": "Lamp Effect Fan Powder Li-on Rechargeable --pink",
+      "handle": "lamp-effect-fan-powder-li-on-rechargeable-pink",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1326,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/cba25f99-8822-4d31-8aa1-80ebba075706.jpeg"
+      ],
+      "variants": [
+        {
+          "vid": "2062418969369763841",
+          "sku": "CJKC29212240001",
+          "name": "Default",
+          "historicalCostCents": 1326
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2062419164607467521",
+      "name": "Shaking Head Fan P Ink Li-on Rechargeable",
+      "handle": "shaking-head-fan-p-ink-li-on-rechargeable",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1533,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/8132e710-143a-44c1-ad4a-f52c10fca032.png"
+      ],
+      "variants": [
+        {
+          "vid": "2062419164729102338",
+          "sku": "CJKC29212390001",
+          "name": "Default",
+          "historicalCostCents": 1533
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2062419217511260162",
+      "name": "A Pple Fly Swatter 2 Fans Installed Dry Battery Battery Compartment Wi",
+      "handle": "a-pple-fly-swatter-2-fans-installed-dry-battery-battery-compartment-wi",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1474,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/0f78d972-eec6-4929-b188-fe9355143878.png"
+      ],
+      "variants": [
+        {
+          "vid": "2062419217611923457",
+          "sku": "CJKC29212430001",
+          "name": "Default",
+          "historicalCostCents": 1474
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2062419200410046465",
+      "name": "Cone Bucket Fly Catcher -2 Fans Installed Dry Battery Battery Compartm",
+      "handle": "cone-bucket-fly-catcher-2-fans-installed-dry-battery-battery-compartm",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1326,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://oss-cf.cjdropshipping.com/product/2026/06/04/09/91da89d7-af17-4f38-93fb-9b084631d0d3.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2062419200502321153",
+          "sku": "CJKC29212410001",
+          "name": "Default",
+          "historicalCostCents": 1326
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2062419039176806402",
+      "name": "Mini Fan P Ink Li-on Rechargeable",
+      "handle": "mini-fan-p-ink-li-on-rechargeable",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1090,
+      "sourceUpdatedAt": "2026-06-04 20:46:35",
+      "photos": [
+        "https://cf.cjdropshipping.com/0cb84bda-dd8c-46af-9606-2f09507c6310.png"
+      ],
+      "variants": [
+        {
+          "vid": "2062419039260692482",
+          "sku": "CJKC29212310001",
+          "name": "Default",
+          "historicalCostCents": 1090
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2043930901427494913",
+      "name": "Data Cable Storage Box-book Model-cream White-1 Piece",
+      "handle": "data-cable-storage-box-book-model-cream-white-1-piece",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 244,
+      "sourceUpdatedAt": "2026-06-04 22:06:31",
+      "photos": [
+        "https://cf.cjdropshipping.com/17761248/327bb66f-e71d-4ae8-bb67-cb3376338d5f.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2043930901477826562",
+          "sku": "CJSJ28322800001",
+          "name": "Default",
+          "historicalCostCents": 244
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2042491956011892738",
+      "name": "Astronaut Galaxy Night Light, 360 Adjustable Starry Night Light With T",
+      "handle": "astronaut-galaxy-night-light-360-adjustable-starry-night-light-with-t",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 2142,
+      "sourceUpdatedAt": "2026-06-04 23:00:21",
+      "photos": [
+        "https://cf.cjdropshipping.com/f5b6e8f0-f26b-4180-bf84-1a313746f9c6.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2042491956120944642",
+          "sku": "CJTY282723901AZ",
+          "name": "Default",
+          "historicalCostCents": 2142
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2062418916782821377",
+      "name": "Octopus Fan Black Li-on Rechargeable",
+      "handle": "octopus-fan-black-li-on-rechargeable",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1090,
+      "sourceUpdatedAt": "2026-06-05 01:00:21",
+      "photos": [
+        "https://cf.cjdropshipping.com/47151733-f55c-4007-b8e5-7c8d6f04f7e0.png"
+      ],
+      "variants": [
+        {
+          "vid": "2062418916921233410",
+          "sku": "CJKC29212210001",
+          "name": "Default",
+          "historicalCostCents": 1090
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2059212969226850306",
+      "name": "6-in-1 Multi-function Fan,portable Fan, Turbo Fan, Detachable, Multipl",
+      "handle": "6-in-1-multi-function-fanportable-fan-turbo-fan-detachable-multipl",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 2750,
+      "sourceUpdatedAt": "2026-06-05 08:00:22",
+      "photos": [
+        "https://cf.cjdropshipping.com/9d5b42a6-6aea-4f20-a5bd-379ae8da909f.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2059212969461731329",
+          "sku": "CJKC290478501AZ",
+          "name": "Default",
+          "historicalCostCents": 2750
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2059167107809562626",
+      "name": "3 IN 1 Portable Handheld Turbo Fan, 5 Gear Wind,2500mah Battery,world ",
+      "handle": "3-in-1-portable-handheld-turbo-fan-5-gear-wind2500mah-batteryworld",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1540,
+      "sourceUpdatedAt": "2026-06-05 08:00:38",
+      "photos": [
+        "https://cf.cjdropshipping.com/fb851548-d4dd-4309-9ab7-244864642c4c.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2059167108241575937",
+          "sku": "CJKC290434101AZ",
+          "name": "Default",
+          "historicalCostCents": 1540
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2503050352001622600",
+      "name": "Magnetic Fluid Music Rhythm Ambience Light Sound",
+      "handle": "magnetic-fluid-music-rhythm-ambience-light-sound",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 6617,
+      "sourceUpdatedAt": "2026-06-05 14:00:21",
+      "photos": [
+        "https://oss-cf.cjdropshipping.com/product/2025/03/05/03/c51c8ef6-c87f-425b-a485-bbf0c423418c_trans.jpeg"
+      ],
+      "variants": [
+        {
+          "vid": "2503050352001622800",
+          "sku": "CJYD231591801AZ",
+          "name": "Magnetic Fluid Music Rhythm Ambience Light Sound Black",
+          "historicalCostCents": 6617
+        },
+        {
+          "vid": "2503050352001623000",
+          "sku": "CJYD231591802BY",
+          "name": "Magnetic Fluid Music Rhythm Ambience Light Sound Gray",
+          "historicalCostCents": 6617
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2502200248391602900",
+      "name": "Floating Lyrics Dynamic Bluetooth Speaker Retro",
+      "handle": "floating-lyrics-dynamic-bluetooth-speaker-retro",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 2381,
+      "sourceUpdatedAt": "2026-06-05 14:00:55",
+      "photos": [
+        "https://oss-cf.cjdropshipping.com/product/2025/02/20/02/d4f593c4-6d7a-4201-ab60-15f271e954d5_trans.jpeg"
+      ],
+      "variants": [
+        {
+          "vid": "2502200248391603100",
+          "sku": "CJYD229632401AZ",
+          "name": "Floating Lyrics Dynamic Bluetooth Speaker Retro Elegant White",
+          "historicalCostCents": 2381
+        },
+        {
+          "vid": "2502200248391603300",
+          "sku": "CJYD229632402BY",
+          "name": "Floating Lyrics Dynamic Bluetooth Speaker Retro Gentleman's Black",
+          "historicalCostCents": 2381
+        },
+        {
+          "vid": "2502200248391603500",
+          "sku": "CJYD229632403CX",
+          "name": "Floating Lyrics Dynamic Bluetooth Speaker Retro Cherry Dew Powder",
+          "historicalCostCents": 2381
+        },
+        {
+          "vid": "2502200248391603600",
+          "sku": "CJYD229632404DW",
+          "name": "Floating Lyrics Dynamic Bluetooth Speaker Retro Violet",
+          "historicalCostCents": 2381
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2411041000381616500",
+      "name": "Globe Galaxy Starry Sky Atmosphere Light",
+      "handle": "globe-galaxy-starry-sky-atmosphere-light",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1741,
+      "sourceUpdatedAt": "2026-06-06 03:00:25",
+      "photos": [
+        "https://oss-cf.cjdropshipping.com/product/2024/11/06/09/79940eeb-a631-4175-8f0c-184fc0e27e88.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "2411041000381616700",
+          "sku": "CJYD218144001AZ",
+          "name": "Globe Galaxy Starry Sky Atmosphere Light English Manual Silver Get 13 ",
+          "historicalCostCents": 1741
+        },
+        {
+          "vid": "2411041000381616900",
+          "sku": "CJYD218144002BY",
+          "name": "Globe Galaxy Starry Sky Atmosphere Light Russian Instruction Silver Ge",
+          "historicalCostCents": 1741
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "1790659992081666048",
+      "name": "Waterproof Bathroom Bluetooth Speaker Dustproof Shockproof Led Radio M",
+      "handle": "waterproof-bathroom-bluetooth-speaker-dustproof-shockproof-led-radio-m",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1038,
+      "sourceUpdatedAt": "2026-06-06 04:00:07",
+      "photos": [
+        "https://cf.cjdropshipping.com/quick/product/6865fdfe-d509-4547-9764-4b0dfbbbec52.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1790659992161357824",
+          "sku": "CJYD203612601AZ",
+          "name": "Waterproof Bathroom Bluetooth Speaker Dustproof Shockproof Led Radio M",
+          "historicalCostCents": 1038
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "2408200652191611400",
+      "name": "Bracket Fan Small Portable Bladeless Cooling Silent Electric Fan",
+      "handle": "bracket-fan-small-portable-bladeless-cooling-silent-electric-fan",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 470,
+      "sourceUpdatedAt": "2026-06-06 05:00:07",
+      "photos": [
+        "https://oss-cf.cjdropshipping.com/product/2024/08/20/06/34efabe4-cc95-46b9-bab1-08d6aa6402e1_trans.jpeg"
+      ],
+      "variants": [
+        {
+          "vid": "2408200652191611600",
+          "sku": "CJYD211523901AZ",
+          "name": "Bracket Fan Small Portable Bladeless Cooling Silent Electric Fan Dual ",
+          "historicalCostCents": 580
+        },
+        {
+          "vid": "2408200652191611700",
+          "sku": "CJYD211523902BY",
+          "name": "Bracket Fan Small Portable Bladeless Cooling Silent Electric Fan Dual ",
+          "historicalCostCents": 580
+        },
+        {
+          "vid": "2408200652191611900",
+          "sku": "CJYD211523903CX",
+          "name": "Bracket Fan Small Portable Bladeless Cooling Silent Electric Fan Singl",
+          "historicalCostCents": 470
+        },
+        {
+          "vid": "2408200652191612000",
+          "sku": "CJYD211523904DW",
+          "name": "Bracket Fan Small Portable Bladeless Cooling Silent Electric Fan Singl",
+          "historicalCostCents": 470
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "1597459825850593280",
+      "name": "Galaxy Star Projector Starry Sky Night Light Astronaut Lamp Room Decr ",
+      "handle": "galaxy-star-projector-starry-sky-night-light-astronaut-lamp-room-decr",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 681,
+      "sourceUpdatedAt": "2026-06-07 00:00:43",
+      "photos": [
+        "https://cf.cjdropshipping.com/0041ddc4-3f7f-41b4-bc89-9b31b396dbe9.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1597459825909313536",
+          "sku": "CJJT162375301AZ",
+          "name": "Galaxy Star Projector Starry Sky Night Light Astronaut Lamp Room Decr ",
+          "historicalCostCents": 681
+        },
+        {
+          "vid": "1597459825913507840",
+          "sku": "CJJT162375302BY",
+          "name": "Galaxy Star Projector Starry Sky Night Light Astronaut Lamp Room Decr ",
+          "historicalCostCents": 681
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "1394911757344051200",
+      "name": "Hanging Neck Fan Usb Charging Portable Handheld",
+      "handle": "hanging-neck-fan-usb-charging-portable-handheld",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 648,
+      "sourceUpdatedAt": "2026-06-07 02:00:39",
+      "photos": [
+        "https://cf.cjdropshipping.com/1621407051569.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1394911758669451264",
+          "sku": "CJKC113540601AZ",
+          "name": "Hanging Neck Fan Usb Charging Portable Handheld Usb A",
+          "historicalCostCents": 648
+        },
+        {
+          "vid": "1394911758682034176",
+          "sku": "CJKC113540602BY",
+          "name": "Hanging Neck Fan Usb Charging Portable Handheld Usb B",
+          "historicalCostCents": 648
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "1376788208574140416",
+      "name": "Portable Wrist Fan Mirror Leafless Usb Rechargeable 3 Speed Adjustable",
+      "handle": "portable-wrist-fan-mirror-leafless-usb-rechargeable-3-speed-adjustable",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 580,
+      "sourceUpdatedAt": "2026-06-07 09:00:06",
+      "photos": [
+        "https://cf.cjdropshipping.com/1617086603467.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1376788210071506944",
+          "sku": "CJKC105978101AZ",
+          "name": "Portable Wrist Fan Mirror Leafless Usb Rechargeable 3 Speed Adjustable",
+          "historicalCostCents": 580
+        },
+        {
+          "vid": "1376788210151198720",
+          "sku": "CJKC105978102BY",
+          "name": "Portable Wrist Fan Mirror Leafless Usb Rechargeable 3 Speed Adjustable",
+          "historicalCostCents": 580
+        },
+        {
+          "vid": "1376788210197336064",
+          "sku": "CJKC105978103CX",
+          "name": "Portable Wrist Fan Mirror Leafless Usb Rechargeable 3 Speed Adjustable",
+          "historicalCostCents": 580
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "6ACFED4E-B687-43B0-AA0A-AAB484262539",
+      "name": "New Creative Gift Starry Sky Projector Lamp",
+      "handle": "new-creative-gift-starry-sky-projector-lamp",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1398,
+      "sourceUpdatedAt": "2026-06-07 21:00:12",
+      "photos": [
+        "https://cf.cjdropshipping.com/16061472/5097347342748.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1413421100838293504",
+          "sku": "CJXFJTTY00223-Black 2PCS-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Black 2pcs Usb",
+          "historicalCostCents": 4827
+        },
+        {
+          "vid": "1413421100846682112",
+          "sku": "CJXFJTTY00223-Black 3PCS-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Black 3pcs Usb",
+          "historicalCostCents": 7240
+        },
+        {
+          "vid": "1413421100859265024",
+          "sku": "CJXFJTTY00223-Black 4PCS-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Black 4pcs Usb",
+          "historicalCostCents": 10573
+        },
+        {
+          "vid": "1413421100867653632",
+          "sku": "CJXFJTTY00223-Black 5PCS-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Black 5pcs Usb",
+          "historicalCostCents": 13216
+        },
+        {
+          "vid": "1603945477953826816",
+          "sku": "CJXFJTTY00223-Octagonal star lamp-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Octagonal Star Lamp Usb",
+          "historicalCostCents": 1398
+        },
+        {
+          "vid": "1714193934471147520",
+          "sku": "CJXFJTTY00223-White WiFi style-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp White Wifi Style Usb",
+          "historicalCostCents": 1654
+        },
+        {
+          "vid": "1714193934538256384",
+          "sku": "CJXFJTTY00223-Black WiFi style-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Black Wifi Style Usb",
+          "historicalCostCents": 1654
+        },
+        {
+          "vid": "A51302B4-2A20-45CA-A18E-55CB2B48C0AD",
+          "sku": "CJXFJTTY00223-White-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp White Usb",
+          "historicalCostCents": 2413
+        },
+        {
+          "vid": "C10DBC5B-88C9-4479-877E-24F7E6BF79BF",
+          "sku": "CJXFJTTY00223-Black-USB",
+          "name": "New Creative Gift Starry Sky Projector Lamp Black Usb",
+          "historicalCostCents": 2413
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
+      "name": "Garden Snow Lamp",
+      "handle": "garden-snow-lamp",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1333,
+      "sourceUpdatedAt": "2026-06-07 21:00:16",
+      "photos": [
+        "https://cf.cjdropshipping.com/16038144/2294549867364.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "093CE9A4-ADDB-483A-B68C-4270D52AC9B7",
+          "sku": "CJXFJTTY00161-White",
+          "name": "Garden Snow Lamp White",
+          "historicalCostCents": 1333
+        },
+        {
+          "vid": "A9AEB790-7B8D-4EF6-89B1-C535E7378B44",
+          "sku": "CJXFJTTY00161-Colour",
+          "name": "Garden Snow Lamp Colour",
+          "historicalCostCents": 1333
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "71B586AB-5395-4EB2-908B-A59E0DF96DFD",
+      "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+      "handle": "scientific-projection-lamp-led-highlighting-romantic-four-seasons-star",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 258,
+      "sourceUpdatedAt": "2026-06-08 11:00:21",
+      "photos": [
+        "https://cf.cjdropshipping.com/15141312/3769840326_604874856.400x400.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1BA99144-AAEB-46AC-8CE2-65C1F86983AA",
+          "sku": "CJXFJTTY00024-Purple",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 258
+        },
+        {
+          "vid": "3B05954A-8FCE-4F86-9749-88811E3A8812",
+          "sku": "CJXFJTTY00024-Blue",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 258
+        },
+        {
+          "vid": "5805F2C1-E293-4921-88B8-565F0EF30766",
+          "sku": "CJXFJTTY00024-Multiple",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 258
+        },
+        {
+          "vid": "7BAA348E-77E2-4B94-9B43-6B988056657B",
+          "sku": "CJXFJTTY00024-Bule light",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 361
+        },
+        {
+          "vid": "8BCA67B5-F5DE-4819-8E0D-1CEEEF081ABF",
+          "sku": "CJXFJTTY00024-Yellow light",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 361
+        },
+        {
+          "vid": "B6118705-56A2-4E76-9A47-7F1AAAA91F5E",
+          "sku": "CJXFJTTY00024-5 generation",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 299
+        },
+        {
+          "vid": "ECE2BD3D-A63A-4F97-9974-D7F30C7A5997",
+          "sku": "CJXFJTTY00024-white light",
+          "name": "Scientific Projection Lamp Led Highlighting Romantic Four Seasons Star",
+          "historicalCostCents": 361
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "1601837142102257664",
+      "name": "3 M Neon Lights With Music Strips",
+      "handle": "3-m-neon-lights-with-music-strips",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 1254,
+      "sourceUpdatedAt": "2026-08-04 20:01:00",
+      "photos": [
+        "https://cf.cjdropshipping.com/9a5b77f7-d594-4002-8786-4acd1cad01c0.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1601837142181949440",
+          "sku": "CJSJ163518501AZ",
+          "name": "3 M Neon Lights With Music Strips Magic Neon Ribbon",
+          "historicalCostCents": 1254
+        },
+        {
+          "vid": "1601837142181949441",
+          "sku": "CJSJ163518502BY",
+          "name": "3 M Neon Lights With Music Strips Magic Neon Ribbon B",
+          "historicalCostCents": 1434
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "1364810401895813120",
+      "name": "Topk Cable Organizer & Magnetic Plug Box Silicone Usb Cable Winder Fle",
+      "handle": "topk-cable-organizer-magnetic-plug-box-silicone-usb-cable-winder-fle",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 61,
+      "sourceUpdatedAt": "2026-08-09 19:00:07",
+      "photos": [
+        "https://cf.cjdropshipping.com/1614230592419.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "1364810403263156224",
+          "sku": "CJSJ102109301AZ",
+          "name": "Topk Cable Organizer & Magnetic Plug Box Silicone Usb Cable Winder Fle",
+          "historicalCostCents": 61
+        },
+        {
+          "vid": "1364810403296710656",
+          "sku": "CJSJ102109302BY",
+          "name": "Topk Cable Organizer & Magnetic Plug Box Silicone Usb Cable Winder Fle",
+          "historicalCostCents": 72
+        },
+        {
+          "vid": "1364810403338653696",
+          "sku": "CJSJ102109303CX",
+          "name": "Topk Cable Organizer & Magnetic Plug Box Silicone Usb Cable Winder Fle",
+          "historicalCostCents": 84
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    },
+    {
+      "productId": "28191F94-A25B-4A64-A57B-E4674E560FAD",
+      "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+      "handle": "2-in-1-phone-computer-screen-cleaner-kit-for-screen-dust-removal-micro",
+      "sourceStore": "DataSupply",
+      "historicalCostCents": 55,
+      "sourceUpdatedAt": "2026-08-12 10:00:24",
+      "photos": [
+        "https://cf.cjdropshipping.com/4c18e672-83a6-454f-9d36-0cc19922d384.jpg"
+      ],
+      "variants": [
+        {
+          "vid": "12E1D2E9-B604-4289-89A7-0059CDC29951",
+          "sku": "CJSJSJSJ01181-Pink",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 113
+        },
+        {
+          "vid": "1436288824501211136",
+          "sku": "CJSJSJSJ01181-2PC Grey",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 72
+        },
+        {
+          "vid": "1444615221607010304",
+          "sku": "CJSJSJSJ01181-Sky blue with shell",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 86
+        },
+        {
+          "vid": "1444615221619593216",
+          "sku": "CJSJSJSJ01181-Pink with shell",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 63
+        },
+        {
+          "vid": "1444615221627981824",
+          "sku": "CJSJSJSJ01181-Gray with shell",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 63
+        },
+        {
+          "vid": "1458348636403535872",
+          "sku": "CJSJSJSJ01181-Pink 2pc",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 72
+        },
+        {
+          "vid": "1655405617282031616",
+          "sku": "CJSJSJSJ01181-Black set",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 153
+        },
+        {
+          "vid": "1655405617344946176",
+          "sku": "CJSJSJSJ01181-Blue set",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 153
+        },
+        {
+          "vid": "1655405617399472128",
+          "sku": "CJSJSJSJ01181-Green set",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 260
+        },
+        {
+          "vid": "1655405617462386688",
+          "sku": "CJSJSJSJ01181-Grey set",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 142
+        },
+        {
+          "vid": "1655405617525301248",
+          "sku": "CJSJSJSJ01181-Pink set",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 222
+        },
+        {
+          "vid": "1655405617584021504",
+          "sku": "CJSJSJSJ01181-Red set",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 153
+        },
+        {
+          "vid": "3990E758-9C70-4E7F-8651-59ED15C72998",
+          "sku": "CJSJSJSJ01181-Blue",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 55
+        },
+        {
+          "vid": "3F7F0AD9-3DC9-44AD-9081-239F32DEE09D",
+          "sku": "CJSJSJSJ01181-Green",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 163
+        },
+        {
+          "vid": "452062B5-6039-481C-83F9-6C373EFFD823",
+          "sku": "CJSJSJSJ01181-Red",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 55
+        },
+        {
+          "vid": "49654CB4-849C-49EF-BFFE-ADAD0F9D5B88",
+          "sku": "CJSJSJSJ01181-Grey",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 60
+        },
+        {
+          "vid": "67A064B4-776C-4282-98A6-2027A68D0FB3",
+          "sku": "CJSJSJSJ01181-Black",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 55
+        },
+        {
+          "vid": "939D51EB-E71D-4098-A159-2FE8951A7667",
+          "sku": "CJSJSJSJ01181-Pink grey",
+          "name": "2 In 1 Phone Computer Screen Cleaner Kit For Screen Dust Removal Micro",
+          "historicalCostCents": 226
+        }
+      ],
+      "state": "historical_supplier_candidate",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false
+    }
+  ]
+}
