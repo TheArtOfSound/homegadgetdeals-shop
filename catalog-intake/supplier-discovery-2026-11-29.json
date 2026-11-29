@@ -1007,6 +1007,116 @@
       "observedAt": "2026-11-29",
       "source": "https://www.cjdropshipping.com/list/wholesale-home-storage-l-ED8E61AA-2260-4E03-BA66-DEAE3DF02CDC.html?customization=0&feildType=2&fromPage=visitorService&isAsc=1&pageNum=1&selfPickUp=1&verifiedWarehouse=2",
       "sourceNote": "Category listing snapshot can be stale; price and listing count are not live inventory, landed cost or consumer search demand."
+    },
+    {
+      "id": "silicone-pet-bath-brush",
+      "name": "Silicone pet bath brush",
+      "department": "comfort",
+      "supplier": "CJdropshipping",
+      "url": "https://www.cjdropshipping.com/product/silicone-dog-bath-massage-gloves-brush-pet-cat-bathroom-cleaning-tool-comb-brush-for-dog-can-pour-shampoo-dog-grooming-supplies-p-1436180227997962240.html",
+      "sku": "CJGY128170303CX",
+      "merchantLists": 15225,
+      "costRangeCents": [
+        27,
+        557
+      ],
+      "source": "https://www.cjdropshipping.com/list/wholesale-pet-supplies-l-2409110611570657700.html?addMarkStatus=0&customization=0&feildType=2&fromPage=visitorService&hasCertification=0&isAsc=0&pageNum=10",
+      "review": "verify configuration, material, liquid chamber and suitability for coat",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found",
+      "observedAt": "2026-11-29",
+      "sourceNote": "Public indexed supplier detail confirms SKU identifier; exact selectable variant, live inventory, unit quote and shipping unverified. Counts and price ranges are category snapshots, not consumer demand."
+    },
+    {
+      "id": "pet-grooming-mitt",
+      "name": "Pet grooming mitt",
+      "department": "comfort",
+      "supplier": "CJdropshipping",
+      "url": "https://www.cjdropshipping.com/product/pet-hair-remover-mitt-pet-hair-remover-gloves-deshedding-brush-glove-for-dog-cat-rabbit-with-long-short-curly-hair-p-2503191148021601200.html",
+      "sku": "CJYD233200801AZ",
+      "merchantLists": 7007,
+      "costRangeCents": [
+        57,
+        1230
+      ],
+      "source": "https://www.cjdropshipping.com/list/wholesale-pet-supplies-l-2409110611570657700.html?addMarkStatus=0&customization=0&feildType=2&fromPage=visitorService&hasCertification=0&isAsc=0&pageNum=10",
+      "review": "verify hand size and pack; distinct from existing pet-hair-remover brush",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found",
+      "observedAt": "2026-11-29",
+      "sourceNote": "Public indexed supplier detail confirms SKU identifier; exact selectable variant, live inventory, unit quote and shipping unverified. Counts and price ranges are category snapshots, not consumer demand."
+    },
+    {
+      "id": "drain-cleaning-tool",
+      "name": "60 cm flexible drain cleaner",
+      "department": "clean",
+      "supplier": "CJdropshipping",
+      "url": "https://www.cjdropshipping.com/product/60cm-sewer-dredger-spring-pipe-dredging-tool-household-hair-cleaner-drain-clog-remover-cleaning-tools-household-for-kitchen-sink-kitchen-gadgets-p-4328806F-26C7-47B0-940F-35B1AE409B00.html",
+      "sku": "CJJJCFCF00399-Black 60cm",
+      "merchantLists": 6553,
+      "costRangeCents": [
+        23,
+        369
+      ],
+      "source": "https://www.cjdropshipping.com/list/wholesale-home-garden-furniture-l-52FC6CA5-669B-4D0B-B1AC-415675931399.html?addMarkStatus=&customization=&feildType=2&fromPage=visitorService&hasCertification=&isAsc=0&pageNum=1&productType=10&verifiedWarehouse=",
+      "review": "verify material and safe drain compatibility",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found",
+      "observedAt": "2026-11-29",
+      "sourceNote": "Public indexed supplier detail confirms SKU identifier; exact selectable variant, live inventory, unit quote and shipping unverified. Counts and price ranges are category snapshots, not consumer demand."
+    },
+    {
+      "id": "pet-cooling-mat",
+      "name": "Water-filled pet cooling mat",
+      "department": "comfort",
+      "supplier": "CJdropshipping",
+      "url": "https://www.cjdropshipping.com/product/summer-cooling-pet-water-bed-cushion-ice-pad-dog-sleeping-square-mat-for-puppy-dogs-cats-pet-kennel-cool-cold-p-2406120341111620600.html",
+      "sku": "CJYD205849601AZ",
+      "merchantLists": 3960,
+      "costRangeCents": [
+        58,
+        352
+      ],
+      "source": "https://www.cjdropshipping.com/list/wholesale-pet-supplies-l-2409110611570657700.html?addMarkStatus=0&customization=0&feildType=2&fromPage=visitorService&hasCertification=0&isAsc=0&pageNum=10",
+      "review": "seasonal; leak, material and ingestion safety; verify dimensions",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found",
+      "observedAt": "2026-11-29",
+      "sourceNote": "Public indexed supplier detail confirms SKU identifier; exact selectable variant, live inventory, unit quote and shipping unverified. Counts and price ranges are category snapshots, not consumer demand."
+    },
+    {
+      "id": "integrated-litter-scoop",
+      "name": "Integrated cat litter scoop",
+      "department": "clean",
+      "supplier": "CJdropshipping",
+      "url": "https://www.cjdropshipping.com/product/large-capacity-integrated-cat-litter-scoop-cleaning-tool-p-2502261048551623800.html",
+      "sku": "CJYD230859701AZ",
+      "merchantLists": 54,
+      "costRangeCents": [
+        277,
+        277
+      ],
+      "source": "https://www.cjdropshipping.com/list/wholesale-pet-supplies-l-2409110611570657700.html?addMarkStatus=0&customization=&defaultArea=1&feildType=4&from=CN&fromPage=visitorService&hasCertification=0&isAsc=1&pageNum=2&productType=11&shipTo=US",
+      "review": "verify scoop slots, bag compatibility and exact contents",
+      "stock": null,
+      "shipping": null,
+      "photoRights": null,
+      "saleApproved": false,
+      "state": "supplier_listing_found",
+      "observedAt": "2026-11-29",
+      "sourceNote": "Public indexed supplier detail confirms SKU identifier; exact selectable variant, live inventory, unit quote and shipping unverified. Counts and price ranges are category snapshots, not consumer demand."
     }
   ],
   "priorityThemes": [
