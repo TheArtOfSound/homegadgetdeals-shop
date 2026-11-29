@@ -35,7 +35,12 @@
       "shipping": null,
       "photoRights": null,
       "saleApproved": false,
-      "state": "supplier_listing_found"
+      "state": "variant_observed_review_required",
+      "selectedVariant": "550ml Warm Gray, 1PC",
+      "observedPhoto": "https://cf.cjdropshipping.com/17164224/2405230229510324400.jpg",
+      "photoNote": "Gallery depicts 550ml bottle; verify exact variant and food-contact compliance.",
+      "observedAt": "2026-11-29",
+      "shippingNote": "Page did not calculate shipping; displayed zero is not a quote."
     },
     {
       "id": "reusable-lint-roller",
@@ -105,13 +110,18 @@
         27,
         216
       ],
-      "sku": null,
+      "sku": "CJJT132431901AZ",
       "review": "pin quantity; load rating",
       "stock": null,
       "shipping": null,
       "photoRights": null,
       "saleApproved": false,
-      "state": "supplier_listing_found"
+      "state": "variant_observed_review_required",
+      "selectedVariant": "White, 1PC",
+      "observedPhoto": "https://cf.cjdropshipping.com/662b2923-413a-434a-9927-9feb6d50b786.jpg",
+      "photoNote": "Gallery demonstrates folding rack in other colors; find exact white SKU photo.",
+      "observedAt": "2026-11-29",
+      "shippingNote": "Page did not calculate shipping; displayed zero is not a quote."
     },
     {
       "id": "flameglow-aroma-diffuser",
@@ -214,15 +224,19 @@
         26,
         70
       ],
-      "sku": null,
+      "sku": "CJJT110380101AZ",
       "review": "verify liquid compatibility and pack",
       "stock": null,
       "shipping": null,
       "photoRights": null,
       "saleApproved": false,
-      "state": "supplier_listing_found",
+      "state": "variant_observed_review_required",
       "observedAt": "2026-11-29",
-      "source": "https://cjdropshipping.com/list/wholesale-home-storage-l-ED8E61AA-2260-4E03-BA66-DEAE3DF02CDC.html?customization=0&feildType=3&fromPage=visitorService&hasCertification=0&isAsc=0&pageNum=2&verifiedWarehouse="
+      "source": "https://cjdropshipping.com/list/wholesale-home-storage-l-ED8E61AA-2260-4E03-BA66-DEAE3DF02CDC.html?customization=0&feildType=3&fromPage=visitorService&hasCertification=0&isAsc=0&pageNum=2&verifiedWarehouse=",
+      "selectedVariant": "Black, without shell",
+      "observedPhoto": "https://cc-west-usa.oss-accelerate.aliyuncs.com/7334376f-6e5d-4c06-93f3-52d6c334cf1d.jpg",
+      "photoNote": "Gallery depicts black and pink devices; exact package and selected color must be checked.",
+      "shippingNote": "Page did not calculate shipping; displayed zero is not a quote."
     },
     {
       "id": "fabric-shaver",
@@ -438,5 +452,46 @@
       "flameglow-aroma-diffuser"
     ],
     "policy": "Confirm exact variant and image rights before adding actual supplier photos; never substitute unrelated imagery."
+  },
+  "existingProductReplacementResearch": [
+    {
+      "existingId": "mini-humidifier",
+      "url": "https://cjdropshipping.com/product/colorful-light-air-purifier-p-014CDD2D-DA8C-49D4-AC6D-8881C58F2C4A.html",
+      "sku": "CJJJJTJT04676-Blue",
+      "configuration": "180 ml, blue, USB",
+      "unitCostCents": 484,
+      "photo": "https://cc-west-usa.oss-accelerate.aliyuncs.com/203007/321438756890.jpg",
+      "photoFetched": false,
+      "stock": null,
+      "shipping": null,
+      "state": "possible replacement; exact fit and rights not confirmed"
+    },
+    {
+      "existingId": "galaxy-projector",
+      "url": "https://cjdropshipping.com/product/starry-sky-projection-new-galaxy-usb-bedhead-atmosphere-light-p-1798306546473115648.html",
+      "sku": "CJJT205413801AZ",
+      "configuration": "Colorful 1; 80 × 70 mm; plug-in versus rechargeable unpinned",
+      "costRangeCents": [
+        125,
+        211
+      ],
+      "photo": "https://cf.cjdropshipping.com/17176320/2406060310180324700.jpg",
+      "photoFetched": true,
+      "stock": null,
+      "shipping": null,
+      "state": "possible replacement; exact fit and rights not confirmed"
+    },
+    {
+      "existingId": "doorpocket-organizer",
+      "url": "https://cjdropshipping.com/product/wall-mounted-storage-bag-door-closet-hanging-storage-bag-organizer-waterproof-3-pockets-pouch-p-1971120660599726082.html",
+      "configuration": "Linen cotton, wood, three-pocket wall organizer",
+      "stock": null,
+      "shipping": null,
+      "state": "possible replacement; exact fit and rights not confirmed"
+    }
+  ],
+  "photoPolicyResearch": {
+    "url": "https://www.cjdropshipping.com/help-center?keyWord=how+to+list+a+product&navType=search&pageNum=2&searchType=faq",
+    "note": "CJ help describes manual-store image upload and manual/Excel orders. Confirm applicable listing-specific rights and exact photos before publishing."
   }
 }
