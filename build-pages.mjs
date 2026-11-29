@@ -2,6 +2,8 @@ import { execFileSync } from "node:child_process";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { compileCatalog } from "./catalog-intake/compile.mjs";
+import { integrateCatalog } from "./catalog-intake/runtime.mjs";
 
 const [outputDirectory] = process.argv.slice(2);
 if (!outputDirectory) {
@@ -14,7 +16,7 @@ const git = (...args) => execFileSync("git", args, {
   encoding: "utf8"
 }).trim();
 const commit = git("rev-parse", "HEAD");
-const modified = git("status", "--porcelain", "--", "index.html", "pages-release.mjs", "build-pages.mjs", "art");
+const modified = git("status", "--porcelain", "--", "index.html", "pages-release.mjs", "build-pages.mjs", "art", "catalog-intake");
 const version = modified ? `${commit}-dirty` : commit;
 
 const [template, catalog] = await Promise.all([
@@ -31,7 +33,13 @@ const editorialAssets = Object.fromEntries(await Promise.all([
   return ["/art/" + name, { mediaType, base64: bytes.toString("base64") }];
 })));
 
-let worker = template;
+const ledgerFile = fileURLToPath(new URL("./catalog-intake/products.json", import.meta.url));
+const ledger = JSON.parse(await readFile(ledgerFile, "utf8"));
+const validation = JSON.parse(execFileSync(process.execPath, [
+  fileURLToPath(new URL("./catalog-intake/validate.mjs", import.meta.url)), ledgerFile
+], { encoding: "utf8" }));
+const compiled = compileCatalog(ledger, validation, template, catalog);
+let worker = integrateCatalog(template, compiled.publicCatalog);
 for (const [marker, content] of [
   ['"__HGD_CATALOG_HTML__"', catalog],
   ['"__HGD_EDITORIAL_ASSETS__"', editorialAssets],
