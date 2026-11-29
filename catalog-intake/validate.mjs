@@ -27,7 +27,8 @@ for(const p of products){
  if(e.rights!=="confirmed")blockers.push("merchandise rights");
  if(e.fulfillment!=="confirmed")blockers.push("fulfillment process");
  if(!fresh(e.verifiedAt)||!Array.isArray(e.sourceRefs)||!e.sourceRefs.length||e.sourceRefs.some(x=>!https(x)))blockers.push("fresh evidence references");
- if(!fresh(e.paymentPageCheckedAt)||!p.checkoutUrl)blockers.push("payment page verification");
+ const pay=e.payment;
+ if(!fresh(e.paymentPageCheckedAt)||!p.checkoutUrl||!pay||pay.url!==p.checkoutUrl||pay.active!==true||pay.liveMode!==true||pay.productId!==p.id||pay.amountCents!==p.retailCents||pay.currency!=="USD"||!str(pay.merchant)||!https(pay.sourceRef))blockers.push("payment page verification");
  if(p.status==="approved"&&(blockers.length||!str(p.approval?.reviewer)||!fresh(p.approval?.at)))bad("sale approval incomplete: "+blockers.join(", "));
  report.push({id:p.id,status:p.status,contributionCents:contribution,blockers});
 }
