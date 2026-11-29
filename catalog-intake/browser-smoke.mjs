@@ -27,6 +27,11 @@ try{
   const cards=page.locator("article.product:not([hidden])");
   const count=()=>cards.count();
   assert.equal(await count(),13);
+  await page.locator("#sinkcaddy-pro .hgd-photo-stage[data-photo-state=failed]").waitFor();
+  assert.ok(await page.locator("#sinkcaddy-pro .hgd-photo-placeholder").isVisible());
+  assert.equal(await page.locator("#sinkcaddy-pro .hgd-photo-message").textContent(),"Supplier photo unavailable");
+  assert.equal(await page.locator(".hgd-unphotographed").count(),5);
+  console.log("Supplier failure fallback passed:",width);
   assert.equal(await page.locator(".world-house").count(),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"horizontal overflow at "+width);
   await page.locator('[data-filter="kitchen"]').click();
