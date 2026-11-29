@@ -1,4 +1,5 @@
 import { discoverViaService } from "./cj-service-discovery.mjs";
+import { enrichOne } from "./cj-enrichment.mjs";
 
 // Scheduled only; one reserved 50-point query per 10-minute slot, up to 12/day.
 // Fail closed after a failed or interrupted request. Existing once-daily runs
@@ -26,6 +27,6 @@ export async function syncCatalog(env, scheduledTime=Date.now()){
  }
 }
 export default {
- async scheduled(controller,env,ctx){ctx.waitUntil(syncCatalog(env,controller.scheduledTime));},
+ async scheduled(controller,env,ctx){ctx.waitUntil((async()=>{const discovery=await syncCatalog(env,controller.scheduledTime);if(discovery.status!=="failed")await enrichOne(env,controller.scheduledTime);})());},
  async fetch(){return new Response("Not found",{status:404});}
 };
