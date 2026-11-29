@@ -31,5 +31,7 @@ jobs:
         run: node build-pages.mjs "$RUNNER_TEMP/hgd-pages"
       - name: Validate worker syntax
         run: cp "$RUNNER_TEMP/hgd-pages/_worker.js" "$RUNNER_TEMP/hgd-pages/worker.mjs" && node --check "$RUNNER_TEMP/hgd-pages/worker.mjs"
+      - name: Exercise actual worker responses
+        run: node catalog-intake/smoke-worker.mjs "$RUNNER_TEMP/hgd-pages/worker.mjs"
       - name: Report build size
         run: wc -c "$RUNNER_TEMP/hgd-pages/_worker.js"
