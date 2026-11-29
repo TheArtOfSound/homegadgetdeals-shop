@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { Script } from "node:vm";
 
 const [outputDirectory] = process.argv.slice(2);
 if (!outputDirectory) {
@@ -24,6 +25,8 @@ const [template, catalog] = await Promise.all([
 const editorialAssets = Object.fromEntries(await Promise.all([
   ["house-arrival-v1.jpg", "image/jpeg"],
   ["house-arrival-small-v1.jpg", "image/jpeg"],
+  ["kitchen-study-v1.jpg", "image/jpeg"],
+  ["kitchen-study-small-v1.jpg", "image/jpeg"],
   ["fonts/dm-sans-latin-v17.woff2", "font/woff2"],
   ["fonts/instrument-serif-latin-v5.woff2", "font/woff2"]
 ].map(async ([name, mediaType]) => {
@@ -31,9 +34,21 @@ const editorialAssets = Object.fromEntries(await Promise.all([
   return ["/art/" + name, { mediaType, base64: bytes.toString("base64") }];
 })));
 
-let worker = template;
+const browserScripts = Object.create(null);
+let worker = template.replace(/\/\/ browser-script: (\w+)\r?\n([\s\S]*?)\r?\n\/\/ end-browser-script: \1\r?\n/g, (_, name, source) => {
+  if (Object.hasOwn(browserScripts, name)) throw new Error(`Duplicate browser script ${name}`);
+  new Script(`(${source.trim()})`, { filename: `${name}.js` });
+  browserScripts[name] = source.trim();
+  // The server also uses the same quote function to verify browser cart entries.
+  return name === "cartQuote" ? source : "";
+});
+for (const name of ["browserAnalytics", "browserCart", "cartQuote"]) {
+  if (!Object.hasOwn(browserScripts, name)) throw new Error(`Missing browser script ${name}`);
+}
+
 for (const [marker, content] of [
   ['"__HGD_CATALOG_HTML__"', catalog],
+  ['"__HGD_BROWSER_SCRIPTS__"', browserScripts],
   ['"__HGD_EDITORIAL_ASSETS__"', editorialAssets],
   ['"__HGD_RELEASE_SHA__"', version]
 ]) {
