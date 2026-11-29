@@ -3,11 +3,12 @@ export const queryRooms = Object.freeze(["kitchen","kitchen","kitchen","cleaning
 const validId = s => typeof s === "string" && /^(?:\d{16,22}|[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12})$/i.test(s);
 const integer = n => Number.isSafeInteger(n) && n>=0 ? n : null;
 const safeImage = s => {try{const u=new URL(s);return u.protocol==="https:"&&!u.username&&!u.password&&!u.port&&["cf.cjdropshipping.com","oss-cf.cjdropshipping.com","cc-west-usa.oss-accelerate.aliyuncs.com","cc-west-usa.oss-us-west-1.aliyuncs.com"].includes(u.hostname)&&/\.(?:jpg|jpeg|png|webp)$/i.test(u.pathname)?u.href:null}catch{return null}};
-export async function discoverViaService(binding,{limit=500,pointBudget=600,pageSize=100,pages=1}={}){
+export async function discoverViaService(binding,{limit=500,pointBudget=600,pageSize=100,pages=1,queryStart=0,queryCount=queryRooms.length,pageStart=1}={}){
  if(!binding||typeof binding.searchPage!=="function")throw Error("Private HomeCatalog binding unavailable");
  if(!Number.isInteger(limit)||limit<1||limit>500||!Number.isInteger(pointBudget)||pointBudget<50||pointBudget>1800||!Number.isInteger(pageSize)||pageSize<1||pageSize>100||!Number.isInteger(pages)||pages<1||pages>3)throw Error("Invalid discovery budget");
+ if(!Number.isInteger(queryStart)||queryStart<0||!Number.isInteger(queryCount)||queryCount<1||queryStart+queryCount>queryRooms.length||!Number.isInteger(pageStart)||pageStart<1||pageStart+pages-1>3)throw Error("Invalid query range");
  const found=new Map(),requests=[];let points=0,stopReason="queries_complete";
- outer:for(let page=1;page<=pages;page++)for(let i=0;i<queryRooms.length;i++){
+ outer:for(let page=pageStart;page<pageStart+pages;page++)for(let i=queryStart;i<queryStart+queryCount;i++){
   if(points+50>pointBudget){stopReason="point_budget";break outer}
   points+=50;
   let r;try{r=await binding.searchPage(i,page,pageSize)}catch{stopReason="service_unavailable";break outer}
