@@ -26,3 +26,20 @@ test("500-item synthetic catalog compiles and renders without live checkout",()=
  const rendered=new Function(source+"\nreturn {home:storefrontHtml,page:guide(guides.at(-1)),eligible:checkoutLink(productsById[guides.at(-1).slug])};")();
  assert.ok(rendered.home.includes('id="test-expansion-'+(count-1)+'"'));assert.ok(rendered.page.includes("Synthetic internal test "+(count-1)));assert.equal(rendered.eligible,"");
 });
+
+function cjFixture(){
+ const p=fixture(81);p.supplier={provider:"CJdropshipping",listingId:"1234567890123456789",url:"https://www.cjdropshipping.com/product/synthetic-fixture-p-1234567890123456789.html",sku:"CJTEST000001AZ",seller:"Synthetic CJ fixture",variant:"Synthetic white",variantPinned:true,photos:[{url:"https://cf.cjdropshipping.com/test-fixture.jpg",alt:"Synthetic test only"}]};return p;
+}
+test("reviewed CJ SKU compiles and renders with approved photo and no checkout",()=>{
+ const p=cjFixture(),d=withItems(p),x=expandCatalog(worker,html,d,now);
+ const report={count:d.products.length,approved:0,errors:[],report:d.products.map(p=>({id:p.id,status:p.status,blockers:[]}))};
+ const c=compileCatalog(d,report,x.worker,x.html);
+ const source=integrateCatalog(x.worker,c.publicCatalog).replace('"__HGD_CATALOG_HTML__"',()=>JSON.stringify(x.html)).replace('"__HGD_EDITORIAL_ASSETS__"',"{}").replace('"__HGD_RELEASE_SHA__"','"qa"').replace("export default {","const app = {");
+ const rendered=new Function(source+"\nreturn {home:storefrontHtml,page:guide(guides.at(-1)),eligible:checkoutLink(productsById[guides.at(-1).slug])};")();
+ assert.ok(rendered.home.includes(p.supplier.photos[0].url));assert.ok(rendered.page.includes(p.supplier.photos[0].url));assert.equal(rendered.eligible,"");
+});
+test("CJ supplier evidence rejects wrong listing identity, absent SKU, off-domain and active photo URLs",()=>{
+ for(const edit of [p=>delete p.supplier.sku,p=>p.supplier.url=p.supplier.url.replace("1234567890123456789","9999999999999999999"),p=>p.supplier.photos[0].url="https://cf.cjdropshipping.com.evil.invalid/photo.jpg",p=>p.supplier.photos[0].url="https://cf.cjdropshipping.com/photo.svg",p=>p.evidence.rights=null]){
+  const p=cjFixture();edit(p);assert.throws(()=>expandCatalog(worker,html,withItems(p),now));
+ }
+});
