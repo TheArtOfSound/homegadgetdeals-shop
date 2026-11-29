@@ -20,6 +20,15 @@ for(const host of [origin,preview]){
   assert.doesNotMatch(body,/<a\b[^>]*href="https:\/\/buy\.stripe\.com/i);
   assert.doesNotMatch(body,/QA fixture: Cable organizer/);
   if(path!=="/")assert.match(body,/id="purchase-panel"/);
+  else {
+   assert.match(body,/<body class="simple-shop">/);
+   assert.equal([...body.matchAll(/<article class="product" id="([^"]+)"/g)].length,ledger.products.length);
+   assert.match(body,/id="simple-search"/);
+   assert.match(body,/id="simple-sort"/);
+   assert.match(body,/id="simple-count"/);
+   assert.doesNotMatch(body,/<section class="world-house"/);
+   assert.doesNotMatch(body,/id="wh-tray"/);
+  }
   checked++;
  }
  const sitemap=await request(host,"/sitemap.xml");
