@@ -17,9 +17,12 @@ export async function verifyCandidate(service,p,zip="85225"){
 export async function enrichOne(env,scheduledTime=Date.now()){
  const slot=new Date(Math.floor(scheduledTime/600000)*600000).toISOString(),day=slot.slice(0,10);
  // Atomically reserve max 30 points per product (variant + stock + freight).
+ const available=await env.CATALOG_DB.prepare("SELECT p.product_id,p.record_json FROM supplier_candidates_latest p WHERE NOT EXISTS(SELECT 1 FROM supplier_variant_checks v WHERE v.product_id=p.product_id) AND json_extract(p.record_json,'$.supplierMainImage') IS NOT NULL ORDER BY json_extract(p.record_json,'$.merchantListingCount') DESC LIMIT 1000").all();
+ const candidate=available.results.find(row=>{try{return candidateSuitable(JSON.parse(row.record_json))}catch{return false}});
+ if(!candidate)return {status:"no_suitable_candidates"};
  const claim=await env.CATALOG_DB.prepare(
- "INSERT OR IGNORE INTO supplier_variant_checks(slot,day,product_id,status,started_at,reserved_points) SELECT ?,?,p.product_id,'running',?,30 FROM supplier_candidates_latest p WHERE NOT EXISTS(SELECT 1 FROM supplier_variant_checks v WHERE v.product_id=p.product_id) AND NOT EXISTS(SELECT 1 FROM supplier_variant_checks WHERE day=? AND status IN ('running','supplier_error')) AND (SELECT count(*) FROM supplier_variant_checks WHERE day=?)<30 AND json_extract(p.record_json,'$.supplierMainImage') IS NOT NULL ORDER BY json_extract(p.record_json,'$.merchantListingCount') DESC LIMIT 1"
- ).bind(slot,day,new Date().toISOString(),day,day).run();
+ "INSERT OR IGNORE INTO supplier_variant_checks(slot,day,product_id,status,started_at,reserved_points) SELECT ?,?,?,'running',?,30 WHERE NOT EXISTS(SELECT 1 FROM supplier_variant_checks WHERE day=? AND status IN ('running','supplier_error')) AND (SELECT count(*) FROM supplier_variant_checks WHERE day=?)<30"
+ ).bind(slot,day,candidate.product_id,new Date().toISOString(),day,day).run();
  if(claim.meta?.changes!==1)return {status:"skipped"};
  try{
   const row=await env.CATALOG_DB.prepare("SELECT p.record_json FROM supplier_variant_checks v JOIN supplier_candidates_latest p ON p.product_id=v.product_id WHERE v.slot=?").bind(slot).first();
