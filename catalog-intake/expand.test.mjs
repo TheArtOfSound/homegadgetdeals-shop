@@ -16,7 +16,7 @@ test("fail closed on missing rights, stale evidence, duplicate variant and inval
  const p=fixture(1),q=fixture(2);q.supplier=p.supplier;assert.throws(()=>expandCatalog(worker,html,withItems(p,q),now),/Duplicate supplier variant/);
 });
 test("500-item synthetic catalog compiles and renders without live checkout",()=>{
- const count=500-ledger.products.length;
+ const count=500-[...html.matchAll(/<article class="product" id="([^"]+)"/g)].length;
  const d=withItems(...Array.from({length:count},(_,i)=>fixture(i)));
  const x=expandCatalog(worker,html,d,now);
  const report={count:d.products.length,approved:0,errors:[],report:d.products.map(p=>({id:p.id,status:p.status,blockers:[]}))};
