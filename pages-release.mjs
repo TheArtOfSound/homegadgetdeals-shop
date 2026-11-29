@@ -379,7 +379,12 @@ function guide(g){
  const roomKey=Object.keys(atelierRooms).find(key=>atelierRooms[key].slugs.includes(g.slug));
  if(!roomKey)throw Error("Missing showroom room: "+g.slug);
  const room=atelierRooms[roomKey],roomHref="/?render=photo#world-"+roomKey;
- const roomContext='<section class="atelier-room" aria-labelledby="atelier-room-title"><figure><img src="/art/room-'+roomKey+'-v1.jpg" alt="" loading="lazy" decoding="async"><figcaption>Room inspiration · '+escape(room.credit)+' / Unsplash</figcaption></figure><div class="atelier-room-copy"><p class="atelier-kicker">THE EVERYDAY HOUSE / ROOM '+room.no+'</p><h2 id="atelier-room-title">'+escape(room.title)+'</h2><p>'+escape(room.text)+'</p><p class="atelier-context-note">Interior inspiration, not a photograph of this product.</p><a href="'+roomHref+'" class="atelier-room-link">Explore '+escape(room.name.toLowerCase())+' <span aria-hidden="true">→</span></a></div></section>';
+ const originalRoomArt={prep:"kitchen-study",order:"house-arrival"}[roomKey];
+ const roomImage=originalRoomArt
+  ?'<picture><source media="(max-width: 680px)" srcset="/art/'+originalRoomArt+'-small-v1.jpg"><img src="/art/'+originalRoomArt+'-v1.jpg" alt="" loading="lazy" decoding="async"></picture>'
+  :'<img src="/art/room-'+roomKey+'-v1.jpg" alt="" loading="lazy" decoding="async">';
+ const roomCredit=originalRoomArt?"Original architectural study":escape(room.credit)+" / Unsplash";
+ const roomContext='<section class="atelier-room" aria-labelledby="atelier-room-title"><figure>'+roomImage+'<figcaption>Room inspiration · '+roomCredit+'</figcaption></figure><div class="atelier-room-copy"><p class="atelier-kicker">THE EVERYDAY HOUSE / ROOM '+room.no+'</p><h2 id="atelier-room-title">'+escape(room.title)+'</h2><p>'+escape(room.text)+'</p><a href="'+roomHref+'" class="atelier-room-link">Explore '+escape(room.name.toLowerCase())+' <span aria-hidden="true">→</span></a></div></section>';
  const header=catalog.match(/<header class="header" id="top">[\s\S]*?<\/header>/)[0].replace(/href="#([^"]+)"/g,'href="/#$1"');
  const footer=catalog.match(/<footer class="brand-footer">[\s\S]*?<\/footer>/)[0].replace(/href="#(?!(?:main|top)")([^"]+)"/g,'href="/#$1"');
  const brandScript=catalog.match(/<script>\(\(\)=>\{const menu=document\.querySelector\("\.brand-menu"\);[\s\S]*?<\/script>/)[0];
