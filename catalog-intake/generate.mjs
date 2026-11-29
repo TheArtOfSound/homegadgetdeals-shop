@@ -1,0 +1,16 @@
+import {readFileSync,writeFileSync,mkdirSync} from "node:fs";
+import {spawnSync} from "node:child_process";
+import {resolve} from "node:path";
+import {fileURLToPath} from "node:url";
+import {compileCatalog} from "./compile.mjs";
+const root=new URL("../",import.meta.url);
+const ledgerPath=process.argv[2]||fileURLToPath(new URL("./products.json",import.meta.url));
+const out=process.argv[3];
+if(!out)throw Error("Usage: node catalog-intake/generate.mjs <ledger.json> <staging-output-directory>");
+const validation=spawnSync(process.execPath,[fileURLToPath(new URL("./validate.mjs",import.meta.url)),ledgerPath],{encoding:"utf8"});
+if(validation.error||validation.status!==0)throw Error("Intake validation failed: "+(validation.stderr||validation.stdout));
+const result=compileCatalog(JSON.parse(readFileSync(ledgerPath,"utf8")),JSON.parse(validation.stdout),readFileSync(new URL("pages-release.mjs",root),"utf8"),readFileSync(new URL("index.html",root),"utf8"));
+const dest=resolve(out);
+mkdirSync(dest,{recursive:true});
+writeFileSync(resolve(dest,"catalog.json"),JSON.stringify(result.publicCatalog,null,2)+"\n");
+console.log(JSON.stringify(result.internalReport,null,2));
