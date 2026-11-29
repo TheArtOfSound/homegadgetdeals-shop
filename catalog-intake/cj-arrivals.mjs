@@ -20,5 +20,9 @@ export function integrateArrivals(worker,publication,view){
  const route='if(u.pathname==="/new-arrivals"||u.pathname==="/new-arrivals/"){try{const items=await readArrivals(env);return response(renderArrivals(items,u),"text/html; charset=utf-8",200,{"cache-control":"no-store","x-robots-tag":"noindex"});}catch{return response("New arrivals temporarily unavailable","text/plain; charset=utf-8",503,{"cache-control":"no-store"});}}';
  const anchor='if(u.pathname==="/index.html")';
  if(worker.split(anchor).length!==2)throw Error("Route anchor changed");
+ const home='if(u.pathname==="/")return response(measured(storefrontHtml,preview,!!testCheckoutConfig(env,u,preview)&&!!env.HGD_TEST_ORDERS_DB),"text/html; charset=utf-8");';
+ const replacement='if(u.pathname==="/"){let html=storefrontHtml;try{const items=await readArrivals(env);if(items.length)html=html.replace(\'<a href="/#categories">Categories</a>\',\'<a href="/#categories">Categories</a><a href="/new-arrivals/">New arrivals</a>\');}catch{}return response(measured(html,preview,!!testCheckoutConfig(env,u,preview)&&!!env.HGD_TEST_ORDERS_DB),"text/html; charset=utf-8");}';
+ if(worker.split(home).length!==2)throw Error("Homepage integration anchor changed");
+ worker=worker.replace(home,()=>replacement);
  return "const {readArrivals,renderArrivals}=(()=>{\n"+publication.replace(/^export /gm,"")+"\n"+view.split("export function integrateArrivals(")[0].replace(/^export /gm,"")+"\nreturn {readArrivals,renderArrivals};})();\n"+worker.replace(anchor,()=>route+anchor);
 }
