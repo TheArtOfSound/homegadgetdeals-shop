@@ -1,0 +1,25 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {spawnSync} from "node:child_process";
+import {fileURLToPath} from "node:url";
+import {compileCatalog} from "./compile.mjs";
+const ledger=JSON.parse(readFileSync(new URL("./products.json",import.meta.url),"utf8"));
+const worker=readFileSync(new URL("../pages-release.mjs",import.meta.url),"utf8");
+const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+const run=spawnSync(process.execPath,[fileURLToPath(new URL("./validate.mjs",import.meta.url))],{encoding:"utf8"});
+assert.equal(run.status,0,run.stderr);
+const report=JSON.parse(run.stdout);
+test("existing storefront compiles into 13 safe records",()=>{
+ const r=compileCatalog(ledger,report,worker,html);
+ assert.equal(r.publicCatalog.products.length,13);
+ assert.equal(r.publicCatalog.sitemap.length,14);
+ assert.equal(r.publicCatalog.search.length,13);
+ assert.equal(r.internalReport.checkoutEnabledCount,0);
+ assert.equal(Object.values(r.publicCatalog.rooms).flat().length,13);
+ assert.doesNotMatch(JSON.stringify(r.publicCatalog),/buy\.stripe\.com|unitCostCents|sourceRefs|checkoutUrl|supplierPhotos/);
+});
+test("price drift blocks generation",()=>{const d=structuredClone(ledger);d.products[0].retailCents++;assert.throws(()=>compileCatalog(d,report,worker,html),/drift/)});
+test("missing card blocks generation",()=>{assert.throws(()=>compileCatalog(ledger,report,worker,html.replace('class="product" id="sunset-lamp"','class="other" id="sunset-lamp"')),/identity drift/)});
+test("validation failure blocks generation",()=>{assert.throws(()=>compileCatalog(ledger,{...report,errors:["bad"]},worker,html),/Invalid intake/)});
+test("new candidates remain unintegrated and private",()=>{const d=structuredClone(ledger);d.products.push({...d.products[0],id:"new-candidate"});const r=compileCatalog(d,{...report,count:14,report:[...report.report,{id:"new-candidate",status:"candidate",blockers:["review"]}]},worker,html);assert.deepEqual(r.internalReport.unintegratedIds,["new-candidate"]);assert.equal(r.publicCatalog.products.length,13)});
