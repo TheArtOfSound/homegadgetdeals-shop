@@ -2,7 +2,7 @@
 const roomMap={lighting:["light","light"],kitchen:["prep","kitchen"],cleaning:["sink","clean"],bedroom:["rest","comfort"],entryway:["order","organize"]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeJson=x=>JSON.stringify(x).replace(/</g,"\\u003c");
-const text=x=>typeof x==="string"&&x.trim().length>0&&x.length<=1200;
+const text=x=>typeof x==="string"&&x.trim().length>0&&x.length<=1200&&!/[<>]/.test(x);
 function replaceOnce(s,a,b){if(s.split(a).length!==2)throw Error("Preview anchor missing or duplicate: "+a.slice(0,70));return s.replace(a,()=>b)}
 function literal(s,name){const m=s.match(new RegExp("^const "+name+"\\s*=\\s*([\\s\\S]*?);$","m"));if(!m)throw Error("Missing "+name);return {raw:m[0],value:JSON.parse(m[1])}}
 export function previewCandidate(worker,html,p){
