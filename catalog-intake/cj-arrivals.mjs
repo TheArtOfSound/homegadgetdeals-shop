@@ -20,5 +20,5 @@ export function integrateArrivals(worker,publication,view){
  const route='if(u.pathname==="/new-arrivals"||u.pathname==="/new-arrivals/"){try{const items=await readArrivals(env);return response(renderArrivals(items,u),"text/html; charset=utf-8",200,{"cache-control":"no-store","x-robots-tag":"noindex"});}catch{return response("New arrivals temporarily unavailable","text/plain; charset=utf-8",503,{"cache-control":"no-store"});}}';
  const anchor='if(u.pathname==="/index.html")';
  if(worker.split(anchor).length!==2)throw Error("Route anchor changed");
- return publication.replace(/^export /gm,"")+"\n"+view.split("export function integrateArrivals(")[0].replace(/^export /gm,"")+"\n"+worker.replace(anchor,()=>route+anchor);
+ return "const {readArrivals,renderArrivals}=(()=>{\n"+publication.replace(/^export /gm,"")+"\n"+view.split("export function integrateArrivals(")[0].replace(/^export /gm,"")+"\nreturn {readArrivals,renderArrivals};})();\n"+worker.replace(anchor,()=>route+anchor);
 }
