@@ -1,0 +1,163 @@
+{
+  "observedAt": "2026-11-29",
+  "merchant": "Trend",
+  "note": "Stripe account read-only audit; not a payment or fulfillment test.",
+  "products": [
+    {
+      "productId": "sunset-lamp",
+      "expectedCents": 1699,
+      "observedCents": 1699,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "Sunset Glow Projection Lamp",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RSGz3eX0vCtEQWKCIhPB"
+    },
+    {
+      "productId": "astronaut-projector",
+      "expectedCents": 1999,
+      "observedCents": 1999,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "Astronaut Galaxy Star Projector",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RgGz3eX0vCtEvDStsfr7"
+    },
+    {
+      "productId": "galaxy-projector",
+      "expectedCents": 1499,
+      "observedCents": 1499,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "Galaxy Star Projector USB",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RkGz3eX0vCtE5YGX5cbp"
+    },
+    {
+      "productId": "mini-humidifier",
+      "expectedCents": 1799,
+      "observedCents": 1799,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "Mini USB Humidifier 180 ml",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RoGz3eX0vCtEk1GncDGx"
+    },
+    {
+      "productId": "glowbar-motion-light",
+      "expectedCents": 1399,
+      "observedCents": 1399,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "GlowBar Motion Sensor LED Cabinet Light Bar",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RrGz3eX0vCtEKSSQa2b7"
+    },
+    {
+      "productId": "spinscrub-pro",
+      "expectedCents": 2499,
+      "observedCents": 2499,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "SpinScrub Pro Cordless Electric Spin Scrubber",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RvGz3eX0vCtEpJvoGT6I"
+    },
+    {
+      "productId": "chopbox-vegetable-chopper",
+      "expectedCents": 1999,
+      "observedCents": 1999,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "ChopBox 14-in-1 Vegetable Chopper & Slicer Set",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2RzGz3eX0vCtEXRYKR5Xp"
+    },
+    {
+      "productId": "drydeck-faucet-mat",
+      "expectedCents": 1299,
+      "observedCents": 1299,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "DryDeck Silicone Faucet Splash Guard Mat",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2S2Gz3eX0vCtEuRZWjjLC"
+    },
+    {
+      "productId": "sinkcaddy-pro",
+      "expectedCents": 1299,
+      "observedCents": 1299,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "SinkCaddy Pro Sponge Holder Drain Rack",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2S6Gz3eX0vCtE9FlHue1s"
+    },
+    {
+      "productId": "doorpocket-organizer",
+      "expectedCents": 1699,
+      "observedCents": 1699,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "DoorPocket Organizer",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug2SAGz3eX0vCtE99Or5OwF"
+    },
+    {
+      "productId": "dreamlight-sleep-mask",
+      "expectedCents": 1499,
+      "observedCents": 1499,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "Dreamlight 3D Sleep Mask",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1Ug7JcGz3eX0vCtEtbdsd0j9"
+    },
+    {
+      "productId": "microfiber-cleaning-cloths",
+      "expectedCents": 799,
+      "observedCents": 799,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "Microfiber Cleaning Cloths",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1UgAOqGz3eX0vCtEDfxUBcVX"
+    },
+    {
+      "productId": "flameglow-aroma-diffuser",
+      "expectedCents": 1699,
+      "observedCents": 1699,
+      "currency": "usd",
+      "quantity": 1,
+      "description": "FlameGlow Aroma Diffuser",
+      "active": true,
+      "livemode": true,
+      "usShipping": true,
+      "linkId": "plink_1UgECyGz3eX0vCtEweucRpoG"
+    }
+  ]
+}
