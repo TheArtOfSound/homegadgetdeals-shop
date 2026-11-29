@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-29",
+  "dataThrough": "2026-09",
+  "region": "US",
+  "source": "https://www.trendosaur.co/trends/",
+  "methodology": "https://www.trendosaur.co/guides/how-to-read-demand-data/",
+  "limitations": "Third-party estimates of keyword-cluster Google Ads searches across twelve months, not verified unit sales, current-month demand, exact SKU searches or independent first-party measurement. Adjacent matches are explicitly marked.",
+  "records": [
+    {
+      "id": "underbed-quilt-bag",
+      "keyword": "Under-bed storage bins",
+      "estimatedAnnualSearches": 690000,
+      "trend": "steady",
+      "peakMonth": "January",
+      "match": "adjacent category; bags vs bins"
+    },
+    {
+      "id": "plush-throw-blanket",
+      "keyword": "Throw blanket",
+      "estimatedAnnualSearches": 1573100,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "category match"
+    },
+    {
+      "id": "cascading-clothes-hangers",
+      "keyword": "Closet organizer system",
+      "estimatedAnnualSearches": 1972200,
+      "trend": "steady",
+      "peakMonth": "January",
+      "match": "adjacent category; not exact hanger keyword"
+    },
+    {
+      "id": "mini-humidifier",
+      "keyword": "Cool mist humidifier",
+      "estimatedAnnualSearches": 4259100,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "category proxy; USB capacity differs"
+    },
+    {
+      "id": "chopbox-vegetable-chopper",
+      "keyword": "Vegetable chopper",
+      "estimatedAnnualSearches": 487700,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "category match"
+    },
+    {
+      "id": "cosmetic-travel-pouch",
+      "keyword": "Makeup bag",
+      "estimatedAnnualSearches": 2407700,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "category match"
+    },
+    {
+      "id": "dreamlight-sleep-mask",
+      "keyword": "Sleep mask",
+      "estimatedAnnualSearches": 919190,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "category match"
+    },
+    {
+      "id": "flameglow-aroma-diffuser",
+      "keyword": "Essential oil diffuser",
+      "estimatedAnnualSearches": 1237000,
+      "trend": "fading",
+      "peakMonth": "December",
+      "match": "category match"
+    },
+    {
+      "id": "pet-puzzle-feeder",
+      "keyword": "Dog puzzle toy",
+      "estimatedAnnualSearches": 810200,
+      "trend": "fading",
+      "peakMonth": "December",
+      "match": "adjacent category"
+    },
+    {
+      "id": "pet-grooming-mitt",
+      "keyword": "Pet grooming kit",
+      "estimatedAnnualSearches": 374800,
+      "trend": "fading",
+      "peakMonth": "June",
+      "match": "adjacent category"
+    },
+    {
+      "id": "new-vacuum-sealer",
+      "keyword": "Vacuum sealer",
+      "estimatedAnnualSearches": 1653700,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "new sourcing theme, not a supplier product"
+    },
+    {
+      "id": "new-spice-rack",
+      "keyword": "Spice rack organizer",
+      "estimatedAnnualSearches": 730000,
+      "trend": "steady",
+      "peakMonth": "December",
+      "match": "new sourcing theme, not a supplier product"
+    },
+    {
+      "id": "new-pet-water-fountain",
+      "keyword": "Pet water fountain",
+      "estimatedAnnualSearches": 982000,
+      "trend": "steady",
+      "peakMonth": "July",
+      "match": "new sourcing theme, not a supplier product"
+    },
+    {
+      "id": "new-floating-shelves",
+      "keyword": "Floating shelves",
+      "estimatedAnnualSearches": 3908700,
+      "trend": "steady",
+      "peakMonth": "January",
+      "match": "new sourcing theme, not a supplier product"
+    }
+  ],
+  "alternativeSuppliers": [
+    {
+      "name": "Albany Distributing",
+      "source": "https://albanydistributing.net/",
+      "status": "prospect; reseller registration needed",
+      "note": "US blind dropshipping and image authorization for qualifying Albany products; actual costs and product fit need verification."
+    },
+    {
+      "name": "Kole Imports",
+      "source": "https://www.koleimports.com/dropship",
+      "faq": "https://support.koleimports.com/kb/getting-started-with-the-kole-imports-dropship-program/frequently-asked-questions",
+      "status": "prospect; wholesale packs only",
+      "note": "Free product feed and US fulfillment; not suitable for individual units except approved pack sizes."
+    }
+  ]
+}
