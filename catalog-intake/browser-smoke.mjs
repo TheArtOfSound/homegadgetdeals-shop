@@ -44,7 +44,7 @@ try{
   assert.ok(await page.locator("#simple-empty").isVisible());
   await page.locator("#simple-reset").click();
   assert.equal(await count(),total);
-  await page.locator("#sinkcaddy-pro img").scrollIntoViewIfNeeded();
+  await page.locator("#sinkcaddy-pro").scrollIntoViewIfNeeded();
   await page.waitForFunction(()=>document.querySelector("#sinkcaddy-pro .supplier-photo")?.classList.contains("photo-failed"));
   assert.equal(await page.locator("#sinkcaddy-pro .supplier-photo img").isVisible(),false);
   await page.locator("#simple-sort").selectOption("low");
