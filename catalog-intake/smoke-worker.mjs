@@ -1,0 +1,52 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {resolve} from "node:path";
+import {pathToFileURL} from "node:url";
+const file=process.argv[2];
+if(!file)throw Error("Pass built worker .mjs path");
+const {default:worker}=await import(pathToFileURL(resolve(file)).href);
+const ledger=JSON.parse(readFileSync(new URL("./products.json",import.meta.url),"utf8"));
+const origin="https://shop.homegadgetdeals.com",preview="https://qa.homegadgetdeals.pages.dev";
+const request=(host,path,options)=>worker.fetch(new Request(host+path,options),{});
+let checked=0;
+for(const host of [origin,preview]){
+ for(const path of ["/",...ledger.products.map(p=>"/guides/"+p.id+"/")]){
+  const res=await request(host,path);
+  assert.equal(res.status,200,path);
+  assert.match(res.headers.get("content-type"),/text\/html/);
+  assert.ok(res.headers.get("x-hgd-release"));
+  assert.equal(Boolean(res.headers.get("x-robots-tag")),host===preview);
+  const body=await res.text();
+  assert.doesNotMatch(body,/<a\b[^>]*href="https:\/\/buy\.stripe\.com/i);
+  assert.doesNotMatch(body,/QA fixture: Cable organizer/);
+  if(path!=="/")assert.match(body,/id="purchase-panel"/);
+  else {
+   assert.match(body,/<body class="simple-shop">/);
+   assert.equal([...body.matchAll(/<article class="product" id="([^"]+)"/g)].length,ledger.products.length);
+   assert.match(body,/id="simple-search"/);
+   assert.match(body,/id="simple-sort"/);
+   assert.match(body,/id="simple-count"/);
+   assert.doesNotMatch(body,/<section class="world-house"/);
+   assert.doesNotMatch(body,/id="wh-tray"/);
+  }
+  checked++;
+ }
+ const sitemap=await request(host,"/sitemap.xml");
+ assert.equal(sitemap.status,200);
+ assert.equal((await sitemap.text()).match(/<loc>/g).length,ledger.products.length+1);
+ const robots=await request(host,"/robots.txt");
+ assert.match(await robots.text(),host===preview?/Disallow: \//:/Allow: \//);
+ assert.equal((await request(host,"/guides/qa-cable-organizer/")).status,404);
+}
+for(const path of ["/art/house-arrival-v1.jpg","/art/house-arrival-small-v1.jpg","/art/room-light-v1.jpg","/art/room-prep-v1.jpg","/art/room-sink-v1.jpg","/art/room-rest-v1.jpg","/art/room-order-v1.jpg","/art/fonts/dm-sans-latin-v17.woff2","/art/fonts/instrument-serif-latin-v5.woff2"]){
+ const res=await request(origin,path);
+ assert.equal(res.status,200,path);
+ const bytes=new Uint8Array(await res.arrayBuffer());
+ assert.ok(bytes.length>100,path);
+ if(path.endsWith(".jpg"))assert.deepEqual([...bytes.slice(0,2)],[255,216]);
+ else assert.equal(String.fromCharCode(...bytes.slice(0,4)),"wOF2");
+ checked++;
+}
+assert.equal((await request(origin,"/api/cart/preview-quote",{method:"POST"})).status,404);
+assert.equal((await request(origin,"/api/cart/test-checkout",{method:"POST"})).status,404);
+console.log("Worker response smoke checks passed:",checked,"HTML/asset responses plus sitemap, robots, QA and payment isolation.");
