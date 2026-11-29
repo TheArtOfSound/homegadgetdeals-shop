@@ -829,6 +829,662 @@
           ]
         ]
       }
+    },
+    {
+      "id": "cable-travel-pouch",
+      "name": "Cable Travel Pouch",
+      "room": "entryway",
+      "retailCents": 799,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "2046252417272799234",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJSJ28469320001",
+        "variant": "Default",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/17766432/bee3b0d7-a13f-4a7e-ac68-52be0a09ab1e.jpg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "2046252417272799234",
+          "variantId": "2046252417327325185",
+          "variantSku": "CJSJ28469320001",
+          "unitCostCents": 92,
+          "sourceUpdatedAt": "2026-06-04 20:46:35",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Desk & travel",
+        "use": "Store small charging accessories in one pouch.",
+        "fit": "People carrying cords and adapters between rooms or while traveling.",
+        "limit": "Check interior dimensions before ordering.",
+        "spec": "Black, single pouch; exact dimensions pending.",
+        "intro": "Store small charging accessories in one pouch.",
+        "title": "Cable Travel Pouch: fit and specifications",
+        "different": "Keep cables together rather than loose in a bag.",
+        "related": "doorpocket-organizer",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Store small charging accessories in one pouch."
+          ],
+          [
+            "Fit and configuration",
+            "People carrying cords and adapters between rooms or while traveling. Black, single pouch; exact dimensions pending."
+          ],
+          [
+            "Checks before publication",
+            "Check interior dimensions before ordering."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "book-style-cable-box",
+      "name": "Book-Style Cable Storage Box",
+      "room": "entryway",
+      "retailCents": 1299,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "2043930901427494913",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJSJ28322800001",
+        "variant": "Default",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/17761248/327bb66f-e71d-4ae8-bb67-cb3376338d5f.jpg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "2043930901427494913",
+          "variantId": "2043930901477826562",
+          "variantSku": "CJSJ28322800001",
+          "unitCostCents": 244,
+          "sourceUpdatedAt": "2026-06-04 22:06:31",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Desk organization",
+        "use": "Collect small data cables in a book-style case.",
+        "fit": "Desks and shelves where loose cable clutter is a problem.",
+        "limit": "Not verified for power-strip storage or live electrical equipment.",
+        "spec": "Cream white, one storage box; dimensions pending.",
+        "intro": "Collect small data cables in a book-style case.",
+        "title": "Book-Style Cable Storage Box: fit and specifications",
+        "different": "A rigid storage format rather than a soft pouch.",
+        "related": "doorpocket-organizer",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Collect small data cables in a book-style case."
+          ],
+          [
+            "Fit and configuration",
+            "Desks and shelves where loose cable clutter is a problem. Cream white, one storage box; dimensions pending."
+          ],
+          [
+            "Checks before publication",
+            "Not verified for power-strip storage or live electrical equipment."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wireless-wall-accent-lamp",
+      "name": "Wireless Wall Accent Lamp",
+      "room": "lighting",
+      "retailCents": 2499,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "2604230836521610600",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJJT285190101AZ",
+        "variant": "Wireless Wall Lamp Led Sunset Light 5W One Piece Per Machine",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/quick/product/1b6ca9e3-99f4-4c4e-834a-d3a70a23fef9.jpg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "2604230836521610600",
+          "variantId": "2604230836521611200",
+          "variantSku": "CJJT285190101AZ",
+          "unitCostCents": 647,
+          "sourceUpdatedAt": "2026-06-04 20:46:35",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Accent lighting",
+        "use": "Add a small wall-mounted accent light.",
+        "fit": "A wall accent rather than a primary room light.",
+        "limit": "Mount, power source and electrical certification need verification.",
+        "spec": "Supplier record identifies a 5 W single-unit variant.",
+        "intro": "Add a small wall-mounted accent light.",
+        "title": "Wireless Wall Accent Lamp: fit and specifications",
+        "different": "A wall-mounted format rather than a tabletop projector.",
+        "related": "sunset-lamp",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Add a small wall-mounted accent light."
+          ],
+          [
+            "Fit and configuration",
+            "A wall accent rather than a primary room light. Supplier record identifies a 5 W single-unit variant."
+          ],
+          [
+            "Checks before publication",
+            "Mount, power source and electrical certification need verification."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flexible-leg-portable-fan",
+      "name": "Flexible-Leg Portable Fan",
+      "room": "bedroom",
+      "retailCents": 2999,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "2062418916782821377",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJKC29212210001",
+        "variant": "Default",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/47151733-f55c-4007-b8e5-7c8d6f04f7e0.png",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "2062418916782821377",
+          "variantId": "2062418916921233410",
+          "variantSku": "CJKC29212210001",
+          "unitCostCents": 1090,
+          "sourceUpdatedAt": "2026-06-05 01:00:21",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Portable comfort",
+        "use": "A portable fan with an octopus-style form.",
+        "fit": "Small personal spaces where a movable fan is useful.",
+        "limit": "Battery certification, runtime and attachment stability are not verified.",
+        "spec": "Black, rechargeable lithium-ion model; exact battery and dimensions pending.",
+        "intro": "A portable fan with an octopus-style form.",
+        "title": "Flexible-Leg Portable Fan: fit and specifications",
+        "different": "A flexible-form fan rather than a fixed tabletop stand.",
+        "related": "dreamlight-sleep-mask",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "A portable fan with an octopus-style form."
+          ],
+          [
+            "Fit and configuration",
+            "Small personal spaces where a movable fan is useful. Black, rechargeable lithium-ion model; exact battery and dimensions pending."
+          ],
+          [
+            "Checks before publication",
+            "Battery certification, runtime and attachment stability are not verified."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "handheld-turbo-fan",
+      "name": "Handheld Turbo Fan",
+      "room": "bedroom",
+      "retailCents": 3999,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "2059167107809562626",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJKC290434101AZ",
+        "variant": "Default",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/fb851548-d4dd-4309-9ab7-244864642c4c.jpg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "2059167107809562626",
+          "variantId": "2059167108241575937",
+          "variantSku": "CJKC290434101AZ",
+          "unitCostCents": 1540,
+          "sourceUpdatedAt": "2026-06-05 08:00:38",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Portable comfort",
+        "use": "Personal handheld fan for directed airflow.",
+        "fit": "Adults wanting a portable personal fan.",
+        "limit": "Supplier battery capacity and operating claims require verification.",
+        "spec": "Supplier title lists five speeds and 2500 mAh; not independently verified.",
+        "intro": "Personal handheld fan for directed airflow.",
+        "title": "Handheld Turbo Fan: fit and specifications",
+        "different": "Handheld configuration, separate from the flexible-leg model.",
+        "related": "dreamlight-sleep-mask",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Personal handheld fan for directed airflow."
+          ],
+          [
+            "Fit and configuration",
+            "Adults wanting a portable personal fan. Supplier title lists five speeds and 2500 mAh; not independently verified."
+          ],
+          [
+            "Checks before publication",
+            "Supplier battery capacity and operating claims require verification."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "retro-desktop-speaker",
+      "name": "Retro Desktop Bluetooth Speaker",
+      "room": "bedroom",
+      "retailCents": 5999,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "2502200248391602900",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJYD229632401AZ",
+        "variant": "Floating Lyrics Dynamic Bluetooth Speaker Retro Elegant White",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://oss-cf.cjdropshipping.com/product/2025/02/20/02/d4f593c4-6d7a-4201-ab60-15f271e954d5_trans.jpeg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "2502200248391602900",
+          "variantId": "2502200248391603100",
+          "variantSku": "CJYD229632401AZ",
+          "unitCostCents": 2381,
+          "sourceUpdatedAt": "2026-06-05 14:00:55",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Desk audio",
+        "use": "Compact retro-style Bluetooth audio device.",
+        "fit": "Desktop or shelf listening setups.",
+        "limit": "Confirm exact controls, power source, speaker specifications and certification.",
+        "spec": "Elegant White SKU recorded; detailed specifications pending.",
+        "intro": "Compact retro-style Bluetooth audio device.",
+        "title": "Retro Desktop Bluetooth Speaker: fit and specifications",
+        "different": "An audio accessory rather than a light or storage product.",
+        "related": "sunset-lamp",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Compact retro-style Bluetooth audio device."
+          ],
+          [
+            "Fit and configuration",
+            "Desktop or shelf listening setups. Elegant White SKU recorded; detailed specifications pending."
+          ],
+          [
+            "Checks before publication",
+            "Confirm exact controls, power source, speaker specifications and certification."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "garden-snow-accent-lamp",
+      "name": "Garden Snow Accent Lamp",
+      "room": "lighting",
+      "retailCents": 3999,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJXFJTTY00161-White",
+        "variant": "Garden Snow Lamp White",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/16038144/2294549867364.jpg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
+          "variantId": "093CE9A4-ADDB-483A-B68C-4270D52AC9B7",
+          "variantSku": "CJXFJTTY00161-White",
+          "unitCostCents": 1333,
+          "sourceUpdatedAt": "2026-06-07 21:00:16",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Decorative lighting",
+        "use": "Decorative snow-themed accent lighting.",
+        "fit": "Seasonal decor where suitable mounting and power are available.",
+        "limit": "Do not assume outdoor or wet-location suitability; certification and ingress rating pending.",
+        "spec": "White variant recorded; power and installation details pending.",
+        "intro": "Decorative snow-themed accent lighting.",
+        "title": "Garden Snow Accent Lamp: fit and specifications",
+        "different": "Seasonal accent rather than a star projector.",
+        "related": "sunset-lamp",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Decorative snow-themed accent lighting."
+          ],
+          [
+            "Fit and configuration",
+            "Seasonal decor where suitable mounting and power are available. White variant recorded; power and installation details pending."
+          ],
+          [
+            "Checks before publication",
+            "Do not assume outdoor or wet-location suitability; certification and ingress rating pending."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "music-reactive-neon-strip",
+      "name": "Music-Reactive Neon Strip",
+      "room": "lighting",
+      "retailCents": 3499,
+      "checkoutUrl": null,
+      "status": "candidate",
+      "supplier": {
+        "provider": "CJdropshipping",
+        "listingId": "1601837142102257664",
+        "url": "https://api.datasupply.shop/api/catalog-export",
+        "seller": "CJdropshipping (historical DataSupply record)",
+        "sku": "CJSJ163518501AZ",
+        "variant": "3 M Neon Lights With Music Strips Magic Neon Ribbon",
+        "variantPinned": false,
+        "photos": [
+          {
+            "url": "https://cf.cjdropshipping.com/9a5b77f7-d594-4002-8786-4acd1cad01c0.jpg",
+            "alt": "Historical supplier gallery reference; exact variant unverified"
+          }
+        ]
+      },
+      "evidence": {
+        "stock": null,
+        "unitCostCents": null,
+        "shippingCents": null,
+        "shippingMinDays": null,
+        "shippingMaxDays": null,
+        "dutiesCents": null,
+        "feeCents": null,
+        "returnsReserveCents": null,
+        "rights": null,
+        "fulfillment": null,
+        "verifiedAt": null,
+        "sourceRefs": [
+          "https://api.datasupply.shop/api/catalog-export"
+        ],
+        "paymentPageCheckedAt": null,
+        "payment": null,
+        "historicalSource": {
+          "productId": "1601837142102257664",
+          "variantId": "1601837142181949440",
+          "variantSku": "CJSJ163518501AZ",
+          "unitCostCents": 1254,
+          "sourceUpdatedAt": "2026-08-04 20:01:00",
+          "retailPriceProvisional": true,
+          "sourceRecord": "recovered-datasupply-candidates.json",
+          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+        }
+      },
+      "approval": null,
+      "presentation": {
+        "category": "Ambient lighting",
+        "use": "Decorative strip lighting intended for music-responsive ambience.",
+        "fit": "Accent lighting for a room or desk setup.",
+        "limit": "Confirm controller, power supply, installation and electrical certification.",
+        "spec": "Supplier title identifies a 3 m strip; exact controls pending.",
+        "intro": "Decorative strip lighting intended for music-responsive ambience.",
+        "title": "Music-Reactive Neon Strip: fit and specifications",
+        "different": "Flexible linear light rather than a projection lamp.",
+        "related": "glowbar-motion-light",
+        "fieldNotes": [
+          "Historical supplier record only.",
+          "Exact configuration and image match require review.",
+          "No purchase is available."
+        ],
+        "sections": [
+          [
+            "Intended use",
+            "Decorative strip lighting intended for music-responsive ambience."
+          ],
+          [
+            "Fit and configuration",
+            "Accent lighting for a room or desk setup. Supplier title identifies a 3 m strip; exact controls pending."
+          ],
+          [
+            "Checks before publication",
+            "Confirm controller, power supply, installation and electrical certification."
+          ]
+        ]
+      }
     }
   ]
 }
