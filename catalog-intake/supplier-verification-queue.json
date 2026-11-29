@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "e1cd403bf4bd3d9efd4c73cb1e62fac0c6944bae",
+  "purpose": "Authenticated sourcing work queue; supplier listing activity is not consumer search volume",
+  "policy": {
+    "noOrders": true,
+    "noAutomaticPublication": true,
+    "noCredentialsInRepo": true,
+    "keepUnknownFieldsNull": true
+  },
+  "count": 46,
+  "products": [
+    {
+      "id": "screen-cleaner-kit",
+      "name": "Screen cleaner kit",
+      "url": "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
+      "sku": "CJJT110380101AZ",
+      "selectedVariant": "Black, without shell",
+      "merchantListings": 19532,
+      "costRangeCents": [
+        26,
+        70
+      ],
+      "review": "verify liquid compatibility and pack",
+      "priority": "exact-variant-first",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "dual-oil-sprayer",
+      "name": "Dual-mode oil dispenser",
+      "url": "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
+      "sku": "CJYD187611401AZ",
+      "selectedVariant": "550ml Warm Gray, 1PC",
+      "merchantListings": 9744,
+      "costRangeCents": [
+        301,
+        566
+      ],
+      "review": "food contact; glass shipping",
+      "priority": "exact-variant-first",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "cascading-clothes-hangers",
+      "name": "Nine-slot folding hanger",
+      "url": "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
+      "sku": "CJJT132431901AZ",
+      "selectedVariant": "White, 1PC",
+      "merchantListings": 359,
+      "costRangeCents": [
+        27,
+        216
+      ],
+      "review": "pin quantity; load rating",
+      "priority": "exact-variant-first",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "led-message-board",
+      "name": "LED message board",
+      "url": "https://cjdropshipping.com/product/creative-note-board-creative-led-night-light-usb-message-board-holiday-light-with-pen-gift-for-children-girlfriend-decoration-night-lamp-p-1598607168314953728.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 28190,
+      "costRangeCents": [
+        688,
+        688
+      ],
+      "review": "electrical safety; avoid child-use claims",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "flameglow-aroma-diffuser",
+      "name": "130 ml RGB flame diffuser",
+      "url": "https://cjdropshipping.com/product/newest-rgb-flame-aroma-diffuser-130ml-3d-colorful-flame-humidifier-fire-volcano-diffuser-flame-p-1578948189683077120.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 5206,
+      "costRangeCents": [
+        633,
+        633
+      ],
+      "review": "possible replacement only; match existing exact spec and electrical safety before photo use",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "pet-travel-water-bottle",
+      "name": "Portable pet water bottle",
+      "url": "https://cjdropshipping.com/product/800ml-dogs-water-bottle-portable-high-capacity-leakproof-pet-foldable-drinking-bowl-golden-retriever-outdoor-walking-supplies-pet-products-p-1637037130746703872.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 4693,
+      "costRangeCents": [
+        228,
+        1884
+      ],
+      "review": "pin volume and material",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "planet-crystal-light",
+      "name": "Planet crystal accent light",
+      "url": "https://cjdropshipping.com/product/luminous-starry-sky-and-planets-moon-moon-crystal-ball-small-night-lamp-projection-ambience-light-creative-gift-new-strange-gift-p-1555129918592397312.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 4421,
+      "costRangeCents": [
+        66,
+        294
+      ],
+      "review": "pin light and base; electrical safety",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "pump-oil-mister",
+      "name": "Pump oil mister",
+      "url": "https://www.cjdropshipping.com/product/bbq-healthy-kitchen-cooking-oil-vinegar-spray-bottle-push-type-oil-spray-bottlepump-oil-tank-leakproof-bbq-sprayer-bbq-tools-kitchen-gadgets-p-FBD229E3-C8F2-407C-879D-BD3FEA63BB92.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 4030,
+      "costRangeCents": [
+        104,
+        208
+      ],
+      "review": "distinct from dual-mode oil dispenser; food contact",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "reusable-lint-roller",
+      "name": "Washable gel lint roller",
+      "url": "https://cjdropshipping.com/product/lint-roller-hair-remover-ball-reusable-gel-lint-roller-for-pet-hair-upgrading-reusable-lint-rollers-washable-sticky-roller-ball-p-1525299716655951872.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 3230,
+      "costRangeCents": [
+        391,
+        1548
+      ],
+      "review": "pin pack size",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "rotary-glass-teapot",
+      "name": "Rotary glass tea infuser",
+      "url": "https://cjdropshipping.com/product/semi-automatic-rotary-heat-resistant-glass-teapot-lazy-tea-making-with-infuser-and-wooden-handle-office-home-accessories-kitchen-gadgets-p-1719559296146481152.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 2778,
+      "costRangeCents": [
+        546,
+        585
+      ],
+      "review": "food contact and heat resistance",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "self-cleaning-hairbrush",
+      "name": "Retractable self-cleaning hairbrush",
+      "url": "https://www.cjdropshipping.com/product/4-in-1-self-cleaning-hair-brush-new-self-cleaning-anti-static-massage-comb-scalable-rotate-lifting-self-cleaning-hairbrush-p-1711943102027542528.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 2759,
+      "costRangeCents": [
+        208,
+        624
+      ],
+      "review": "verify mechanism and exact size",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "pet-puzzle-feeder",
+      "name": "Interactive pet puzzle feeder",
+      "url": "https://cjdropshipping.com/product/dog-pets-puzzle-toys-slow-feeder-interactive-increase-puppy-iq-food-dispenser-slowly-eating-nonslip-bowl-pet-dogs-training-game-pet-supplies-p-1536194736414011392.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 2752,
+      "costRangeCents": [
+        369,
+        1453
+      ],
+      "review": "size and pet safety",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "shower-phone-holder",
+      "name": "Wall-mounted phone enclosure",
+      "url": "https://cjdropshipping.com/product/shower-phone-box-bathroom-waterproof-phone-case-seal-protection-touch-screen-mobile-phone-holder-for-kitchen-handsfree-gadget-p-1465505480339230720.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 2645,
+      "costRangeCents": [
+        353,
+        353
+      ],
+      "review": "verify splash rating and fit; no waterproof claim",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "folding-handheld-fan",
+      "name": "Folding handheld fan",
+      "url": "https://www.cjdropshipping.com/product/new-ice-pack-high-speed-handheld-eletirc-fan-speed-adjustable-folding-mini-fan-portable-outdoor-hanging-neck-small-fan-p-2506060103091617800.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 2006,
+      "costRangeCents": [
+        660,
+        2127
+      ],
+      "review": "battery safety and variant-specific cooling claims",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "automatic-fruit-peeler",
+      "name": "Rechargeable fruit peeler",
+      "url": "https://www.cjdropshipping.com/product/automatic-electric-grape-peeler-electric-rechargeable-fruit-peeling-machine-hands-free-skin-remover-home-kitchen-supplies-kitchen-gadgets-p-2508140535061603700.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 1898,
+      "costRangeCents": [
+        360,
+        962
+      ],
+      "review": "food contact, moving parts and battery safety",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "fabric-shaver",
+      "name": "Rechargeable fabric shaver",
+      "url": "https://cjdropshipping.com/product/lint-remover-for-clothing-portable-electric-fuzz-pellet-remover-led-display-rechargeable-for-clothes-fabric-shaver-fluff-remover-p-1737785083941105664.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 1636,
+      "costRangeCents": [
+        123,
+        1793
+      ],
+      "review": "blade protection and battery safety",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "slotted-mashing-spoon",
+      "name": "Slotted mashing spoon",
+      "url": "https://www.cjdropshipping.com/product/multifunctional-slotted-spoon-grinding-cooking-spoon-mashed-auxiliary-food-ginger-garlic-spoon-press-potatoe-stir-frying-spatula-kitchen-gadget-p-47B50478-62C2-4189-8110-0E00724809D2.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 1558,
+      "costRangeCents": [
+        55,
+        231
+      ],
+      "review": "food contact and heat rating; displayed price includes different offers",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "liquid-cleaning-brush",
+      "name": "Soap dispensing shoe brush",
+      "url": "https://cjdropshipping.com/product/multifunctional-automatic-liquid-cleaning-brush-soft-shoe-brush-clean-wash-shoe-artifact-laundry-brush-household-brush-clothes-p-94C32618-5E6E-48ED-99A8-65B35A459022.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 1554,
+      "costRangeCents": [
+        151,
+        183
+      ],
+      "review": "pin brush material",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "folding-drying-rack",
+      "name": "Fold-away wall drying rack",
+      "url": "https://cjdropshipping.com/product/non-perforated-space-aluminum-foldable-invisible-thick-drying-rack-p-AF61B5DA-1063-4FBC-A422-77596E09EC13.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 947,
+      "costRangeCents": [
+        292,
+        860
+      ],
+      "review": "mounting and load rating",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "fruit-drain-basket",
+      "name": "Covered produce wash basket",
+      "url": "https://cjdropshipping.com/product/fruit-drain-basket-with-lid-vegetable-washing-bowl-foldable-handle-cleaning-colander-plastic-refrigerator-crisper-kitchen-box-kitchen-gadgets-p-2407160828401622500.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 931,
+      "costRangeCents": [
+        211,
+        422
+      ],
+      "review": "food contact",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "ice-mold-drinking-cup",
+      "name": "Ice-mold drinking cup",
+      "url": "https://www.cjdropshipping.com/product/one-click-molding-cooling-cupinstant-ice-makerzero-contact-designstraw-includedcurling-moldportable-stylish-chilled-drink-p-2503180527401604300.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 858,
+      "costRangeCents": [
+        182,
+        263
+      ],
+      "review": "food contact and variant; mixed displayed offers",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "press-release-ice-bucket",
+      "name": "48-cell press-release ice bucket",
+      "url": "https://www.cjdropshipping.com/product/press-type-convenient-outdoor-portable-ice-tray-large-capacity-ice-bucket-48-extra-large-ice-maker-food-grade-plastic-storage-tray-essential-kitchen-gadget-p-2503201353261621900.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 843,
+      "costRangeCents": [
+        66,
+        255
+      ],
+      "review": "food contact; distinct from 32-cell tray",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "steel-floor-storage-rack",
+      "name": "Freestanding steel storage rack",
+      "url": "https://www.cjdropshipping.com/product/kitchen-organizer-p-1876836104507744257.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 823,
+      "costRangeCents": [
+        3771,
+        3771
+      ],
+      "review": "detail price $37.71 differs from category $31.60; heavy shipping; verify load and stability",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "glass-polishing-cloth",
+      "name": "Microfiber glass polishing cloth",
+      "url": "https://www.cjdropshipping.com/product/thickened-magic-cleaning-cloth-microfiber-surface-instant-polishing-household-cleaning-cloth-for-glass-windows-mirrors-car-kitchen-gadgets-p-249AE73F-A7EC-45AD-9F48-E708BC592CC9.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 777,
+      "costRangeCents": [
+        7,
+        746
+      ],
+      "review": "possible existing microfiber variant; avoid duplicate",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "ceramic-breakfast-bowl",
+      "name": "Ceramic breakfast bowl",
+      "url": "https://www.cjdropshipping.com/product/ceramic-breakfast-salad-bowl-with-cute-eating-bowl-p-1413397505193938944.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 695,
+      "costRangeCents": [
+        325,
+        441
+      ],
+      "review": "food-contact and breakage",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "pasta-portion-measurer",
+      "name": "Adjustable pasta portion measurer",
+      "url": "https://www.cjdropshipping.com/product/creative-noodle-potentiometer-pasta-measurer-noodle-maker-selector-measurer-kitchen-gadget-p-A1FDB509-C03F-451B-AC08-365658D870F1.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 668,
+      "costRangeCents": [
+        75,
+        150
+      ],
+      "review": "material and size",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "steel-cutting-board",
+      "name": "Stainless cutting board",
+      "url": "https://www.cjdropshipping.com/product/kitchen-thickened-cutting-board-stainless-steel-cut-vegetables-meat-chopping-board-cooking-tools-anti-mold-cutting-boards-mats-p-2407031229441624000.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 622,
+      "costRangeCents": [
+        174,
+        911
+      ],
+      "review": "food contact; verify dimensions; no antimicrobial claims",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "silicone-spatula-holder",
+      "name": "Silicone utensil holder",
+      "url": "https://cjdropshipping.com/product/multifunctional-spatula-holder-silicone-anti-overflow-spoon-holder-cooking-pot-anti-scalding-clip-kitchen-gadgets-p-1767745182079913984.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 585,
+      "costRangeCents": [
+        58,
+        174
+      ],
+      "review": "heat rating and food contact",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "aluminum-faucet-rack",
+      "name": "Aluminum faucet storage rack",
+      "url": "https://www.cjdropshipping.com/product/kitchen-space-aluminum-sink-faucet-storage-rack-dishwasher-vegetable-sink-supplies-household-drain-basket-bathroom-accessories-p-2407020239431617500.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 536,
+      "costRangeCents": [
+        195,
+        330
+      ],
+      "review": "distinct mounting type from SinkCaddy; check fit",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "manual-citrus-juicer",
+      "name": "Manual stainless juicer",
+      "url": "https://www.cjdropshipping.com/product/stainless-steel-manual-juicer-multifunctional-juicer-p-1374231034698272768.html",
+      "sku": "CJCF105195901AZ",
+      "selectedVariant": null,
+      "merchantListings": 367,
+      "costRangeCents": [
+        503,
+        1132
+      ],
+      "review": "food-contact; selected steel style A SKU CJCF105195901AZ",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "six-sphere-ice-mold",
+      "name": "Six-sphere ice mold",
+      "url": "https://www.cjdropshipping.com/product/large-ice-cube-maker-silicone-mold-6-cell-big-sphere-ice-ball-tray-whiskey-wine-cocktail-party-bar-accessories-kitchen-gadgets-p-A30259A1-6996-42EF-99A8-8FC5B96D833F.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 341,
+      "costRangeCents": [
+        173,
+        173
+      ],
+      "review": "food contact",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "ice-tray-storage-box",
+      "name": "32-cell ice tray with storage",
+      "url": "https://cjdropshipping.com/product/32-grid-silicone-ice-cube-tray-mould-with-lid-shovel-storage-box-remove-with-one-click-ice-maker-diy-whiskey-cocktail-tools-summer-kitchen-gadgets-p-1777174523490607104.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 323,
+      "costRangeCents": [
+        145,
+        202
+      ],
+      "review": "confirm food contact and included pieces",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "absorbent-bath-mat",
+      "name": "Absorbent bathroom mat",
+      "url": "https://www.cjdropshipping.com/product/bathroom-diatom-mud-non-slip-absorbent-cushion-p-1471759073107120128.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 114,
+      "costRangeCents": [
+        190,
+        681
+      ],
+      "review": "material testing and slip claims",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "ice-cream-sandwich-scoop",
+      "name": "Ice cream sandwich scoop",
+      "url": "https://www.cjdropshipping.com/product/ice-cream-spoon-maker-ice-cream-sandwich-rotating-spoon-diy-ice-cream-making-p-1746002039865348096.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 100,
+      "costRangeCents": [
+        190,
+        950
+      ],
+      "review": "food contact and package",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "plush-throw-blanket",
+      "name": "Plush throw blanket",
+      "url": "https://www.cjdropshipping.com/product/rabbit-plush-multifunctional-blanket-strip-milk-fiber-bedding-p-2411280805371603300.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 61,
+      "costRangeCents": [
+        325,
+        739
+      ],
+      "review": "fabric composition and dimensions",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "wood-wall-key-holder",
+      "name": "Wall-mounted wood key holder",
+      "url": "https://cjdropshipping.com/product/wall-mounted-wood-key-holder-p-2411210258171626500.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 56,
+      "costRangeCents": [
+        255,
+        272
+      ],
+      "review": "mounting hardware and load rating",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "cosmetic-travel-pouch",
+      "name": "Cosmetic travel pouch",
+      "url": "https://www.cjdropshipping.com/product/high-grade-cosmetic-storage-bag-p-2406300856051627500.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 35,
+      "costRangeCents": [
+        487,
+        578
+      ],
+      "review": "dimensions and variant",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "vacuum-wall-hook",
+      "name": "Suction wall hook",
+      "url": "https://www.cjdropshipping.com/product/wall-suction-cup-hook-punch-free-powerful-vacuum-single-hook-kitchen-bathroom-door-rear-non-marking-clothes-hook-p-1748605268390322176.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 32,
+      "costRangeCents": [
+        53,
+        78
+      ],
+      "review": "load and surface compatibility",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "six-piece-packing-cubes",
+      "name": "Six-piece travel organizer",
+      "url": "https://www.cjdropshipping.com/product/luggage-organize-oxford-cloth-6-piece-storage-bag-p-2507140138331601600.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 31,
+      "costRangeCents": [
+        163,
+        171
+      ],
+      "review": "pack contents and dimensions",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "underbed-quilt-bag",
+      "name": "Foldable under-bed bedding bag",
+      "url": "https://www.cjdropshipping.com/product/foldable-large-capacity-moisture-proof-clothes-quilt-bed-bottom-buggy-bag-p-2507040519221611400.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 30,
+      "costRangeCents": [
+        94,
+        140
+      ],
+      "review": "dimensions and fabric",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "folding-clothes-rack",
+      "name": "Folding clothes storage rack",
+      "url": "https://www.cjdropshipping.com/product/clothes-special-multi-functional-light-luxury-folding-thickening-storage-rack-p-2508130311231622200.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 20,
+      "costRangeCents": [
+        276,
+        332
+      ],
+      "review": "size and capacity",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "portable-plastic-bin",
+      "name": "Portable storage box",
+      "url": "https://www.cjdropshipping.com/product/fashion-modern-simple-plastic-portable-storage-box-p-2508120227591618400.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 18,
+      "costRangeCents": [
+        242,
+        242
+      ],
+      "review": "dimensions and capacity",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "rotating-brush-holder",
+      "name": "Rotating makeup brush holder",
+      "url": "https://www.cjdropshipping.com/product/high-value-cosmetic-brush-barrel-can-be-rotated-p-2508190555031623400.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 13,
+      "costRangeCents": [
+        467,
+        567
+      ],
+      "review": "size and mechanism",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "zippered-book-sleeve",
+      "name": "Zippered book sleeve",
+      "url": "https://www.cjdropshipping.com/product/book-dustproof-storage-good-looking-handbag-zipper-buggy-bag-p-2507240811511610500.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": 10,
+      "costRangeCents": [
+        398,
+        470
+      ],
+      "review": "dimensions and fabric",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "pet-hair-remover-brush",
+      "name": "Reusable upholstery fur remover",
+      "url": "https://cjdropshipping.com/product/pet-hair-remover-and-reusable-lint-roller-cat-and-dog-hair-remover-for-furniture-couch-carpet-clothing-and-bedding---portable-multi-surface-fur-removal-tool-p-1820830464652234752.html",
+      "sku": "CJMY210365701AZ",
+      "selectedVariant": null,
+      "merchantListings": null,
+      "costRangeCents": null,
+      "review": "compare against gel roller; distinct mechanism",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    },
+    {
+      "id": "vacuum-storage-bags-with-hand-pump",
+      "name": "20-pack compression bags with hand pump",
+      "url": "https://cjdropshipping.com/product/20-pack-vacuum-storage-bags-with-hand-pump-space-saver-bags-compression-for-comforters-and-blankets-sealer-clothes-storage-travel-essentials-p-1895322443570647042.html",
+      "sku": null,
+      "selectedVariant": null,
+      "merchantListings": null,
+      "costRangeCents": null,
+      "review": "verify bag sizes and repeat cost",
+      "priority": "research",
+      "state": "pending_authenticated_verification",
+      "required": [
+        "exact variant and image match",
+        "current inventory",
+        "US shipping quote and delivery",
+        "rights and product compliance",
+        "positive landed margin",
+        "retail search demand evidence"
+      ],
+      "publish": false
+    }
+  ]
+}
