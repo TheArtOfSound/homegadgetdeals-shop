@@ -27,6 +27,10 @@ try{
   const errors=[];
   page.on("pageerror",e=>errors.push(e.message));
   await page.goto(base+"/");
+  assert.equal(await page.evaluate(()=>getComputedStyle(document.body).getPropertyValue("--eh-porcelain").trim()),"#faf6ef","shared material system");
+  for(const sel of ["#simple-search","#simple-sort",'[data-filter="all"]']){
+   const bounds=await page.locator(sel).boundingBox();assert.ok(bounds&&bounds.height>=44,"usable control target: "+sel+" at "+width);
+  }
   const cards=page.locator("article.product:not([hidden])");
   const count=()=>cards.count();
   const total=await page.locator("article.product").count();
@@ -76,6 +80,7 @@ try{
   assert.match(page.url(),/\/guides\/sinkcaddy-pro\/$/);
   assert.ok(await page.locator("#purchase-panel").isVisible());
   assert.equal(await page.locator("body.house-product").count(),1);
+  assert.equal(await page.evaluate(()=>getComputedStyle(document.body).getPropertyValue("--eh-porcelain").trim()),"#faf6ef","same product-page system");
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"product detail overflow at "+width);
   assert.equal(await page.locator('a[href^="https://buy.stripe.com/"]').count(),0);
   if(screenshotDir)await page.screenshot({path:resolve(screenshotDir,"product-"+width+".png"),fullPage:false,animations:"disabled"});

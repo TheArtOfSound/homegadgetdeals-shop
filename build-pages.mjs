@@ -48,7 +48,10 @@ const ledger = JSON.parse(await readFile(ledgerFile, "utf8"));
 const validation = JSON.parse(execFileSync(process.execPath, [
   fileURLToPath(new URL("./catalog-intake/validate.mjs", import.meta.url)), ledgerFile
 ], { encoding: "utf8" }));
-const expanded = expandCatalog(template, catalog, ledger);
+const materialSystem = await readFile(new URL("./art/everyday-house-system-v2.css", import.meta.url), "utf8");
+if (catalog.split("</style>").length !== 2 || !materialSystem.includes("--eh-porcelain")) throw new Error("Missing Everyday House material system");
+const brandedCatalog = catalog.replace("</style>", () => "\n" + materialSystem + "\n</style>");
+const expanded = expandCatalog(template, brandedCatalog, ledger);
 const compiled = compileCatalog(ledger, validation, expanded.worker, expanded.html);
 let worker = integrateCatalog(expanded.worker, compiled.publicCatalog);
 worker = integrateArrivals(worker, await readFile(new URL("./catalog-intake/cj-publication.mjs", import.meta.url),"utf8"), await readFile(new URL("./catalog-intake/cj-arrivals.mjs",import.meta.url),"utf8"));
