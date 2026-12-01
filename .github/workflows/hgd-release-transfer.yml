@@ -34,7 +34,7 @@ jobs:
           const hashes=[];
           for(let offset=0;offset<gz.length;offset+=400000){
             const b=gz.subarray(offset,offset+400000);
-            const r=await fetch('https://api.github.com/repos/'+process.env.GITHUB_REPOSITORY+'/git/blobs',{method:'POST',headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({encoding:'base64',content:b.toString('base64')})});
+            const r=await fetch('https://api.github.com/repos/'+process.env.GITHUB_REPOSITORY+'/git/blobs',{method:'POST',headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({encoding:'utf-8',content:b.toString('base64')})});
             if(!r.ok)throw Error('Blob staging HTTP '+r.status);
             hashes.push((await r.json()).sha);
           }
