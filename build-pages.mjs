@@ -29,10 +29,17 @@ const [template, catalog] = await Promise.all([
 const editorialAssets = Object.fromEntries(await Promise.all([
   ["house-arrival-v1.jpg", "image/jpeg"],
   ["house-arrival-small-v1.jpg", "image/jpeg"],
+  ["editorial/house-hero.webp", "image/webp"],
+  ["editorial/after-dark.webp", "image/webp"],
+  ["editorial/kitchen-edit.webp", "image/webp"],
+  ["editorial/slow-evening.webp", "image/webp"],
   ["fonts/dm-sans-latin-v17.woff2", "font/woff2"],
   ["fonts/instrument-serif-latin-v5.woff2", "font/woff2"]
 ].map(async ([name, mediaType]) => {
   const bytes = await readFile(new URL("./art/" + name, import.meta.url));
+  if (mediaType === "image/webp" && (bytes.length < 1024 || bytes.toString("ascii", 0, 4) !== "RIFF" || bytes.toString("ascii", 8, 12) !== "WEBP")) {
+    throw new Error("Invalid editorial WebP: " + name);
+  }
   return ["/art/" + name, { mediaType, base64: bytes.toString("base64") }];
 })));
 
