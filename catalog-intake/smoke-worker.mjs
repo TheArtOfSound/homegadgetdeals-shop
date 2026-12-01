@@ -29,6 +29,8 @@ for(const host of [origin,preview]){
    assert.match(body,/id="simple-search"/);
    assert.match(body,/id="simple-sort"/);
    assert.match(body,/id="simple-count"/);
+   assert.ok(body.indexOf('id="featured"')<body.indexOf('id="products"'),"Editorial picks precede catalog");
+   for(const asset of ["house-hero","after-dark","kitchen-edit","slow-evening"])assert.ok(body.includes("/art/editorial/"+asset+".webp"),asset+" referenced by homepage");
    assert.doesNotMatch(body,/<section class="world-house"/);
    assert.doesNotMatch(body,/id="wh-tray"/);
   }
@@ -42,12 +44,13 @@ for(const host of [origin,preview]){
  assert.equal((await request(host,"/guides/qa-cable-organizer/")).status,404);
  for(const p of privateIds)assert.equal((await request(host,"/guides/"+p.id+"/")).status,404);
 }
-for(const path of ["/art/house-arrival-v1.jpg","/art/house-arrival-small-v1.jpg","/art/room-light-v1.jpg","/art/room-prep-v1.jpg","/art/room-sink-v1.jpg","/art/room-rest-v1.jpg","/art/room-order-v1.jpg","/art/fonts/dm-sans-latin-v17.woff2","/art/fonts/instrument-serif-latin-v5.woff2"]){
+for(const path of ["/art/house-arrival-v1.jpg","/art/house-arrival-small-v1.jpg","/art/editorial/house-hero.webp","/art/editorial/after-dark.webp","/art/editorial/kitchen-edit.webp","/art/editorial/slow-evening.webp","/art/room-light-v1.jpg","/art/room-prep-v1.jpg","/art/room-sink-v1.jpg","/art/room-rest-v1.jpg","/art/room-order-v1.jpg","/art/fonts/dm-sans-latin-v17.woff2","/art/fonts/instrument-serif-latin-v5.woff2"]){
  const res=await request(origin,path);
  assert.equal(res.status,200,path);
  const bytes=new Uint8Array(await res.arrayBuffer());
  assert.ok(bytes.length>100,path);
  if(path.endsWith(".jpg"))assert.deepEqual([...bytes.slice(0,2)],[255,216]);
+ else if(path.endsWith(".webp")){assert.match(res.headers.get("content-type"),/image\/webp/);assert.equal(String.fromCharCode(...bytes.slice(0,4)),"RIFF");assert.equal(String.fromCharCode(...bytes.slice(8,12)),"WEBP");}
  else assert.equal(String.fromCharCode(...bytes.slice(0,4)),"wOF2");
  checked++;
 }
