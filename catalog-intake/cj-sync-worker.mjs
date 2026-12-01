@@ -28,7 +28,9 @@ export async function syncCatalog(env, scheduledTime=Date.now()){
  }
 }
 export default {
- async scheduled(controller,env,ctx){ctx.waitUntil((async()=>{// Alternate discovery and enrichment to avoid competing calls to the shared CJ account.
- if(Math.floor(controller.scheduledTime/600000)%2===0)await syncCatalog(env,controller.scheduledTime);else await enrichOne(env,controller.scheduledTime);})());},
+ async scheduled(controller,env,ctx){ctx.waitUntil((async()=>{// Drain the existing candidate backlog before spending points on more searches.
+ // A skipped or failed claim must not fall through to another supplier request.
+ const verification=await enrichOne(env,controller.scheduledTime);
+ if(verification.status==="no_suitable_candidates")await syncCatalog(env,controller.scheduledTime);})());},
  async fetch(){return new Response("Not found",{status:404});}
 };
