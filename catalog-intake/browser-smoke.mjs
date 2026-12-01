@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
+import { mkdir } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const {default:worker}=await import(pathToFileURL(resolve(process.argv[2])).href);
@@ -15,6 +16,8 @@ const server=createServer(async(req,res)=>{
 });
 await new Promise(r=>server.listen(0,host,r));
 const base="http://"+host+":"+server.address().port;
+const screenshotDir=process.env.HGD_SCREENSHOT_DIR;
+if(screenshotDir)await mkdir(screenshotDir,{recursive:true});
 let browser;
 try{
  browser=await chromium.launch({headless:true});
@@ -24,6 +27,10 @@ try{
   const errors=[];
   page.on("pageerror",e=>errors.push(e.message));
   await page.goto(base+"/");
+  assert.equal(await page.evaluate(()=>getComputedStyle(document.body).getPropertyValue("--eh-porcelain").trim()),"#faf6ef","shared material system");
+  for(const sel of ["#simple-search","#simple-sort",'[data-filter="all"]']){
+   const bounds=await page.locator(sel).boundingBox();assert.ok(bounds&&bounds.height>=44,"usable control target: "+sel+" at "+width);
+  }
   const cards=page.locator("article.product:not([hidden])");
   const count=()=>cards.count();
   const total=await page.locator("article.product").count();
@@ -31,6 +38,29 @@ try{
   assert.ok(total>=13);
   assert.equal(await count(),total);
   assert.equal(await page.locator(".world-house").count(),0);
+  assert.equal(await page.locator(".house-art svg").count(),0,"No decorative vector masthead");
+  const editorial=page.locator(".house-art img,.house-room img");
+  assert.equal(await editorial.count(),4);
+  for(const image of await editorial.all()){
+   await image.scrollIntoViewIfNeeded();
+   await image.evaluate(img=>img.decode());
+   assert.ok(await image.evaluate(img=>img.naturalWidth>=480),"Editorial image resolution");
+  }
+  if(screenshotDir){await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:resolve(screenshotDir,"shop-"+width+".png"),fullPage:false,animations:"disabled"});}
+  assert.equal(await page.locator(".room-count").count(),3);
+  assert.equal(await page.locator(".feature-all").evaluate(e=>getComputedStyle(e).backgroundColor),"rgba(0, 0, 0, 0)");
+  await page.locator('[data-room-filter="kitchen"]').click();
+  assert.equal(await page.locator("#hgd-active-category").innerText(),"Kitchen");
+  assert.ok(await page.locator("#hgd-clear-selection").isVisible());
+  await page.locator("#simple-search").fill("sinkcaddy");
+  assert.ok((await page.locator("#hgd-active-search").innerText()).includes("sinkcaddy"));
+  await page.locator("#hgd-clear-selection").click();
+  assert.equal(await count(),total);
+  await page.locator('[data-room-filter="kitchen"]').click();
+  assert.equal(await count(),kitchenTotal);
+  assert.equal(await page.locator('[data-filter="kitchen"]').getAttribute("aria-pressed"),"true");
+  await page.locator('[data-filter="all"]').click();
+  assert.equal(await count(),total);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"horizontal overflow at "+width);
   await page.locator('[data-filter="kitchen"]').click();
   assert.equal(await count(),kitchenTotal);
@@ -58,7 +88,15 @@ try{
   await link.click();
   assert.match(page.url(),/\/guides\/sinkcaddy-pro\/$/);
   assert.ok(await page.locator("#purchase-panel").isVisible());
+  await page.waitForSelector(".pdp-thumb.thumb-unavailable",{state:"attached"});
+  assert.equal(await page.locator(".pdp-thumb.thumb-unavailable img:visible").count(),0);
+  await page.waitForSelector(".pdp-alt-media.alt-unavailable",{state:"attached"});
+  assert.equal(await page.locator(".pdp-alt-media.alt-unavailable img:visible").count(),0);
+  assert.equal(await page.locator("body.house-product").count(),1);
+  assert.equal(await page.evaluate(()=>getComputedStyle(document.body).getPropertyValue("--eh-porcelain").trim()),"#faf6ef","same product-page system");
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"product detail overflow at "+width);
   assert.equal(await page.locator('a[href^="https://buy.stripe.com/"]').count(),0);
+  if(screenshotDir)await page.screenshot({path:resolve(screenshotDir,"product-"+width+".png"),fullPage:false,animations:"disabled"});
   assert.deepEqual(errors,[],"browser errors at "+width);
   await page.close();
   console.log("Browser checks passed:",width);
