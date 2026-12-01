@@ -39,4 +39,16 @@ jobs:
       - name: Install browser test dependencies
         run: npm install --no-save --no-package-lock playwright@1.56.1 && npx playwright install --with-deps chromium
       - name: Exercise shopping interactions at four viewport widths
+        env:
+          HGD_SCREENSHOT_DIR: ${{ runner.temp }}/hgd-screenshots
         run: node catalog-intake/browser-smoke.mjs "$RUNNER_TEMP/hgd-pages/worker.mjs"
+
+      - name: Archive verified Pages build and visual QA evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: hgd-verified-release
+          path: |
+            ${{ runner.temp }}/hgd-pages/_worker.js
+            ${{ runner.temp }}/hgd-screenshots/*.png
+          retention-days: 3
+          if-no-files-found: error
