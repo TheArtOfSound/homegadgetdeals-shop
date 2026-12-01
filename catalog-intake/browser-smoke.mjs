@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
+import { mkdir } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const {default:worker}=await import(pathToFileURL(resolve(process.argv[2])).href);
@@ -15,6 +16,8 @@ const server=createServer(async(req,res)=>{
 });
 await new Promise(r=>server.listen(0,host,r));
 const base="http://"+host+":"+server.address().port;
+const screenshotDir=process.env.HGD_SCREENSHOT_DIR;
+if(screenshotDir)await mkdir(screenshotDir,{recursive:true});
 let browser;
 try{
  browser=await chromium.launch({headless:true});
@@ -39,6 +42,7 @@ try{
    await image.evaluate(img=>img.decode());
    assert.ok(await image.evaluate(img=>img.naturalWidth>=480),"Editorial image resolution");
   }
+  if(screenshotDir){await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:resolve(screenshotDir,"shop-"+width+".png"),fullPage:false,animations:"disabled"});}
   await page.locator('[data-room-filter="kitchen"]').click();
   assert.equal(await count(),kitchenTotal);
   assert.equal(await page.locator('[data-filter="kitchen"]').getAttribute("aria-pressed"),"true");
@@ -74,6 +78,7 @@ try{
   assert.equal(await page.locator("body.house-product").count(),1);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"product detail overflow at "+width);
   assert.equal(await page.locator('a[href^="https://buy.stripe.com/"]').count(),0);
+  if(screenshotDir)await page.screenshot({path:resolve(screenshotDir,"product-"+width+".png"),fullPage:false,animations:"disabled"});
   assert.deepEqual(errors,[],"browser errors at "+width);
   await page.close();
   console.log("Browser checks passed:",width);
