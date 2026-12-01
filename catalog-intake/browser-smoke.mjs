@@ -47,6 +47,15 @@ try{
    assert.ok(await image.evaluate(img=>img.naturalWidth>=480),"Editorial image resolution");
   }
   if(screenshotDir){await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:resolve(screenshotDir,"shop-"+width+".png"),fullPage:false,animations:"disabled"});}
+  assert.equal(await page.locator(".room-count").count(),3);
+  assert.equal(await page.locator(".feature-all").evaluate(e=>getComputedStyle(e).backgroundColor),"rgba(0, 0, 0, 0)");
+  await page.locator('[data-room-filter="kitchen"]').click();
+  assert.equal(await page.locator("#hgd-active-category").innerText(),"Kitchen");
+  assert.ok(await page.locator("#hgd-clear-selection").isVisible());
+  await page.locator("#simple-search").fill("sinkcaddy");
+  assert.ok((await page.locator("#hgd-active-search").innerText()).includes("sinkcaddy"));
+  await page.locator("#hgd-clear-selection").click();
+  assert.equal(await count(),total);
   await page.locator('[data-room-filter="kitchen"]').click();
   assert.equal(await count(),kitchenTotal);
   assert.equal(await page.locator('[data-filter="kitchen"]').getAttribute("aria-pressed"),"true");
@@ -79,6 +88,10 @@ try{
   await link.click();
   assert.match(page.url(),/\/guides\/sinkcaddy-pro\/$/);
   assert.ok(await page.locator("#purchase-panel").isVisible());
+  await page.waitForSelector(".pdp-thumb.thumb-unavailable",{state:"attached"});
+  assert.equal(await page.locator(".pdp-thumb.thumb-unavailable img:visible").count(),0);
+  await page.waitForSelector(".pdp-alt-media.alt-unavailable",{state:"attached"});
+  assert.equal(await page.locator(".pdp-alt-media.alt-unavailable img:visible").count(),0);
   assert.equal(await page.locator("body.house-product").count(),1);
   assert.equal(await page.evaluate(()=>getComputedStyle(document.body).getPropertyValue("--eh-porcelain").trim()),"#faf6ef","same product-page system");
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"product detail overflow at "+width);
