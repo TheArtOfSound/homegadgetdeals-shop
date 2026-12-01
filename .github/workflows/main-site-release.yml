@@ -15,8 +15,48 @@ jobs:
           node-version: '22'
       - run: node main-site/build.mjs "$RUNNER_TEMP/hgd-main"
       - run: cp "$RUNNER_TEMP/hgd-main/_worker.js" "$RUNNER_TEMP/hgd-main/worker.mjs" && node --check "$RUNNER_TEMP/hgd-main/worker.mjs" && node main-site/smoke.mjs "$RUNNER_TEMP/hgd-main/worker.mjs"
+      - run: npm install --no-save --no-package-lock playwright@1.56.1 && npx playwright install --with-deps chromium
+      - name: Validate apex layout at four viewport widths
+        env:
+          HGD_SCREENSHOT_DIR: ${{ runner.temp }}/hgd-main-screenshots
+        run: node main-site/browser-smoke.mjs "$RUNNER_TEMP/hgd-main/worker.mjs"
       - uses: actions/upload-artifact@v4
         with:
           name: hgd-main-verified
-          path: ${{ runner.temp }}/hgd-main/_worker.js
+          path: |
+            ${{ runner.temp }}/hgd-main/_worker.js
+            ${{ runner.temp }}/hgd-main-screenshots/*.png
           if-no-files-found: error
+
+  stage_verified_release:
+    needs: verify
+    if: github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'design/house-main-')
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: hgd-main-verified
+          path: ${{ runner.temp }}/verified
+      - name: Stage verified main-site worker
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORKER: ${{ runner.temp }}/verified/hgd-main/_worker.js
+          RELEASE_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {gzipSync} from 'node:zlib';
+          const bytes=readFileSync(process.env.WORKER);
+          const hash=createHash('sha256').update(bytes).digest('hex');
+          const gz=gzipSync(bytes,{level:9});const hashes=[];
+          for(let offset=0;offset<gz.length;offset+=400000){
+            const b=gz.subarray(offset,offset+400000);
+            const r=await fetch('https://api.github.com/repos/'+process.env.GITHUB_REPOSITORY+'/git/blobs',{method:'POST',headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({encoding:'utf-8',content:b.toString('base64')})});
+            if(!r.ok)throw Error('Blob staging HTTP '+r.status);hashes.push((await r.json()).sha);
+          }
+          console.log('HGD_MAIN_RELEASE_BRIDGE '+JSON.stringify({head:process.env.RELEASE_HEAD,sha256:hash,bytes:bytes.length,gzipBytes:gz.length,blobs:hashes}));
+          NODE
