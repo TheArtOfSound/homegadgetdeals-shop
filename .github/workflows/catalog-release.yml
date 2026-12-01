@@ -52,3 +52,39 @@ jobs:
             ${{ runner.temp }}/hgd-screenshots/*.png
           retention-days: 3
           if-no-files-found: error
+
+  stage_verified_release:
+    needs: verify
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'design/editorial-retail-reset-20261201'
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: hgd-verified-release
+          path: ${{ runner.temp }}/verified
+      - name: Stage only the current tested build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORKER: ${{ runner.temp }}/verified/hgd-pages/_worker.js
+          RELEASE_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {gzipSync} from 'node:zlib';
+          const bytes=readFileSync(process.env.WORKER);
+          const hash=createHash('sha256').update(bytes).digest('hex');
+          const gz=gzipSync(bytes,{level:9});
+          const hashes=[];
+          for(let offset=0;offset<gz.length;offset+=400000){
+            const b=gz.subarray(offset,offset+400000);
+            const r=await fetch('https://api.github.com/repos/'+process.env.GITHUB_REPOSITORY+'/git/blobs',{method:'POST',headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({encoding:'utf-8',content:b.toString('base64')})});
+            if(!r.ok)throw Error('Blob staging HTTP '+r.status);
+            hashes.push((await r.json()).sha);
+          }
+          console.log('HGD_RELEASE_BRIDGE '+JSON.stringify({head:process.env.RELEASE_HEAD,sha256:hash,bytes:bytes.length,gzipBytes:gz.length,blobs:hashes}));
+          NODE
