@@ -1,0 +1,42 @@
+name: Transfer verified HGD release
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'design/editorial-retail-reset-20261201'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: hgd-verified-release
+          run-id: 46598549435
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified
+      - name: Stage immutable tested worker as Git blobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORKER: ${{ runner.temp }}/verified/hgd-pages/_worker.js
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {gzipSync} from 'node:zlib';
+          const bytes=readFileSync(process.env.WORKER);
+          const hash=createHash('sha256').update(bytes).digest('hex');
+          if(hash!=='4dd4110b54be2fdb47f6cbf85a2d9e000489006a563ca55e7e4bb04bf96040d6')throw Error('Wrong release artifact');
+          const gz=gzipSync(bytes,{level:9});
+          const hashes=[];
+          for(let offset=0;offset<gz.length;offset+=400000){
+            const b=gz.subarray(offset,offset+400000);
+            const r=await fetch('https://api.github.com/repos/'+process.env.GITHUB_REPOSITORY+'/git/blobs',{method:'POST',headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({encoding:'base64',content:b.toString('base64')})});
+            if(!r.ok)throw Error('Blob staging HTTP '+r.status);
+            hashes.push((await r.json()).sha);
+          }
+          console.log('HGD_RELEASE_BRIDGE '+JSON.stringify({sha256:hash,bytes:bytes.length,gzipBytes:gz.length,blobs:hashes}));
+          NODE
