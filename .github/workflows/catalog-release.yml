@@ -55,7 +55,7 @@ jobs:
 
   stage_verified_release:
     needs: verify
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'design/editorial-retail-reset-20261201'
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'design/house-')
     permissions:
       contents: write
       actions: read
