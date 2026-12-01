@@ -31,6 +31,19 @@ try{
   assert.ok(total>=13);
   assert.equal(await count(),total);
   assert.equal(await page.locator(".world-house").count(),0);
+  assert.equal(await page.locator(".house-art svg").count(),0,"No decorative vector masthead");
+  const editorial=page.locator(".house-art img,.house-room img");
+  assert.equal(await editorial.count(),4);
+  for(const image of await editorial.all()){
+   await image.scrollIntoViewIfNeeded();
+   await image.evaluate(img=>img.decode());
+   assert.ok(await image.evaluate(img=>img.naturalWidth>=480),"Editorial image resolution");
+  }
+  await page.locator('[data-room-filter="kitchen"]').click();
+  assert.equal(await count(),kitchenTotal);
+  assert.equal(await page.locator('[data-filter="kitchen"]').getAttribute("aria-pressed"),"true");
+  await page.locator('[data-filter="all"]').click();
+  assert.equal(await count(),total);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"horizontal overflow at "+width);
   await page.locator('[data-filter="kitchen"]').click();
   assert.equal(await count(),kitchenTotal);
@@ -58,6 +71,8 @@ try{
   await link.click();
   assert.match(page.url(),/\/guides\/sinkcaddy-pro\/$/);
   assert.ok(await page.locator("#purchase-panel").isVisible());
+  assert.equal(await page.locator("body.house-product").count(),1);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"product detail overflow at "+width);
   assert.equal(await page.locator('a[href^="https://buy.stripe.com/"]').count(),0);
   assert.deepEqual(errors,[],"browser errors at "+width);
   await page.close();
