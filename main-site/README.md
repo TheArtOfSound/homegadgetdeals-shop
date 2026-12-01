@@ -11,3 +11,6 @@ node main-site/build.mjs ../brand-dist
 ```
 
 Deploy that directory as an advanced-mode Pages release to the existing `homegadgetdeals-main` project. Use a branch name other than the configured production branch `main-site` for a preview. Verify the release SHA header, home page, illustration, robots directives, redirects, and shop links on the preview before a production release.
+
+## Shared brand continuity (V5)
+The same four generated interior photographs and licensed local fonts as the shop are bundled in `main-site/assets`. The apex links to the shop's room filters and product guides. It is not a separate checkout or catalog. Existing guide redirects, robots rules and legacy image URLs are preserved. The root `index.html` is not the served apex source; the Worker is authoritative.

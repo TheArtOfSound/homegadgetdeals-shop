@@ -1,0 +1,22 @@
+name: Main-site release checks
+on:
+  pull_request:
+    branches: [main-site]
+    paths: ['main-site/**', '.github/workflows/main-site-release.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node main-site/build.mjs "$RUNNER_TEMP/hgd-main"
+      - run: cp "$RUNNER_TEMP/hgd-main/_worker.js" "$RUNNER_TEMP/hgd-main/worker.mjs" && node --check "$RUNNER_TEMP/hgd-main/worker.mjs" && node main-site/smoke.mjs "$RUNNER_TEMP/hgd-main/worker.mjs"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hgd-main-verified
+          path: ${{ runner.temp }}/hgd-main/_worker.js
+          if-no-files-found: error
