@@ -1,1490 +1,2107 @@
 {
-  "schemaVersion": 1,
-  "currency": "USD",
-  "policy": "Intake only; not a publication or live sale authorization.",
-  "products": [
-    {
-      "id": "sunset-lamp",
-      "name": "Sunset Glow Projection Lamp",
-      "room": "lighting",
-      "retailCents": 1699,
-      "checkoutUrl": "https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "1005009414632625",
-        "url": "https://www.aliexpress.com/item/1005009414632625.html",
-        "seller": "Stone's Store",
-        "variant": "16-color RGB with remote",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S86a58163dd83479eabeb953c29c03332P.png",
-            "alt": "Supplier gallery: Projection lamp and remote"
-          },
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S069ea485f3244bb88c7f9ef51dae2e28a.jpg",
-            "alt": "Supplier gallery: Sunset lighting effect"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h",
-          "active": true,
-          "liveMode": true,
-          "productId": "sunset-lamp",
-          "amountCents": 1699,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RSGz3eX0vCtEQWKCIhPB"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "astronaut-projector",
-      "name": "Astronaut Galaxy Star Projector",
-      "room": "lighting",
-      "retailCents": 1999,
-      "checkoutUrl": "https://buy.stripe.com/9B628r8907VUetf3PN7kc0i",
-      "status": "candidate",
-      "supplier": null,
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/9B628r8907VUetf3PN7kc0i",
-          "active": true,
-          "liveMode": true,
-          "productId": "astronaut-projector",
-          "amountCents": 1999,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RgGz3eX0vCtEvDStsfr7"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "galaxy-projector",
-      "name": "Galaxy Star Projector, USB",
-      "room": "lighting",
-      "retailCents": 1499,
-      "checkoutUrl": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
-      "status": "candidate",
-      "supplier": null,
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
-          "active": true,
-          "liveMode": true,
-          "productId": "galaxy-projector",
-          "amountCents": 1499,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RkGz3eX0vCtE5YGX5cbp"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "mini-humidifier",
-      "name": "Mini USB Humidifier, 180 ml",
-      "room": "bedroom",
-      "retailCents": 1799,
-      "checkoutUrl": "https://buy.stripe.com/8x24gz74Wcca2Kxdqn7kc0k",
-      "status": "candidate",
-      "supplier": null,
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/8x24gz74Wcca2Kxdqn7kc0k",
-          "active": true,
-          "liveMode": true,
-          "productId": "mini-humidifier",
-          "amountCents": 1799,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RoGz3eX0vCtEk1GncDGx"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "glowbar-motion-light",
-      "name": "GlowBar Motion Sensor LED Cabinet Light Bar",
-      "room": "lighting",
-      "retailCents": 1399,
-      "checkoutUrl": "https://buy.stripe.com/aFabJ1890gsq1Gtfyv7kc0l",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "1005007010512397",
-        "url": "https://www.aliexpress.com/item/1005007010512397.html",
-        "seller": "Stone's Store",
-        "variant": "Length (20/30/40/50 cm) and white/black finish not pinned",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d58bfa2e70a4d6fb805089640f5eff5H.jpg",
-            "alt": "Supplier gallery: Cabinet lighting and listed size options"
-          },
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sac6c2b8af3a2457d9198caca08409c19E.jpg",
-            "alt": "Supplier gallery: Light bar controls"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/aFabJ1890gsq1Gtfyv7kc0l",
-          "active": true,
-          "liveMode": true,
-          "productId": "glowbar-motion-light",
-          "amountCents": 1399,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RrGz3eX0vCtEKSSQa2b7"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "spinscrub-pro",
-      "name": "SpinScrub Pro Cordless Electric Spin Scrubber",
-      "room": "cleaning",
-      "retailCents": 2499,
-      "checkoutUrl": "https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "1005007476603690",
-        "url": "https://www.aliexpress.com/item/1005007476603690.html",
-        "seller": "Stone's Store",
-        "variant": "5-in-1 set with five heads",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S84cb95c5a7eb44479c56cd42780c27433.jpg",
-            "alt": "Supplier gallery: Electric scrubber in use"
-          },
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb437147876894bfca0919a7e09fd6f0eO.jpg",
-            "alt": "Supplier gallery: Scrubber and five heads"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m",
-          "active": true,
-          "liveMode": true,
-          "productId": "spinscrub-pro",
-          "amountCents": 2499,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RvGz3eX0vCtEpJvoGT6I"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "chopbox-vegetable-chopper",
-      "name": "ChopBox 14-in-1 Vegetable Chopper & Slicer Set",
-      "room": "kitchen",
-      "retailCents": 1999,
-      "checkoutUrl": "https://buy.stripe.com/eVq00jah84JI3OB9a77kc0n",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "3256813067086417",
-        "url": "https://www.aliexpress.com/item/3256813067086417.html",
-        "seller": "Shop1105362449 Store",
-        "variant": "14-function fulfillment set not confirmed; listing advertises 14/16",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3c494be841694f06af16bf37b2753a452.jpg",
-            "alt": "Supplier gallery: Chopper in use"
-          },
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S74f34dbf4f224ab99a75fa292d161367V.jpg",
-            "alt": "Supplier gallery: Chopper being rinsed"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/eVq00jah84JI3OB9a77kc0n",
-          "active": true,
-          "liveMode": true,
-          "productId": "chopbox-vegetable-chopper",
-          "amountCents": 1999,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RzGz3eX0vCtEXRYKR5Xp"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "drydeck-faucet-mat",
-      "name": "DryDeck Silicone Faucet Splash Guard Mat",
-      "room": "cleaning",
-      "retailCents": 1299,
-      "checkoutUrl": "https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "3256811597674717",
-        "url": "https://www.aliexpress.com/item/3256811597674717.html",
-        "seller": "Shop1103180836 Store",
-        "variant": "Single-hole faucet configuration",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sadc9d00aaed74a2e801658732030d295d.jpg",
-            "alt": "Supplier gallery: Single-hole faucet splash guard"
-          },
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ed672ac4d3749dbbb60bb2856d719c1i.jpg",
-            "alt": "Supplier gallery: Flexible splash guard"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o",
-          "active": true,
-          "liveMode": true,
-          "productId": "drydeck-faucet-mat",
-          "amountCents": 1299,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2S2Gz3eX0vCtEuRZWjjLC"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "sinkcaddy-pro",
-      "name": "SinkCaddy Pro Sponge Holder Drain Rack",
-      "room": "cleaning",
-      "retailCents": 1299,
-      "checkoutUrl": "https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "1005010706623798",
-        "url": "https://www.aliexpress.com/item/1005010706623798.html",
-        "seller": "Stone's Store",
-        "variant": "Hanging-hook rack",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0fd5139efe7e4a4ab89f4e69dd5c3f98G.jpg",
-            "alt": "Supplier gallery: Sink organizer with sponges"
-          },
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08f6a31c653346ca9a2a2317daf06642n.jpg",
-            "alt": "Supplier gallery: Hanging sink rack in use"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p",
-          "active": true,
-          "liveMode": true,
-          "productId": "sinkcaddy-pro",
-          "amountCents": 1299,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2S6Gz3eX0vCtE9FlHue1s"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "doorpocket-organizer",
-      "name": "DoorPocket Organizer",
-      "room": "entryway",
-      "retailCents": 1699,
-      "checkoutUrl": "https://buy.stripe.com/7sY6oH0Gyfom0Cp3PN7kc0q",
-      "status": "candidate",
-      "supplier": null,
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/7sY6oH0Gyfom0Cp3PN7kc0q",
-          "active": true,
-          "liveMode": true,
-          "productId": "doorpocket-organizer",
-          "amountCents": 1699,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2SAGz3eX0vCtE99Or5OwF"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "dreamlight-sleep-mask",
-      "name": "Dreamlight 3D Sleep Mask",
-      "room": "bedroom",
-      "retailCents": 1499,
-      "checkoutUrl": "https://buy.stripe.com/dRm4gz2OGccagBn8637kc0r",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "1005012655626469",
-        "url": "https://www.aliexpress.com/item/1005012655626469.html",
-        "seller": "Stone's Store",
-        "variant": "Pack quantity and fulfillment color not confirmed; retail assumes one mask",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/S559c75bfb6ea445b9509ab9922156f5b7.jpg",
-            "alt": "Supplier gallery: Contoured sleep mask being worn"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/dRm4gz2OGccagBn8637kc0r",
-          "active": true,
-          "liveMode": true,
-          "productId": "dreamlight-sleep-mask",
-          "amountCents": 1499,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug7JcGz3eX0vCtEtbdsd0j9"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "microfiber-cleaning-cloths",
-      "name": "Microfiber Cleaning Cloths",
-      "room": "cleaning",
-      "retailCents": 799,
-      "checkoutUrl": "https://buy.stripe.com/7sYfZh9d47VU3OBcmj7kc0s",
-      "status": "candidate",
-      "supplier": {
-        "listingId": "1005011763025596",
-        "url": "https://www.aliexpress.com/item/1005011763025596.html",
-        "seller": "Shop1105267073 Store",
-        "variant": "Pack size not confirmed",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4119bf7890b4daf9aeb5f97d3b7f0a82.jpg",
-            "alt": "Supplier gallery: Microfiber cloth being wrung out"
-          }
-        ]
-      },
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/7sYfZh9d47VU3OBcmj7kc0s",
-          "active": true,
-          "liveMode": true,
-          "productId": "microfiber-cleaning-cloths",
-          "amountCents": 799,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UgAOqGz3eX0vCtEDfxUBcVX"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "flameglow-aroma-diffuser",
-      "name": "FlameGlow Aroma Diffuser",
-      "room": "bedroom",
-      "retailCents": 1699,
-      "checkoutUrl": "https://buy.stripe.com/bJe00jgFw4JI2Kx8637kc0t",
-      "status": "candidate",
-      "supplier": null,
-      "evidence": {
-        "paymentPageCheckedAt": "2026-11-28",
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [],
-        "payment": {
-          "url": "https://buy.stripe.com/bJe00jgFw4JI2Kx8637kc0t",
-          "active": true,
-          "liveMode": true,
-          "productId": "flameglow-aroma-diffuser",
-          "amountCents": 1699,
-          "currency": "USD",
-          "merchant": "Trend",
-          "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UgECyGz3eX0vCtEweucRpoG"
-        }
-      },
-      "approval": null
-    },
-    {
-      "id": "cascading-clothes-hangers",
-      "name": "Nine-Slot Cascading Hanger",
-      "room": "entryway",
-      "retailCents": 799,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "1450401413535502336",
-        "url": "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
-        "seller": "CJdropshipping",
-        "sku": "CJJT132431901AZ",
-        "variant": "White, 1PC",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/e367142b-8c52-4f60-8df0-d034618636ab.jpg",
-            "alt": "White nine-slot plastic hanger organizer"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": "2026-11-29",
-        "sourceRefs": [
-          "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
-          "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "publicListingObservation": {
-          "advertisedCostRangeCents": [
-            27,
-            216
-          ],
-          "photoInspected": true,
-          "inventory": "not displayed",
-          "shipping": "login required",
-          "retailPriceProvisional": true,
-          "photoRights": "vendor authorization unconfirmed"
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Closet organization",
-        "use": "Group several existing hangers on a single hanging organizer.",
-        "fit": "Closets with limited horizontal rail space.",
-        "limit": "Check available vertical clearance and avoid heavy garments until load capacity is verified.",
-        "spec": "Supplier describes polypropylene; approximately 33.5 × 1.6 × 17.5 cm; one white organizer.",
-        "intro": "A nine-slot organizer for grouping hangers together on a closet rail.",
-        "title": "Nine-slot hanger organizer: fit and configuration",
-        "different": "Groups existing hangers rather than replacing them.",
-        "related": "doorpocket-organizer",
-        "fieldNotes": [
-          "One organizer, not nine separate hangers.",
-          "Check vertical clearance.",
-          "Load rating not yet verified."
-        ],
-        "sections": [
-          [
-            "Configuration",
-            "White polypropylene organizer with nine openings."
-          ],
-          [
-            "Fit",
-            "Check rail and vertical space before choosing a cascading arrangement."
-          ],
-          [
-            "Care",
-            "Use with appropriate garment weight; verified load rating pending."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "dual-oil-sprayer",
-      "name": "550 ml Pour & Spray Oil Bottle",
-      "room": "kitchen",
-      "retailCents": 1699,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "1715574082122551296",
-        "url": "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
-        "seller": "CJdropshipping",
-        "sku": "CJYD187611401AZ",
-        "variant": "550ml Warm Gray, 1PC",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/17164224/2405230229510324400.jpg",
-            "alt": "Warm gray 550 ml glass oil dispenser with pour and spray modes"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": "2026-11-29",
-        "sourceRefs": [
-          "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
-          "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "publicListingObservation": {
-          "advertisedCostRangeCents": [
-            301,
-            566
-          ],
-          "photoInspected": true,
-          "inventory": "not displayed",
-          "shipping": "login required",
-          "retailPriceProvisional": true,
-          "photoRights": "vendor authorization unconfirmed"
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Cooking accessories",
-        "use": "Dispense cooking oil through a pour or spray opening.",
-        "fit": "Home kitchens with room for an upright 550 ml bottle.",
-        "limit": "Food-contact and heat compliance are not independently verified; avoid direct heat.",
-        "spec": "Supplier lists a glass bottle, plastic lid, 550 ml, warm gray, one bottle.",
-        "intro": "A glass oil dispenser with two dispensing modes in a single container.",
-        "title": "550 ml oil bottle: configuration and care",
-        "different": "Combines pouring and spraying in one bottle.",
-        "related": "chopbox-vegetable-chopper",
-        "fieldNotes": [
-          "One bottle.",
-          "Glass body.",
-          "Food-contact documentation pending."
-        ],
-        "sections": [
-          [
-            "Configuration",
-            "Warm gray lid and 550 ml glass container."
-          ],
-          [
-            "Use",
-            "Two dispensing modes are described by the supplier."
-          ],
-          [
-            "Care",
-            "Verify cleaning and food-contact specifications before use."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "screen-cleaner-kit",
-      "name": "Pocket Screen Spray & Wipe",
-      "room": "cleaning",
-      "retailCents": 799,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "1387288749452431360",
-        "url": "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
-        "seller": "CJdropshipping",
-        "sku": "CJJT110380101AZ",
-        "variant": "Black, Without shell",
-        "variantPinned": true,
-        "photos": [
-          {
-            "url": "https://cc-west-usa.oss-accelerate.aliyuncs.com/7334376f-6e5d-4c06-93f3-52d6c334cf1d.jpg",
-            "alt": "Supplier gallery shows black and pink screen wiping devices; selected configuration black"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": "2026-11-29",
-        "sourceRefs": [
-          "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
-          "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "publicListingObservation": {
-          "advertisedCostRangeCents": [
-            26,
-            70
-          ],
-          "photoInspected": true,
-          "inventory": "not displayed",
-          "shipping": "login required",
-          "retailPriceProvisional": true,
-          "photoRights": "vendor authorization unconfirmed"
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Device care",
-        "use": "Compact screen-cleaning device with a spray and wipe surface.",
-        "fit": "Users seeking a pocket-size device care tool.",
-        "limit": "Check device manufacturer cleaning instructions and confirm whether liquid is included.",
-        "spec": "Supplier describes 9 × 2.7 cm body and 10 ml capacity; black without shell variant selected.",
-        "intro": "A compact screen cleaning tool combining a wiping surface and spray container.",
-        "title": "Pocket screen cleaning tool: configuration and compatibility",
-        "different": "Compact integrated container rather than a standalone cloth.",
-        "related": "microfiber-cleaning-cloths",
-        "fieldNotes": [
-          "Black without shell selected.",
-          "Photo shows multiple colors; exact SKU image pending.",
-          "Liquid compatibility and contents require confirmation."
-        ],
-        "sections": [
-          [
-            "Configuration",
-            "Black without shell selected in supplier listing."
-          ],
-          [
-            "Compatibility",
-            "Follow the device manufacturer’s approved cleaning process."
-          ],
-          [
-            "Contents",
-            "Confirm liquid and package contents before publication."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "cable-travel-pouch",
-      "name": "Cable Travel Pouch",
-      "room": "entryway",
-      "retailCents": 799,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "2046252417272799234",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJSJ28469320001",
-        "variant": "Default",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/17766432/bee3b0d7-a13f-4a7e-ac68-52be0a09ab1e.jpg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "2046252417272799234",
-          "variantId": "2046252417327325185",
-          "variantSku": "CJSJ28469320001",
-          "unitCostCents": 92,
-          "sourceUpdatedAt": "2026-06-04 20:46:35",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Desk & travel",
-        "use": "Store small charging accessories in one pouch.",
-        "fit": "People carrying cords and adapters between rooms or while traveling.",
-        "limit": "Check interior dimensions before ordering.",
-        "spec": "Black, single pouch; exact dimensions pending.",
-        "intro": "Store small charging accessories in one pouch.",
-        "title": "Cable Travel Pouch: fit and specifications",
-        "different": "Keep cables together rather than loose in a bag.",
-        "related": "doorpocket-organizer",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Store small charging accessories in one pouch."
-          ],
-          [
-            "Fit and configuration",
-            "People carrying cords and adapters between rooms or while traveling. Black, single pouch; exact dimensions pending."
-          ],
-          [
-            "Checks before publication",
-            "Check interior dimensions before ordering."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "book-style-cable-box",
-      "name": "Book-Style Cable Storage Box",
-      "room": "entryway",
-      "retailCents": 1299,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "2043930901427494913",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJSJ28322800001",
-        "variant": "Default",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/17761248/327bb66f-e71d-4ae8-bb67-cb3376338d5f.jpg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "2043930901427494913",
-          "variantId": "2043930901477826562",
-          "variantSku": "CJSJ28322800001",
-          "unitCostCents": 244,
-          "sourceUpdatedAt": "2026-06-04 22:06:31",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Desk organization",
-        "use": "Collect small data cables in a book-style case.",
-        "fit": "Desks and shelves where loose cable clutter is a problem.",
-        "limit": "Not verified for power-strip storage or live electrical equipment.",
-        "spec": "Cream white, one storage box; dimensions pending.",
-        "intro": "Collect small data cables in a book-style case.",
-        "title": "Book-Style Cable Storage Box: fit and specifications",
-        "different": "A rigid storage format rather than a soft pouch.",
-        "related": "doorpocket-organizer",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Collect small data cables in a book-style case."
-          ],
-          [
-            "Fit and configuration",
-            "Desks and shelves where loose cable clutter is a problem. Cream white, one storage box; dimensions pending."
-          ],
-          [
-            "Checks before publication",
-            "Not verified for power-strip storage or live electrical equipment."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "wireless-wall-accent-lamp",
-      "name": "Wireless Wall Accent Lamp",
-      "room": "lighting",
-      "retailCents": 2499,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "2604230836521610600",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJJT285190101AZ",
-        "variant": "Wireless Wall Lamp Led Sunset Light 5W One Piece Per Machine",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/quick/product/1b6ca9e3-99f4-4c4e-834a-d3a70a23fef9.jpg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "2604230836521610600",
-          "variantId": "2604230836521611200",
-          "variantSku": "CJJT285190101AZ",
-          "unitCostCents": 647,
-          "sourceUpdatedAt": "2026-06-04 20:46:35",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Accent lighting",
-        "use": "Add a small wall-mounted accent light.",
-        "fit": "A wall accent rather than a primary room light.",
-        "limit": "Mount, power source and electrical certification need verification.",
-        "spec": "Supplier record identifies a 5 W single-unit variant.",
-        "intro": "Add a small wall-mounted accent light.",
-        "title": "Wireless Wall Accent Lamp: fit and specifications",
-        "different": "A wall-mounted format rather than a tabletop projector.",
-        "related": "sunset-lamp",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Add a small wall-mounted accent light."
-          ],
-          [
-            "Fit and configuration",
-            "A wall accent rather than a primary room light. Supplier record identifies a 5 W single-unit variant."
-          ],
-          [
-            "Checks before publication",
-            "Mount, power source and electrical certification need verification."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "flexible-leg-portable-fan",
-      "name": "Flexible-Leg Portable Fan",
-      "room": "bedroom",
-      "retailCents": 2999,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "2062418916782821377",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJKC29212210001",
-        "variant": "Default",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/47151733-f55c-4007-b8e5-7c8d6f04f7e0.png",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "2062418916782821377",
-          "variantId": "2062418916921233410",
-          "variantSku": "CJKC29212210001",
-          "unitCostCents": 1090,
-          "sourceUpdatedAt": "2026-06-05 01:00:21",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Portable comfort",
-        "use": "A portable fan with an octopus-style form.",
-        "fit": "Small personal spaces where a movable fan is useful.",
-        "limit": "Battery certification, runtime and attachment stability are not verified.",
-        "spec": "Black, rechargeable lithium-ion model; exact battery and dimensions pending.",
-        "intro": "A portable fan with an octopus-style form.",
-        "title": "Flexible-Leg Portable Fan: fit and specifications",
-        "different": "A flexible-form fan rather than a fixed tabletop stand.",
-        "related": "dreamlight-sleep-mask",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "A portable fan with an octopus-style form."
-          ],
-          [
-            "Fit and configuration",
-            "Small personal spaces where a movable fan is useful. Black, rechargeable lithium-ion model; exact battery and dimensions pending."
-          ],
-          [
-            "Checks before publication",
-            "Battery certification, runtime and attachment stability are not verified."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "handheld-turbo-fan",
-      "name": "Handheld Turbo Fan",
-      "room": "bedroom",
-      "retailCents": 3999,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "2059167107809562626",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJKC290434101AZ",
-        "variant": "Default",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/fb851548-d4dd-4309-9ab7-244864642c4c.jpg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "2059167107809562626",
-          "variantId": "2059167108241575937",
-          "variantSku": "CJKC290434101AZ",
-          "unitCostCents": 1540,
-          "sourceUpdatedAt": "2026-06-05 08:00:38",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Portable comfort",
-        "use": "Personal handheld fan for directed airflow.",
-        "fit": "Adults wanting a portable personal fan.",
-        "limit": "Supplier battery capacity and operating claims require verification.",
-        "spec": "Supplier title lists five speeds and 2500 mAh; not independently verified.",
-        "intro": "Personal handheld fan for directed airflow.",
-        "title": "Handheld Turbo Fan: fit and specifications",
-        "different": "Handheld configuration, separate from the flexible-leg model.",
-        "related": "dreamlight-sleep-mask",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Personal handheld fan for directed airflow."
-          ],
-          [
-            "Fit and configuration",
-            "Adults wanting a portable personal fan. Supplier title lists five speeds and 2500 mAh; not independently verified."
-          ],
-          [
-            "Checks before publication",
-            "Supplier battery capacity and operating claims require verification."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "retro-desktop-speaker",
-      "name": "Retro Desktop Bluetooth Speaker",
-      "room": "bedroom",
-      "retailCents": 5999,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "2502200248391602900",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJYD229632401AZ",
-        "variant": "Floating Lyrics Dynamic Bluetooth Speaker Retro Elegant White",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://oss-cf.cjdropshipping.com/product/2025/02/20/02/d4f593c4-6d7a-4201-ab60-15f271e954d5_trans.jpeg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "2502200248391602900",
-          "variantId": "2502200248391603100",
-          "variantSku": "CJYD229632401AZ",
-          "unitCostCents": 2381,
-          "sourceUpdatedAt": "2026-06-05 14:00:55",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Desk audio",
-        "use": "Compact retro-style Bluetooth audio device.",
-        "fit": "Desktop or shelf listening setups.",
-        "limit": "Confirm exact controls, power source, speaker specifications and certification.",
-        "spec": "Elegant White SKU recorded; detailed specifications pending.",
-        "intro": "Compact retro-style Bluetooth audio device.",
-        "title": "Retro Desktop Bluetooth Speaker: fit and specifications",
-        "different": "An audio accessory rather than a light or storage product.",
-        "related": "sunset-lamp",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Compact retro-style Bluetooth audio device."
-          ],
-          [
-            "Fit and configuration",
-            "Desktop or shelf listening setups. Elegant White SKU recorded; detailed specifications pending."
-          ],
-          [
-            "Checks before publication",
-            "Confirm exact controls, power source, speaker specifications and certification."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "garden-snow-accent-lamp",
-      "name": "Garden Snow Accent Lamp",
-      "room": "lighting",
-      "retailCents": 3999,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJXFJTTY00161-White",
-        "variant": "Garden Snow Lamp White",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/16038144/2294549867364.jpg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
-          "variantId": "093CE9A4-ADDB-483A-B68C-4270D52AC9B7",
-          "variantSku": "CJXFJTTY00161-White",
-          "unitCostCents": 1333,
-          "sourceUpdatedAt": "2026-06-07 21:00:16",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Decorative lighting",
-        "use": "Decorative snow-themed accent lighting.",
-        "fit": "Seasonal decor where suitable mounting and power are available.",
-        "limit": "Do not assume outdoor or wet-location suitability; certification and ingress rating pending.",
-        "spec": "White variant recorded; power and installation details pending.",
-        "intro": "Decorative snow-themed accent lighting.",
-        "title": "Garden Snow Accent Lamp: fit and specifications",
-        "different": "Seasonal accent rather than a star projector.",
-        "related": "sunset-lamp",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Decorative snow-themed accent lighting."
-          ],
-          [
-            "Fit and configuration",
-            "Seasonal decor where suitable mounting and power are available. White variant recorded; power and installation details pending."
-          ],
-          [
-            "Checks before publication",
-            "Do not assume outdoor or wet-location suitability; certification and ingress rating pending."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "music-reactive-neon-strip",
-      "name": "Music-Reactive Neon Strip",
-      "room": "lighting",
-      "retailCents": 3499,
-      "checkoutUrl": null,
-      "status": "candidate",
-      "supplier": {
-        "provider": "CJdropshipping",
-        "listingId": "1601837142102257664",
-        "url": "https://api.datasupply.shop/api/catalog-export",
-        "seller": "CJdropshipping (historical DataSupply record)",
-        "sku": "CJSJ163518501AZ",
-        "variant": "3 M Neon Lights With Music Strips Magic Neon Ribbon",
-        "variantPinned": false,
-        "photos": [
-          {
-            "url": "https://cf.cjdropshipping.com/9a5b77f7-d594-4002-8786-4acd1cad01c0.jpg",
-            "alt": "Historical supplier gallery reference; exact variant unverified"
-          }
-        ]
-      },
-      "evidence": {
-        "stock": null,
-        "unitCostCents": null,
-        "shippingCents": null,
-        "shippingMinDays": null,
-        "shippingMaxDays": null,
-        "dutiesCents": null,
-        "feeCents": null,
-        "returnsReserveCents": null,
-        "rights": null,
-        "fulfillment": null,
-        "verifiedAt": null,
-        "sourceRefs": [
-          "https://api.datasupply.shop/api/catalog-export"
-        ],
-        "paymentPageCheckedAt": null,
-        "payment": null,
-        "historicalSource": {
-          "productId": "1601837142102257664",
-          "variantId": "1601837142181949440",
-          "variantSku": "CJSJ163518501AZ",
-          "unitCostCents": 1254,
-          "sourceUpdatedAt": "2026-08-04 20:01:00",
-          "retailPriceProvisional": true,
-          "sourceRecord": "recovered-datasupply-candidates.json",
-          "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
-        }
-      },
-      "approval": null,
-      "presentation": {
-        "category": "Ambient lighting",
-        "use": "Decorative strip lighting intended for music-responsive ambience.",
-        "fit": "Accent lighting for a room or desk setup.",
-        "limit": "Confirm controller, power supply, installation and electrical certification.",
-        "spec": "Supplier title identifies a 3 m strip; exact controls pending.",
-        "intro": "Decorative strip lighting intended for music-responsive ambience.",
-        "title": "Music-Reactive Neon Strip: fit and specifications",
-        "different": "Flexible linear light rather than a projection lamp.",
-        "related": "glowbar-motion-light",
-        "fieldNotes": [
-          "Historical supplier record only.",
-          "Exact configuration and image match require review.",
-          "No purchase is available."
-        ],
-        "sections": [
-          [
-            "Intended use",
-            "Decorative strip lighting intended for music-responsive ambience."
-          ],
-          [
-            "Fit and configuration",
-            "Accent lighting for a room or desk setup. Supplier title identifies a 3 m strip; exact controls pending."
-          ],
-          [
-            "Checks before publication",
-            "Confirm controller, power supply, installation and electrical certification."
-          ]
-        ]
-      }
+ "schemaVersion": 1,
+ "currency": "USD",
+ "policy": "Intake only; not a publication or live sale authorization.",
+ "products": [
+  {
+   "id": "sunset-lamp",
+   "name": "Sunset Glow Projection Lamp",
+   "room": "lighting",
+   "retailCents": 1699,
+   "checkoutUrl": "https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "1005009414632625",
+    "url": "https://www.aliexpress.com/item/1005009414632625.html",
+    "seller": "Stone's Store",
+    "variant": "16-color RGB with remote",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S86a58163dd83479eabeb953c29c03332P.png",
+      "alt": "Supplier gallery: Projection lamp and remote"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S069ea485f3244bb88c7f9ef51dae2e28a.jpg",
+      "alt": "Supplier gallery: Sunset lighting effect"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h",
+     "active": true,
+     "liveMode": true,
+     "productId": "sunset-lamp",
+     "amountCents": 1699,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RSGz3eX0vCtEQWKCIhPB"
     }
-  ]
+   },
+   "approval": null
+  },
+  {
+   "id": "astronaut-projector",
+   "name": "Astronaut Galaxy Star Projector",
+   "room": "lighting",
+   "retailCents": 1999,
+   "checkoutUrl": "https://buy.stripe.com/9B628r8907VUetf3PN7kc0i",
+   "status": "candidate",
+   "supplier": null,
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/9B628r8907VUetf3PN7kc0i",
+     "active": true,
+     "liveMode": true,
+     "productId": "astronaut-projector",
+     "amountCents": 1999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RgGz3eX0vCtEvDStsfr7"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "galaxy-projector",
+   "name": "Galaxy Star Projector, USB",
+   "room": "lighting",
+   "retailCents": 1499,
+   "checkoutUrl": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
+   "status": "candidate",
+   "supplier": null,
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
+     "active": true,
+     "liveMode": true,
+     "productId": "galaxy-projector",
+     "amountCents": 1499,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RkGz3eX0vCtE5YGX5cbp"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "mini-humidifier",
+   "name": "Mini USB Humidifier, 180 ml",
+   "room": "bedroom",
+   "retailCents": 1799,
+   "checkoutUrl": "https://buy.stripe.com/8x24gz74Wcca2Kxdqn7kc0k",
+   "status": "candidate",
+   "supplier": null,
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/8x24gz74Wcca2Kxdqn7kc0k",
+     "active": true,
+     "liveMode": true,
+     "productId": "mini-humidifier",
+     "amountCents": 1799,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RoGz3eX0vCtEk1GncDGx"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "glowbar-motion-light",
+   "name": "GlowBar Motion Sensor LED Cabinet Light Bar",
+   "room": "lighting",
+   "retailCents": 1399,
+   "checkoutUrl": "https://buy.stripe.com/aFabJ1890gsq1Gtfyv7kc0l",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "1005007010512397",
+    "url": "https://www.aliexpress.com/item/1005007010512397.html",
+    "seller": "Stone's Store",
+    "variant": "Length (20/30/40/50 cm) and white/black finish not pinned",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d58bfa2e70a4d6fb805089640f5eff5H.jpg",
+      "alt": "Supplier gallery: Cabinet lighting and listed size options"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sac6c2b8af3a2457d9198caca08409c19E.jpg",
+      "alt": "Supplier gallery: Light bar controls"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/aFabJ1890gsq1Gtfyv7kc0l",
+     "active": true,
+     "liveMode": true,
+     "productId": "glowbar-motion-light",
+     "amountCents": 1399,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RrGz3eX0vCtEKSSQa2b7"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "spinscrub-pro",
+   "name": "SpinScrub Pro Cordless Electric Spin Scrubber",
+   "room": "cleaning",
+   "retailCents": 2499,
+   "checkoutUrl": "https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "1005007476603690",
+    "url": "https://www.aliexpress.com/item/1005007476603690.html",
+    "seller": "Stone's Store",
+    "variant": "5-in-1 set with five heads",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S84cb95c5a7eb44479c56cd42780c27433.jpg",
+      "alt": "Supplier gallery: Electric scrubber in use"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb437147876894bfca0919a7e09fd6f0eO.jpg",
+      "alt": "Supplier gallery: Scrubber and five heads"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m",
+     "active": true,
+     "liveMode": true,
+     "productId": "spinscrub-pro",
+     "amountCents": 2499,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RvGz3eX0vCtEpJvoGT6I"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "chopbox-vegetable-chopper",
+   "name": "ChopBox 14-in-1 Vegetable Chopper & Slicer Set",
+   "room": "kitchen",
+   "retailCents": 1999,
+   "checkoutUrl": "https://buy.stripe.com/eVq00jah84JI3OB9a77kc0n",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "3256813067086417",
+    "url": "https://www.aliexpress.com/item/3256813067086417.html",
+    "seller": "Shop1105362449 Store",
+    "variant": "14-function fulfillment set not confirmed; listing advertises 14/16",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3c494be841694f06af16bf37b2753a452.jpg",
+      "alt": "Supplier gallery: Chopper in use"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S74f34dbf4f224ab99a75fa292d161367V.jpg",
+      "alt": "Supplier gallery: Chopper being rinsed"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/eVq00jah84JI3OB9a77kc0n",
+     "active": true,
+     "liveMode": true,
+     "productId": "chopbox-vegetable-chopper",
+     "amountCents": 1999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RzGz3eX0vCtEXRYKR5Xp"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "drydeck-faucet-mat",
+   "name": "DryDeck Silicone Faucet Splash Guard Mat",
+   "room": "cleaning",
+   "retailCents": 1299,
+   "checkoutUrl": "https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "3256811597674717",
+    "url": "https://www.aliexpress.com/item/3256811597674717.html",
+    "seller": "Shop1103180836 Store",
+    "variant": "Single-hole faucet configuration",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sadc9d00aaed74a2e801658732030d295d.jpg",
+      "alt": "Supplier gallery: Single-hole faucet splash guard"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ed672ac4d3749dbbb60bb2856d719c1i.jpg",
+      "alt": "Supplier gallery: Flexible splash guard"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o",
+     "active": true,
+     "liveMode": true,
+     "productId": "drydeck-faucet-mat",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2S2Gz3eX0vCtEuRZWjjLC"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "sinkcaddy-pro",
+   "name": "SinkCaddy Pro Sponge Holder Drain Rack",
+   "room": "cleaning",
+   "retailCents": 1299,
+   "checkoutUrl": "https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "1005010706623798",
+    "url": "https://www.aliexpress.com/item/1005010706623798.html",
+    "seller": "Stone's Store",
+    "variant": "Hanging-hook rack",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0fd5139efe7e4a4ab89f4e69dd5c3f98G.jpg",
+      "alt": "Supplier gallery: Sink organizer with sponges"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08f6a31c653346ca9a2a2317daf06642n.jpg",
+      "alt": "Supplier gallery: Hanging sink rack in use"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p",
+     "active": true,
+     "liveMode": true,
+     "productId": "sinkcaddy-pro",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2S6Gz3eX0vCtE9FlHue1s"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "doorpocket-organizer",
+   "name": "DoorPocket Organizer",
+   "room": "entryway",
+   "retailCents": 1699,
+   "checkoutUrl": "https://buy.stripe.com/7sY6oH0Gyfom0Cp3PN7kc0q",
+   "status": "candidate",
+   "supplier": null,
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/7sY6oH0Gyfom0Cp3PN7kc0q",
+     "active": true,
+     "liveMode": true,
+     "productId": "doorpocket-organizer",
+     "amountCents": 1699,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2SAGz3eX0vCtE99Or5OwF"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "dreamlight-sleep-mask",
+   "name": "Dreamlight 3D Sleep Mask",
+   "room": "bedroom",
+   "retailCents": 1499,
+   "checkoutUrl": "https://buy.stripe.com/dRm4gz2OGccagBn8637kc0r",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "1005012655626469",
+    "url": "https://www.aliexpress.com/item/1005012655626469.html",
+    "seller": "Stone's Store",
+    "variant": "Pack quantity and fulfillment color not confirmed; retail assumes one mask",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S559c75bfb6ea445b9509ab9922156f5b7.jpg",
+      "alt": "Supplier gallery: Contoured sleep mask being worn"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/dRm4gz2OGccagBn8637kc0r",
+     "active": true,
+     "liveMode": true,
+     "productId": "dreamlight-sleep-mask",
+     "amountCents": 1499,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug7JcGz3eX0vCtEtbdsd0j9"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "microfiber-cleaning-cloths",
+   "name": "Microfiber Cleaning Cloths",
+   "room": "cleaning",
+   "retailCents": 799,
+   "checkoutUrl": "https://buy.stripe.com/7sYfZh9d47VU3OBcmj7kc0s",
+   "status": "candidate",
+   "supplier": {
+    "listingId": "1005011763025596",
+    "url": "https://www.aliexpress.com/item/1005011763025596.html",
+    "seller": "Shop1105267073 Store",
+    "variant": "Pack size not confirmed",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4119bf7890b4daf9aeb5f97d3b7f0a82.jpg",
+      "alt": "Supplier gallery: Microfiber cloth being wrung out"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/7sYfZh9d47VU3OBcmj7kc0s",
+     "active": true,
+     "liveMode": true,
+     "productId": "microfiber-cleaning-cloths",
+     "amountCents": 799,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UgAOqGz3eX0vCtEDfxUBcVX"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "flameglow-aroma-diffuser",
+   "name": "FlameGlow Aroma Diffuser",
+   "room": "bedroom",
+   "retailCents": 1699,
+   "checkoutUrl": "https://buy.stripe.com/bJe00jgFw4JI2Kx8637kc0t",
+   "status": "candidate",
+   "supplier": null,
+   "evidence": {
+    "paymentPageCheckedAt": "2026-11-28",
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [],
+    "payment": {
+     "url": "https://buy.stripe.com/bJe00jgFw4JI2Kx8637kc0t",
+     "active": true,
+     "liveMode": true,
+     "productId": "flameglow-aroma-diffuser",
+     "amountCents": 1699,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UgECyGz3eX0vCtEweucRpoG"
+    }
+   },
+   "approval": null
+  },
+  {
+   "id": "cascading-clothes-hangers",
+   "name": "Nine-Slot Cascading Hanger",
+   "room": "entryway",
+   "retailCents": 799,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "1450401413535502336",
+    "url": "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
+    "seller": "CJdropshipping",
+    "sku": "CJJT132431901AZ",
+    "variant": "White, 1PC",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/e367142b-8c52-4f60-8df0-d034618636ab.jpg",
+      "alt": "White nine-slot plastic hanger organizer"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": "2026-11-29",
+    "sourceRefs": [
+     "https://cjdropshipping.com/product/9-hole-clothes-hanger-organizer-space-saving-hanger-multi-function-folding-magic-hangers-drying-racks-scarf-clothes-storage-p-1450401413535502336.html",
+     "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "publicListingObservation": {
+     "advertisedCostRangeCents": [
+      27,
+      216
+     ],
+     "photoInspected": true,
+     "inventory": "not displayed",
+     "shipping": "login required",
+     "retailPriceProvisional": true,
+     "photoRights": "vendor authorization unconfirmed"
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Closet organization",
+    "use": "Group several existing hangers on a single hanging organizer.",
+    "fit": "Closets with limited horizontal rail space.",
+    "limit": "Check available vertical clearance and avoid heavy garments until load capacity is verified.",
+    "spec": "Supplier describes polypropylene; approximately 33.5 \u00d7 1.6 \u00d7 17.5 cm; one white organizer.",
+    "intro": "A nine-slot organizer for grouping hangers together on a closet rail.",
+    "title": "Nine-slot hanger organizer: fit and configuration",
+    "different": "Groups existing hangers rather than replacing them.",
+    "related": "doorpocket-organizer",
+    "fieldNotes": [
+     "One organizer, not nine separate hangers.",
+     "Check vertical clearance.",
+     "Load rating not yet verified."
+    ],
+    "sections": [
+     [
+      "Configuration",
+      "White polypropylene organizer with nine openings."
+     ],
+     [
+      "Fit",
+      "Check rail and vertical space before choosing a cascading arrangement."
+     ],
+     [
+      "Care",
+      "Use with appropriate garment weight; verified load rating pending."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dual-oil-sprayer",
+   "name": "550 ml Pour & Spray Oil Bottle",
+   "room": "kitchen",
+   "retailCents": 1699,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "1715574082122551296",
+    "url": "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
+    "seller": "CJdropshipping",
+    "sku": "CJYD187611401AZ",
+    "variant": "550ml Warm Gray, 1PC",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/17164224/2405230229510324400.jpg",
+      "alt": "Warm gray 550 ml glass oil dispenser with pour and spray modes"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": "2026-11-29",
+    "sourceRefs": [
+     "https://cjdropshipping.com/product/2-in-1-oil-sprayer-bottle-bbq-cooking-oil-dispenser-olive-oil-pourers-sprayer-kitchen-baking-oil-mister-vinegar-bottle-p-1715574082122551296.html",
+     "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "publicListingObservation": {
+     "advertisedCostRangeCents": [
+      301,
+      566
+     ],
+     "photoInspected": true,
+     "inventory": "not displayed",
+     "shipping": "login required",
+     "retailPriceProvisional": true,
+     "photoRights": "vendor authorization unconfirmed"
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Cooking accessories",
+    "use": "Dispense cooking oil through a pour or spray opening.",
+    "fit": "Home kitchens with room for an upright 550 ml bottle.",
+    "limit": "Food-contact and heat compliance are not independently verified; avoid direct heat.",
+    "spec": "Supplier lists a glass bottle, plastic lid, 550 ml, warm gray, one bottle.",
+    "intro": "A glass oil dispenser with two dispensing modes in a single container.",
+    "title": "550 ml oil bottle: configuration and care",
+    "different": "Combines pouring and spraying in one bottle.",
+    "related": "chopbox-vegetable-chopper",
+    "fieldNotes": [
+     "One bottle.",
+     "Glass body.",
+     "Food-contact documentation pending."
+    ],
+    "sections": [
+     [
+      "Configuration",
+      "Warm gray lid and 550 ml glass container."
+     ],
+     [
+      "Use",
+      "Two dispensing modes are described by the supplier."
+     ],
+     [
+      "Care",
+      "Verify cleaning and food-contact specifications before use."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "screen-cleaner-kit",
+   "name": "Pocket Screen Spray & Wipe",
+   "room": "cleaning",
+   "retailCents": 799,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "1387288749452431360",
+    "url": "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
+    "seller": "CJdropshipping",
+    "sku": "CJJT110380101AZ",
+    "variant": "Black, Without shell",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://cc-west-usa.oss-accelerate.aliyuncs.com/7334376f-6e5d-4c06-93f3-52d6c334cf1d.jpg",
+      "alt": "Supplier gallery shows black and pink screen wiping devices; selected configuration black"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": "2026-11-29",
+    "sourceRefs": [
+     "https://cjdropshipping.com/product/mobile-phone-screen-cleaner-artifact-storage-integrated-mobile-phone-portable-computer-screen-cleaner-set-p-1387288749452431360.html",
+     "https://blog.cjdropshipping.com/detail/cj-drop-shipping-policy/"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "publicListingObservation": {
+     "advertisedCostRangeCents": [
+      26,
+      70
+     ],
+     "photoInspected": true,
+     "inventory": "not displayed",
+     "shipping": "login required",
+     "retailPriceProvisional": true,
+     "photoRights": "vendor authorization unconfirmed"
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Device care",
+    "use": "Compact screen-cleaning device with a spray and wipe surface.",
+    "fit": "Users seeking a pocket-size device care tool.",
+    "limit": "Check device manufacturer cleaning instructions and confirm whether liquid is included.",
+    "spec": "Supplier describes 9 \u00d7 2.7 cm body and 10 ml capacity; black without shell variant selected.",
+    "intro": "A compact screen cleaning tool combining a wiping surface and spray container.",
+    "title": "Pocket screen cleaning tool: configuration and compatibility",
+    "different": "Compact integrated container rather than a standalone cloth.",
+    "related": "microfiber-cleaning-cloths",
+    "fieldNotes": [
+     "Black without shell selected.",
+     "Photo shows multiple colors; exact SKU image pending.",
+     "Liquid compatibility and contents require confirmation."
+    ],
+    "sections": [
+     [
+      "Configuration",
+      "Black without shell selected in supplier listing."
+     ],
+     [
+      "Compatibility",
+      "Follow the device manufacturer\u2019s approved cleaning process."
+     ],
+     [
+      "Contents",
+      "Confirm liquid and package contents before publication."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cable-travel-pouch",
+   "name": "Cable Travel Pouch",
+   "room": "entryway",
+   "retailCents": 799,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "2046252417272799234",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJSJ28469320001",
+    "variant": "Default",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/17766432/bee3b0d7-a13f-4a7e-ac68-52be0a09ab1e.jpg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "2046252417272799234",
+     "variantId": "2046252417327325185",
+     "variantSku": "CJSJ28469320001",
+     "unitCostCents": 92,
+     "sourceUpdatedAt": "2026-06-04 20:46:35",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Desk & travel",
+    "use": "Store small charging accessories in one pouch.",
+    "fit": "People carrying cords and adapters between rooms or while traveling.",
+    "limit": "Check interior dimensions before ordering.",
+    "spec": "Black, single pouch; exact dimensions pending.",
+    "intro": "Store small charging accessories in one pouch.",
+    "title": "Cable Travel Pouch: fit and specifications",
+    "different": "Keep cables together rather than loose in a bag.",
+    "related": "doorpocket-organizer",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Store small charging accessories in one pouch."
+     ],
+     [
+      "Fit and configuration",
+      "People carrying cords and adapters between rooms or while traveling. Black, single pouch; exact dimensions pending."
+     ],
+     [
+      "Checks before publication",
+      "Check interior dimensions before ordering."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "book-style-cable-box",
+   "name": "Book-Style Cable Storage Box",
+   "room": "entryway",
+   "retailCents": 1299,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "2043930901427494913",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJSJ28322800001",
+    "variant": "Default",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/17761248/327bb66f-e71d-4ae8-bb67-cb3376338d5f.jpg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "2043930901427494913",
+     "variantId": "2043930901477826562",
+     "variantSku": "CJSJ28322800001",
+     "unitCostCents": 244,
+     "sourceUpdatedAt": "2026-06-04 22:06:31",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Desk organization",
+    "use": "Collect small data cables in a book-style case.",
+    "fit": "Desks and shelves where loose cable clutter is a problem.",
+    "limit": "Not verified for power-strip storage or live electrical equipment.",
+    "spec": "Cream white, one storage box; dimensions pending.",
+    "intro": "Collect small data cables in a book-style case.",
+    "title": "Book-Style Cable Storage Box: fit and specifications",
+    "different": "A rigid storage format rather than a soft pouch.",
+    "related": "doorpocket-organizer",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Collect small data cables in a book-style case."
+     ],
+     [
+      "Fit and configuration",
+      "Desks and shelves where loose cable clutter is a problem. Cream white, one storage box; dimensions pending."
+     ],
+     [
+      "Checks before publication",
+      "Not verified for power-strip storage or live electrical equipment."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wireless-wall-accent-lamp",
+   "name": "Wireless Wall Accent Lamp",
+   "room": "lighting",
+   "retailCents": 2499,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "2604230836521610600",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJJT285190101AZ",
+    "variant": "Wireless Wall Lamp Led Sunset Light 5W One Piece Per Machine",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/quick/product/1b6ca9e3-99f4-4c4e-834a-d3a70a23fef9.jpg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "2604230836521610600",
+     "variantId": "2604230836521611200",
+     "variantSku": "CJJT285190101AZ",
+     "unitCostCents": 647,
+     "sourceUpdatedAt": "2026-06-04 20:46:35",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Accent lighting",
+    "use": "Add a small wall-mounted accent light.",
+    "fit": "A wall accent rather than a primary room light.",
+    "limit": "Mount, power source and electrical certification need verification.",
+    "spec": "Supplier record identifies a 5 W single-unit variant.",
+    "intro": "Add a small wall-mounted accent light.",
+    "title": "Wireless Wall Accent Lamp: fit and specifications",
+    "different": "A wall-mounted format rather than a tabletop projector.",
+    "related": "sunset-lamp",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Add a small wall-mounted accent light."
+     ],
+     [
+      "Fit and configuration",
+      "A wall accent rather than a primary room light. Supplier record identifies a 5 W single-unit variant."
+     ],
+     [
+      "Checks before publication",
+      "Mount, power source and electrical certification need verification."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "flexible-leg-portable-fan",
+   "name": "Flexible-Leg Portable Fan",
+   "room": "bedroom",
+   "retailCents": 2999,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "2062418916782821377",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJKC29212210001",
+    "variant": "Default",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/47151733-f55c-4007-b8e5-7c8d6f04f7e0.png",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "2062418916782821377",
+     "variantId": "2062418916921233410",
+     "variantSku": "CJKC29212210001",
+     "unitCostCents": 1090,
+     "sourceUpdatedAt": "2026-06-05 01:00:21",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Portable comfort",
+    "use": "A portable fan with an octopus-style form.",
+    "fit": "Small personal spaces where a movable fan is useful.",
+    "limit": "Battery certification, runtime and attachment stability are not verified.",
+    "spec": "Black, rechargeable lithium-ion model; exact battery and dimensions pending.",
+    "intro": "A portable fan with an octopus-style form.",
+    "title": "Flexible-Leg Portable Fan: fit and specifications",
+    "different": "A flexible-form fan rather than a fixed tabletop stand.",
+    "related": "dreamlight-sleep-mask",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "A portable fan with an octopus-style form."
+     ],
+     [
+      "Fit and configuration",
+      "Small personal spaces where a movable fan is useful. Black, rechargeable lithium-ion model; exact battery and dimensions pending."
+     ],
+     [
+      "Checks before publication",
+      "Battery certification, runtime and attachment stability are not verified."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "handheld-turbo-fan",
+   "name": "Handheld Turbo Fan",
+   "room": "bedroom",
+   "retailCents": 3999,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "2059167107809562626",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJKC290434101AZ",
+    "variant": "Default",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/fb851548-d4dd-4309-9ab7-244864642c4c.jpg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "2059167107809562626",
+     "variantId": "2059167108241575937",
+     "variantSku": "CJKC290434101AZ",
+     "unitCostCents": 1540,
+     "sourceUpdatedAt": "2026-06-05 08:00:38",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Portable comfort",
+    "use": "Personal handheld fan for directed airflow.",
+    "fit": "Adults wanting a portable personal fan.",
+    "limit": "Supplier battery capacity and operating claims require verification.",
+    "spec": "Supplier title lists five speeds and 2500 mAh; not independently verified.",
+    "intro": "Personal handheld fan for directed airflow.",
+    "title": "Handheld Turbo Fan: fit and specifications",
+    "different": "Handheld configuration, separate from the flexible-leg model.",
+    "related": "dreamlight-sleep-mask",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Personal handheld fan for directed airflow."
+     ],
+     [
+      "Fit and configuration",
+      "Adults wanting a portable personal fan. Supplier title lists five speeds and 2500 mAh; not independently verified."
+     ],
+     [
+      "Checks before publication",
+      "Supplier battery capacity and operating claims require verification."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "retro-desktop-speaker",
+   "name": "Retro Desktop Bluetooth Speaker",
+   "room": "bedroom",
+   "retailCents": 5999,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "2502200248391602900",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJYD229632401AZ",
+    "variant": "Floating Lyrics Dynamic Bluetooth Speaker Retro Elegant White",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://oss-cf.cjdropshipping.com/product/2025/02/20/02/d4f593c4-6d7a-4201-ab60-15f271e954d5_trans.jpeg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "2502200248391602900",
+     "variantId": "2502200248391603100",
+     "variantSku": "CJYD229632401AZ",
+     "unitCostCents": 2381,
+     "sourceUpdatedAt": "2026-06-05 14:00:55",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Desk audio",
+    "use": "Compact retro-style Bluetooth audio device.",
+    "fit": "Desktop or shelf listening setups.",
+    "limit": "Confirm exact controls, power source, speaker specifications and certification.",
+    "spec": "Elegant White SKU recorded; detailed specifications pending.",
+    "intro": "Compact retro-style Bluetooth audio device.",
+    "title": "Retro Desktop Bluetooth Speaker: fit and specifications",
+    "different": "An audio accessory rather than a light or storage product.",
+    "related": "sunset-lamp",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Compact retro-style Bluetooth audio device."
+     ],
+     [
+      "Fit and configuration",
+      "Desktop or shelf listening setups. Elegant White SKU recorded; detailed specifications pending."
+     ],
+     [
+      "Checks before publication",
+      "Confirm exact controls, power source, speaker specifications and certification."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "garden-snow-accent-lamp",
+   "name": "Garden Snow Accent Lamp",
+   "room": "lighting",
+   "retailCents": 3999,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJXFJTTY00161-White",
+    "variant": "Garden Snow Lamp White",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/16038144/2294549867364.jpg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "BE97BBF3-6B0F-4A82-ACE4-F2044A3B320E",
+     "variantId": "093CE9A4-ADDB-483A-B68C-4270D52AC9B7",
+     "variantSku": "CJXFJTTY00161-White",
+     "unitCostCents": 1333,
+     "sourceUpdatedAt": "2026-06-07 21:00:16",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Decorative lighting",
+    "use": "Decorative snow-themed accent lighting.",
+    "fit": "Seasonal decor where suitable mounting and power are available.",
+    "limit": "Do not assume outdoor or wet-location suitability; certification and ingress rating pending.",
+    "spec": "White variant recorded; power and installation details pending.",
+    "intro": "Decorative snow-themed accent lighting.",
+    "title": "Garden Snow Accent Lamp: fit and specifications",
+    "different": "Seasonal accent rather than a star projector.",
+    "related": "sunset-lamp",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Decorative snow-themed accent lighting."
+     ],
+     [
+      "Fit and configuration",
+      "Seasonal decor where suitable mounting and power are available. White variant recorded; power and installation details pending."
+     ],
+     [
+      "Checks before publication",
+      "Do not assume outdoor or wet-location suitability; certification and ingress rating pending."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "music-reactive-neon-strip",
+   "name": "Music-Reactive Neon Strip",
+   "room": "lighting",
+   "retailCents": 3499,
+   "checkoutUrl": null,
+   "status": "candidate",
+   "supplier": {
+    "provider": "CJdropshipping",
+    "listingId": "1601837142102257664",
+    "url": "https://api.datasupply.shop/api/catalog-export",
+    "seller": "CJdropshipping (historical DataSupply record)",
+    "sku": "CJSJ163518501AZ",
+    "variant": "3 M Neon Lights With Music Strips Magic Neon Ribbon",
+    "variantPinned": false,
+    "photos": [
+     {
+      "url": "https://cf.cjdropshipping.com/9a5b77f7-d594-4002-8786-4acd1cad01c0.jpg",
+      "alt": "Historical supplier gallery reference; exact variant unverified"
+     }
+    ]
+   },
+   "evidence": {
+    "stock": null,
+    "unitCostCents": null,
+    "shippingCents": null,
+    "shippingMinDays": null,
+    "shippingMaxDays": null,
+    "dutiesCents": null,
+    "feeCents": null,
+    "returnsReserveCents": null,
+    "rights": null,
+    "fulfillment": null,
+    "verifiedAt": null,
+    "sourceRefs": [
+     "https://api.datasupply.shop/api/catalog-export"
+    ],
+    "paymentPageCheckedAt": null,
+    "payment": null,
+    "historicalSource": {
+     "productId": "1601837142102257664",
+     "variantId": "1601837142181949440",
+     "variantSku": "CJSJ163518501AZ",
+     "unitCostCents": 1254,
+     "sourceUpdatedAt": "2026-08-04 20:01:00",
+     "retailPriceProvisional": true,
+     "sourceRecord": "recovered-datasupply-candidates.json",
+     "note": "Original supplier product URL, current price, exact SKU image match and inventory not verified."
+    }
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Ambient lighting",
+    "use": "Decorative strip lighting intended for music-responsive ambience.",
+    "fit": "Accent lighting for a room or desk setup.",
+    "limit": "Confirm controller, power supply, installation and electrical certification.",
+    "spec": "Supplier title identifies a 3 m strip; exact controls pending.",
+    "intro": "Decorative strip lighting intended for music-responsive ambience.",
+    "title": "Music-Reactive Neon Strip: fit and specifications",
+    "different": "Flexible linear light rather than a projection lamp.",
+    "related": "glowbar-motion-light",
+    "fieldNotes": [
+     "Historical supplier record only.",
+     "Exact configuration and image match require review.",
+     "No purchase is available."
+    ],
+    "sections": [
+     [
+      "Intended use",
+      "Decorative strip lighting intended for music-responsive ambience."
+     ],
+     [
+      "Fit and configuration",
+      "Accent lighting for a room or desk setup. Supplier title identifies a 3 m strip; exact controls pending."
+     ],
+     [
+      "Checks before publication",
+      "Confirm controller, power supply, installation and electrical certification."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "clearstack-storage-box",
+   "name": "ClearStack Flip-Lid Storage Box",
+   "room": "bedroom",
+   "retailCents": 1299,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005010332371528",
+    "url": "https://www.aliexpress.com/item/1005010332371528.html",
+    "seller": "Stone's Store",
+    "variant": "Black (Large Size)",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0de344bb771c44fe9d1cf13497790b8eA.jpg",
+      "alt": "Supplier gallery: ClearStack transparent storage box with black frame"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa8a13840b58140c7a21b575617148efd2.jpg",
+      "alt": "Supplier gallery: ClearStack box with flip lid open"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb9b9488d7c54426b474eb4d9b7c43f97.jpg",
+      "alt": "Supplier gallery: ClearStack boxes stacked"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa35f91c2299d4620b90179e43d9b9bfe6.jpg",
+      "alt": "Supplier gallery: ClearStack box storing household items"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/See6052e835cb4e5a8c1653c7502bf82f9.jpg",
+      "alt": "Supplier gallery: ClearStack box front opening"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 195,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 49,
+    "feeCents": 68,
+    "returnsReserveCents": 130,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005010332371528.html",
+     "https://www.chartbuy.com/products/large-transparent-storage-boxes-with-flip-lid-black-frame-ca-1005010332371528-12000052001194336"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Storage & Organization",
+    "use": "Closet, cabinet, and shelf storage for clothing, linens, and household supplies",
+    "fit": "Measure shelf depth, width, and clearance before ordering; the pinned SKU is the Large size in black",
+    "limit": "Sold as a single box in the Large size; contents shown in supplier photos are not included",
+    "spec": "Transparent walls with a black frame; flip lid opens from the front and the top; stackable",
+    "intro": "A see-through storage box with a black frame and a flip lid that opens from the front or the top, so you can reach what is inside without unstacking everything above it.",
+    "title": "ClearStack Flip-Lid Storage Box: See-Through Storage That Opens Two Ways",
+    "different": "Unlike solid bins, the transparent walls let you see the contents at a glance, and the two-way flip opening means stacked boxes stay stacked.",
+    "related": "doorpocket-organizer",
+    "fieldNotes": [
+     "See-through walls: check contents without opening the box",
+     "Front-and-top flip lid: reach in without unstacking",
+     "Measure shelf depth and clearance before ordering"
+    ],
+    "sections": [
+     [
+      "What it holds",
+      "Clothing, linens, toys, and household supplies that need a visible, covered home on a shelf or in a closet."
+     ],
+     [
+      "How the lid works",
+      "The flip lid opens from the front and from the top. When boxes are stacked, the front opening is usually the one you will use."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is the Large size with a black frame, sold as one box. Measure the space first: shelf depth, width, and the clearance above it."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pocketvac-handheld-vacuum",
+   "name": "PocketVac 3-in-1 Handheld Car Vacuum",
+   "room": "cleaning",
+   "retailCents": 1999,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005008666399542",
+    "url": "https://www.aliexpress.com/item/1005008666399542.html",
+    "seller": "Stone's Store",
+    "variant": "black 2 - USB Type-C",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa59f76f985a845bb846801b3031c7157y.jpg",
+      "alt": "Supplier gallery: PocketVac handheld vacuum main unit"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sffe0d07640184dac82ac6b6e9efe8071R.jpg",
+      "alt": "Supplier gallery: PocketVac with nozzle attachments"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf556e2272e7c4a1da9901e7448953d2bQ.jpg",
+      "alt": "Supplier gallery: PocketVac cleaning a car interior"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bdd1b7291d845c7ae61dc06edb169ccq.jpg",
+      "alt": "Supplier gallery: PocketVac transparent dust bin"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4ccea488d2114699825730ab91725b00i.jpg",
+      "alt": "Supplier gallery: PocketVac black USB Type-C variant"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 1155,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 318,
+    "feeCents": 88,
+    "returnsReserveCents": 200,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005008666399542.html",
+     "https://www.chartbuy.com/products/wireless-portable-handheld-car-vacuum-cleaner-with-suction-b-1005008666399542-12000046154783084"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Cleaning",
+    "use": "Quick crumb, dust, and pet-hair cleanup in car interiors, desks, and small spaces",
+    "fit": "Pinned SKU: black 2, USB Type-C charging; stores in a glove box, door pocket, or utility drawer",
+    "limit": "A spot-cleaning tool, not a replacement for a full-size vacuum; suction rating and battery runtime are not stated by the supplier",
+    "spec": "3-in-1 suction, blowing, and extraction functions; transparent dust bin with washable filter; interchangeable nozzles including a brush nozzle and crevice tools",
+    "intro": "A cordless handheld vacuum with suction, blowing, and extraction in one pistol-grip body, made for the crumbs and dust that collect between car seats and across desks.",
+    "title": "PocketVac: The 3-in-1 Handheld Vacuum for Cars and Desks",
+    "different": "Most mini vacuums only suck. This one also blows and extracts, so the same tool that picks up crumbs can blow dust out of a keyboard.",
+    "related": "spinscrub-pro",
+    "fieldNotes": [
+     "3-in-1: suction, blowing, and extraction in one unit",
+     "Transparent dust bin: see when it needs emptying",
+     "Pinned SKU is black 2 with USB Type-C charging"
+    ],
+    "sections": [
+     [
+      "Where it works",
+      "Car floor mats, seat crevices, trunk corners, office desks, and other tight spaces where a full-size vacuum is overkill."
+     ],
+     [
+      "What is in the box",
+      "The main unit with a transparent dust bin and detachable filter, plus interchangeable nozzles including a brush nozzle for upholstery and crevice tools."
+     ],
+     [
+      "Honest limits",
+      "The supplier does not state a suction (Pa) figure or a battery runtime, so we do not claim either. It is a spot cleaner for quick jobs."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "turboduster-air-blower",
+   "name": "TurboDuster Cordless Air Blower",
+   "room": "cleaning",
+   "retailCents": 1699,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005012594266449",
+    "url": "https://www.aliexpress.com/item/1005012594266449.html",
+    "seller": "Stone's Store",
+    "variant": "No Vacuum Cleaner",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9042326ccf134e4188efbb63c5d8c9d8X.jpg",
+      "alt": "Supplier gallery: TurboDuster air blower main unit"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S342113ab705848e299c6b0b3dbcda577y.jpg",
+      "alt": "Supplier gallery: TurboDuster with nozzle attachments"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3fd458412457416f8807c6756b815b574.jpg",
+      "alt": "Supplier gallery: TurboDuster LED battery display"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scf40b9c6a116400f947cbcb4d2e61c0er.jpg",
+      "alt": "Supplier gallery: TurboDuster drying a car"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1c392739f2f4021867f2f4f61990281C.jpg",
+      "alt": "Supplier gallery: TurboDuster handheld in use"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 942,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 259,
+    "feeCents": 79,
+    "returnsReserveCents": 170,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005012594266449.html",
+     "https://www.chartbuy.com/products/car-snow-blow-electric-air-duster-type-c-charging-cleaning-b-1005012594266449-12000058800486304"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Cleaning",
+    "use": "Blowing dust, water droplets, and light snow off cars, electronics, and work surfaces",
+    "fit": "Handheld cordless unit, USB Type-C charging; pinned SKU is the blower-only configuration",
+    "limit": "This SKU has no vacuum or suction function; battery runtime is not stated by the supplier",
+    "spec": "110,000 RPM motor, 4 adjustable speed gears, integrated LED battery display, interchangeable snap-on nozzles",
+    "intro": "A cordless turbo blower that pushes a focused jet of air at up to 110,000 RPM, for drying a washed car, clearing light snow, or blowing dust out of a PC case.",
+    "title": "TurboDuster: A 110,000 RPM Cordless Air Blower",
+    "different": "Canned air runs out and chills. This recharges over Type-C, shows its battery level on an LED display, and offers four gears from delicate electronics to heavier clearing.",
+    "related": "spinscrub-pro",
+    "fieldNotes": [
+     "110,000 RPM turbo motor with 4 speed gears",
+     "LED battery display on the handle",
+     "Blower only: this SKU does not vacuum"
+    ],
+    "sections": [
+     [
+      "What it does",
+      "A high-velocity airstream for touchless drying after a car wash, clearing loose snow from windows, and dusting keyboards, camera gear, and benches."
+     ],
+     [
+      "Controls",
+      "Four speed gears let you match the airflow to the job, and the handle display shows the remaining battery percentage."
+     ],
+     [
+      "Know before you buy",
+      "The pinned configuration is 'No Vacuum Cleaner': it blows, it does not suck. The supplier does not state a battery runtime."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cableclip-cable-organizer",
+   "name": "CableClip Desktop Cable Organizer Clips, 3-Pack",
+   "room": "entryway",
+   "retailCents": 999,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005009888250250",
+    "url": "https://www.aliexpress.com/item/1005009888250250.html",
+    "seller": "FanFanTu Store",
+    "variant": "3-pack",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S61e7292210324a19a82dad6b0e93a96dB.jpg",
+      "alt": "Supplier gallery: CableClip cable organizer clips"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6f00e681bed243b3aab7a0562b4a3adag.jpg",
+      "alt": "Supplier gallery: CableClip holding a charging cable"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfacabb0142dc428eaf324a2e345befd5Z.jpg",
+      "alt": "Supplier gallery: CableClip on a desk edge"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sabb607b54d544c8e8ac1d990579a01b4b.jpg",
+      "alt": "Supplier gallery: CableClip adhesive backing"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b4da1c1a95b4acb954967c39fabab49V.jpg",
+      "alt": "Supplier gallery: CableClip 3-pack set"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 162,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 28,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005009888250250.html",
+     "https://www.chartbuy.com/products/2-3pcs-cute-cartoon-desktop-cable-organizer-managers-self-ad-1005009888250250-12000050485755296"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Desk & Cable Management",
+    "use": "Keeping charging cables, earphone cords, and data cables parked on a desk or nightstand",
+    "fit": "Self-adhesive backing sticks to smooth desk surfaces; pinned SKU is the 3-pack",
+    "limit": "Adhesive mounting is for smooth, clean surfaces; the clips hold cables, they do not charge them",
+    "spec": "Set of 3 self-adhesive cable winder clips with a cartoon design",
+    "intro": "Three self-adhesive cable clips that give loose charging cords a parking spot on the edge of your desk, so they stop sliding onto the floor.",
+    "title": "CableClip: Park Every Charging Cable Where You Use It",
+    "different": "Instead of a bulky cable box, each clip manages one cable right where you use it, and the winder design takes up slack.",
+    "related": "doorpocket-organizer",
+    "fieldNotes": [
+     "3-pack: one for the desk, nightstand, and car",
+     "Self-adhesive: no tools, no drilling",
+     "Winder design takes up cable slack"
+    ],
+    "sections": [
+     [
+      "The problem it solves",
+      "Charging cables slide off desks and tangle in drawers. A clip at the desk edge keeps the connector parked within reach."
+     ],
+     [
+      "How it mounts",
+      "Peel-and-stick adhesive on the back. Clean the surface first and let the adhesive set before loading a cable."
+     ],
+     [
+      "What you get",
+      "The pinned SKU is the 3-pack. The listing also sells a 2-pack; this is the three-clip set."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "brushbox-toothbrush-holder",
+   "name": "BrushBox Covered Toothbrush Holder, 4-Pack",
+   "room": "cleaning",
+   "retailCents": 999,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005009050591924",
+    "url": "https://www.aliexpress.com/item/1005009050591924.html",
+    "seller": "Fancyhome Store",
+    "variant": "4-pack",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa514057cc29643f1bdced4ab57ae6c13V.jpg",
+      "alt": "Supplier gallery: BrushBox covered toothbrush holder"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc87015d83cd74fabbab562c7d8dab715r.jpg",
+      "alt": "Supplier gallery: BrushBox holder with cover open"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S964b69fd4d504c849795d5bb390f323eg.jpg",
+      "alt": "Supplier gallery: BrushBox mounted on a bathroom wall"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d5f9ace42e4439c923abdc8b9263d7dE.jpg",
+      "alt": "Supplier gallery: BrushBox holding electric toothbrushes"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc5cd762d2c2047e8b1af22647351059fK.jpg",
+      "alt": "Supplier gallery: BrushBox 4-pack holders"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 259,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 52,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005009050591924.html",
+     "https://www.chartbuy.com/products/2-3-4pcs-wall-mounted-toothbrush-holder-dustproof-toothbrush-1005009050591924-12000061436892770"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Bathroom Organization",
+    "use": "Covered wall-mounted storage for standard and electric toothbrushes",
+    "fit": "Wall-mounted beside the bathroom sink; pinned SKU is the 4-pack",
+    "limit": "The listing does not mention a drain, so treat the base as a covered holder, not a draining rack",
+    "spec": "Dustproof storage box with cover; holds standard and electric toothbrushes",
+    "intro": "A wall-mounted toothbrush holder with a dustproof cover, keeping brushes enclosed and off the counter.",
+    "title": "BrushBox: Covered, Wall-Mounted Toothbrush Storage",
+    "different": "Open cups collect splashes and dust. The covered box keeps brush heads enclosed while the wall mount frees up sink space.",
+    "related": "sinkcaddy-pro",
+    "fieldNotes": [
+     "Covered, dustproof brush storage",
+     "Holds standard and electric toothbrushes",
+     "Pinned SKU is the 4-pack"
+    ],
+    "sections": [
+     [
+      "Why covered",
+      "Brush heads sit exposed in most holders. A cover keeps dust and bathroom spray off them between uses."
+     ],
+     [
+      "Mounting",
+      "The holder mounts on the wall next to the sink, clearing counter space."
+     ],
+     [
+      "What you get",
+      "The pinned SKU is the 4-pack of holders. The listing states no drain feature, and we do not claim one."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "showershelf-bathroom-shelf",
+   "name": "ShowerShelf No-Drill Bathroom Shelves, 3-Pack",
+   "room": "cleaning",
+   "retailCents": 999,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005011781181953",
+    "url": "https://www.aliexpress.com/item/1005011781181953.html",
+    "seller": "Stone's Store",
+    "variant": "3-pack",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S788555288c954392b9dcb183704a8d510.jpg",
+      "alt": "Supplier gallery: ShowerShelf bathroom shelf"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S19f16adf068a4786a9b1d9b37258cfa9r.jpg",
+      "alt": "Supplier gallery: ShowerShelf holding shampoo bottles"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf828749a0dbe4924bc141dfecba93e93U.jpg",
+      "alt": "Supplier gallery: ShowerShelf on a shower wall"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se943f9e60d484d6a8064ff19397584e2m.jpg",
+      "alt": "Supplier gallery: ShowerShelf shelf detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb09fa65bbdef4a65a6bee481c82673f1t.jpg",
+      "alt": "Supplier gallery: ShowerShelf in a kitchen"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S22fff8728b104fc58b00b2a08568d340C.jpg",
+      "alt": "Supplier gallery: ShowerShelf 3-pack shelves"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 192,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 34,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005011781181953.html",
+     "https://www.chartbuy.com/products/1-2-3pcs-plastic-bathroom-shelves-kitchen-storage-organizer--1005011781181953-12000056541086944"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Bathroom Organization",
+    "use": "No-drill shelf storage for shampoo, soap, and shower supplies; also works in the kitchen",
+    "fit": "No-drill installation; pinned SKU is the 3-pack",
+    "limit": "The supplier page does not name the mounting method beyond no-drill; check your wall surface suits it before ordering",
+    "spec": "Plastic shower rack and shampoo holder shelves; pinned SKU is the 3-pack",
+    "intro": "A set of three no-drill shelves that give shampoo bottles and soap a home on the shower wall instead of the tub edge.",
+    "title": "ShowerShelf: Three No-Drill Shelves for the Shower Wall",
+    "different": "No drilling into tile: a simple shelf set that spreads storage across the shower wall where the bottles actually live.",
+    "related": "sinkcaddy-pro",
+    "fieldNotes": [
+     "3-pack: spread shelves where you need them",
+     "No-drill installation",
+     "Works in bathroom or kitchen"
+    ],
+    "sections": [
+     [
+      "Where they go",
+      "On the shower wall for shampoo and soap, or in the kitchen for bottles and sponges near the sink."
+     ],
+     [
+      "Installation",
+      "The listing describes a no-drill install but does not name the mounting method; confirm it suits your wall surface when the shelves arrive."
+     ],
+     [
+      "What you get",
+      "The pinned SKU is the 3-pack. The listing also sells 1- and 2-packs; this set is three shelves."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "undersink-pullout-rack",
+   "name": "UnderSink Pull-Out Storage Rack",
+   "room": "kitchen",
+   "retailCents": 1299,
+   "checkoutUrl": null,
+   "status": "review",
+   "supplier": {
+    "listingId": "1005009874288209",
+    "url": "https://www.aliexpress.com/item/1005009874288209.html",
+    "seller": "Stone's Store",
+    "variant": "Standard option (double-layer rack with five hooks), Black",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8e223d9191144bd860e883918699a12K.jpg",
+      "alt": "Supplier gallery: UnderSink pull-out rack"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4d635958ce834d82a73121849a9ac0a2F.jpg",
+      "alt": "Supplier gallery: UnderSink rack two tiers"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc93339a2be2d4e4ab669f7b54ddcbe53K.jpg",
+      "alt": "Supplier gallery: UnderSink rack under a sink"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc324c940604b4c35ac332df46b8c7477K.jpg",
+      "alt": "Supplier gallery: UnderSink rack with hooks"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se8111fbb4e1949d180882ecd9549b5195.jpg",
+      "alt": "Supplier gallery: UnderSink rack holding cleaning supplies"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4debc684eb0749f880fed5eff487030af.jpg",
+      "alt": "Supplier gallery: UnderSink rack drawer pulled out"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": null,
+    "stock": "in_stock",
+    "unitCostCents": 507,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 101,
+    "feeCents": 68,
+    "returnsReserveCents": 130,
+    "rights": null,
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T10:21:00Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/1005009874288209.html",
+     "https://www.chartbuy.com/products/double-layer-pull-out-kitchen-storage-rack-non-slip-and-stab-1005009874288209-12000050444351584"
+    ],
+    "payment": null
+   },
+   "approval": null,
+   "presentation": {
+    "category": "Kitchen Storage",
+    "use": "Two-tier pull-out storage under kitchen and bathroom sinks and on countertops",
+    "fit": "Measure cabinet height, width, and depth, and check clearance around pipes and garbage disposals before ordering",
+    "limit": "Maximum weight capacity is not stated by the supplier; the pinned SKU is the standard (non-extended) option in black",
+    "spec": "Double-layer pull-out rack with five utility hooks and a brush holder; non-slip, stable frame",
+    "intro": "A double-layer pull-out rack that turns the dead space under a sink into two sliding tiers, with five hooks for brushes and tools.",
+    "title": "UnderSink Rack: Two Pull-Out Tiers for the Cabinet Nobody Can Reach Into",
+    "different": "Fixed under-sink shelves hide everything at the back. The pull-out drawer brings the back row to you.",
+    "related": "sinkcaddy-pro",
+    "fieldNotes": [
+     "Two sliding tiers for under-sink cabinets",
+     "Five utility hooks plus a brush holder",
+     "Measure around pipes and disposals first"
+    ],
+    "sections": [
+     [
+      "The space it fixes",
+      "Under-sink cabinets are deep, dark, and blocked by plumbing. A pull-out rack makes the full depth usable in two tiers."
+     ],
+     [
+      "Before you order",
+      "Measure the cabinet opening and the space around pipes and the garbage disposal. The pinned SKU is the standard option in black, not the extended variant."
+     ],
+     [
+      "Honest limits",
+      "The supplier does not state a maximum weight capacity, so load it with typical cleaning supplies rather than heavy bulk containers."
+     ]
+    ]
+   }
+  }
+ ]
 }
