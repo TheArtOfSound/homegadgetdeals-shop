@@ -26,7 +26,7 @@ body.luxury-edit .header .simple-nav a{font:600 11px/1.4 var(--lx-sans)!importan
 .luxury-edit .luxury-tools a{display:inline-flex;position:relative;align-items:center;justify-content:center;width:44px;height:44px;color:var(--lx-ink)!important;text-decoration:none!important}
 .luxury-edit .luxury-tools svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .luxury-edit .luxury-tools [data-saved-count]{position:absolute;right:0;top:0;font-size:10px;background:var(--lx-gold);color:var(--lx-ink);border-radius:50%;min-width:16px;text-align:center}
-body.luxury-edit .house-editorial.hgd-masthead{width:100vw!important;margin-inline:calc(50% - 50vw)!important;min-height:clamp(440px,43vw,650px)!important;padding:clamp(40px,6vw,96px) max(var(--lx-gutter),calc((100vw - var(--lx-width))/2 + 36px))!important;align-items:center!important}
+body.luxury-edit .house-editorial.hgd-masthead{width:auto!important;margin-inline:calc(-1 * var(--lx-gutter))!important;min-height:clamp(440px,43vw,650px)!important;padding:clamp(40px,6vw,96px) max(var(--lx-gutter),calc((100vw - var(--lx-width))/2 + 36px))!important;align-items:center!important}
 body.luxury-edit .house-editorial .hgd-intro{max-width:560px!important}
 body.luxury-edit .house-editorial .hgd-mast-label{font:600 11px/1.6 var(--lx-sans)!important;letter-spacing:.24em!important;color:#f8f5ee!important}
 body.luxury-edit .house-editorial h1{font:400 clamp(64px,6.6vw,105px)/.92 var(--lx-serif)!important;letter-spacing:-.025em!important;margin:22px 0!important;max-width:11ch!important}
@@ -141,3 +141,11 @@ body.luxury-edit :focus-visible{outline:2px solid #8b642c!important;outline-offs
 }
 @media(max-width:360px){body.luxury-edit .house-editorial .house-secondary{margin-left:0}body.luxury-edit .simple-grid h3{font-size:21px!important}}
 @media(prefers-reduced-motion:reduce){body.luxury-edit *,body.luxury-edit *::before,body.luxury-edit *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Avoid viewport-unit scrollbar overflow; retain intentional margins on ultra-wide screens. */
+@media(min-width:1650px){body.luxury-edit .house-editorial.hgd-masthead{margin-inline:0!important}}
+body.luxury-edit .simple-grid .product[hidden],body.luxury-edit .simple-grid .supplier-photo [hidden]{display:none!important}
+body.luxury-edit .brand-footer .luxury-footer-group{display:grid!important;grid-auto-flow:row!important;justify-content:start!important;align-items:start!important}
+body.luxury-edit .feature-pick .feature-photo-fallback[hidden]{display:none!important}
+body.luxury-edit .house-editorial .house-art figcaption{font-size:10px!important;letter-spacing:.045em!important;line-height:1.35!important}
+@media(max-width:360px){body.luxury-edit .house-editorial .house-cta,body.luxury-edit .house-editorial .house-secondary{margin-top:12px!important}.luxury-edit .luxury-announcement a{white-space:nowrap}}
