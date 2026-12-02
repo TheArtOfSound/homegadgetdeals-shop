@@ -28,6 +28,8 @@ for(const host of [origin,preview]){
   if(path!=="/")assert.match(body,/id="purchase-panel"/);
   else {
    assert.match(body,/<body class="simple-shop">/);
+   assert.match(body, /Availability varies by product\./);
+   assert.doesNotMatch(body, /Ordering is temporarily paused while supplier availability is checked/);
    assert.equal([...body.matchAll(/<article class="product" id="([^"]+)"/g)].length,visible.length);
    assert.match(body,/id="simple-search"/);
    assert.match(body,/id="simple-sort"/);
