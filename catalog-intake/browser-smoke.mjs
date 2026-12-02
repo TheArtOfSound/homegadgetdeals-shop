@@ -98,7 +98,7 @@ try{
   assert.ok(await page.locator("#purchase-panel").isVisible());
   assert.equal(await page.locator("#pdp-save").getAttribute("aria-pressed"),"true");
   assert.equal(await page.locator(".eh-story-grid #product-fit").count(),1);
-  assert.equal(await page.locator(".eh-product-status").getAttribute("data-order-state"),"paused");
+  assert.equal(await page.locator(".eh-product-status").getAttribute("data-order-state"),"available","Approved SinkCaddy is available");
   assert.ok((await page.locator(".pdp-crumb a").nth(1).getAttribute("href")).startsWith("/#world-"));
   await page.waitForSelector(".pdp-thumb.thumb-unavailable",{state:"attached"});
   assert.equal(await page.locator(".pdp-thumb.thumb-unavailable img:visible").count(),0);
@@ -107,7 +107,10 @@ try{
   assert.equal(await page.locator("body.house-product").count(),1);
   assert.equal(await page.evaluate(()=>getComputedStyle(document.body).getPropertyValue("--eh-porcelain").trim()),"#faf6ef","same product-page system");
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"product detail overflow at "+width);
-  assert.equal(await page.locator('a[href^="https://buy.stripe.com/"]').count(),0);
+  assert.ok(await page.locator('#purchase-panel a[href^="https://buy.stripe.com/"]').count()>0,"Approved SinkCaddy has checkout");
+  await page.goto(base+"/guides/glowbar-motion-light/");
+  assert.equal(await page.locator(".eh-product-status").getAttribute("data-order-state"),"paused","Paused GlowBar remains marked paused");
+  assert.equal(await page.locator('a[href^="https://buy.stripe.com/"]').count(),0,"No checkout link for a paused product");
   if(screenshotDir)await page.screenshot({path:resolve(screenshotDir,"product-"+width+".png"),fullPage:false,animations:"disabled"});
   assert.deepEqual(errors,[],"browser errors at "+width);
   await page.close();
