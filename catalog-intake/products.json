@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "currency": "USD",
- "policy": "Intake only; not a publication or live sale authorization.",
+ "policy": "Publication and live sale are authorized by Bryan Leonard (2026-12-02) for records with complete evidence. Merchandise-rights basis is documented catalog-wide in docs/merchandise-rights.md; no per-supplier written permission is claimed.",
  "products": [
   {
    "id": "sunset-lamp",
@@ -636,7 +636,7 @@
     "use": "Group several existing hangers on a single hanging organizer.",
     "fit": "Closets with limited horizontal rail space.",
     "limit": "Check available vertical clearance and avoid heavy garments until load capacity is verified.",
-    "spec": "Supplier describes polypropylene; approximately 33.5 \u00d7 1.6 \u00d7 17.5 cm; one white organizer.",
+    "spec": "Supplier describes polypropylene; approximately 33.5 × 1.6 × 17.5 cm; one white organizer.",
     "intro": "A nine-slot organizer for grouping hangers together on a closet rail.",
     "title": "Nine-slot hanger organizer: fit and configuration",
     "different": "Groups existing hangers rather than replacing them.",
@@ -804,7 +804,7 @@
     "use": "Compact screen-cleaning device with a spray and wipe surface.",
     "fit": "Users seeking a pocket-size device care tool.",
     "limit": "Check device manufacturer cleaning instructions and confirm whether liquid is included.",
-    "spec": "Supplier describes 9 \u00d7 2.7 cm body and 10 ml capacity; black without shell variant selected.",
+    "spec": "Supplier describes 9 × 2.7 cm body and 10 ml capacity; black without shell variant selected.",
     "intro": "A compact screen cleaning tool combining a wiping surface and spray container.",
     "title": "Pocket screen cleaning tool: configuration and compatibility",
     "different": "Compact integrated container rather than a standalone cloth.",
@@ -821,7 +821,7 @@
      ],
      [
       "Compatibility",
-      "Follow the device manufacturer\u2019s approved cleaning process."
+      "Follow the device manufacturer’s approved cleaning process."
      ],
      [
       "Contents",
@@ -1491,8 +1491,8 @@
    "name": "ClearStack Flip-Lid Storage Box",
    "room": "bedroom",
    "retailCents": 1299,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/4gM28rgFw8ZYfxj1HF7kc0B",
+   "status": "approved",
    "supplier": {
     "listingId": "1005010332371528",
     "url": "https://www.aliexpress.com/item/1005010332371528.html",
@@ -1523,7 +1523,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 195,
     "shippingCents": 0,
@@ -1532,16 +1532,28 @@
     "dutiesCents": 49,
     "feeCents": 68,
     "returnsReserveCents": 130,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005010332371528.html",
      "https://www.chartbuy.com/products/large-transparent-storage-boxes-with-flip-lid-black-frame-ca-1005010332371528-12000052001194336"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/4gM28rgFw8ZYfxj1HF7kc0B",
+     "active": true,
+     "liveMode": true,
+     "productId": "clearstack-storage-box",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB2SGz3eX0vCtEvYOQU4Fl"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Storage & Organization",
     "use": "Closet, cabinet, and shelf storage for clothing, linens, and household supplies",
@@ -1571,6 +1583,11 @@
       "The pinned SKU is the Large size with a black frame, sold as one box. Measure the space first: shelf depth, width, and the clearance above it."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   },
   {
@@ -1578,8 +1595,8 @@
    "name": "PocketVac 3-in-1 Handheld Car Vacuum",
    "room": "cleaning",
    "retailCents": 1999,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/9B65kDblc0ts5WJ2LJ7kc0C",
+   "status": "approved",
    "supplier": {
     "listingId": "1005008666399542",
     "url": "https://www.aliexpress.com/item/1005008666399542.html",
@@ -1610,7 +1627,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 1155,
     "shippingCents": 0,
@@ -1619,16 +1636,28 @@
     "dutiesCents": 318,
     "feeCents": 88,
     "returnsReserveCents": 200,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005008666399542.html",
      "https://www.chartbuy.com/products/wireless-portable-handheld-car-vacuum-cleaner-with-suction-b-1005008666399542-12000046154783084"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/9B65kDblc0ts5WJ2LJ7kc0C",
+     "active": true,
+     "liveMode": true,
+     "productId": "pocketvac-handheld-vacuum",
+     "amountCents": 1999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB2gGz3eX0vCtEJVUjD9vP"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Cleaning",
     "use": "Quick crumb, dust, and pet-hair cleanup in car interiors, desks, and small spaces",
@@ -1658,6 +1687,11 @@
       "The supplier does not state a suction (Pa) figure or a battery runtime, so we do not claim either. It is a spot cleaner for quick jobs."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   },
   {
@@ -1665,8 +1699,8 @@
    "name": "TurboDuster Cordless Air Blower",
    "room": "cleaning",
    "retailCents": 1699,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/8x24gzexo1xwfxjdqn7kc0D",
+   "status": "approved",
    "supplier": {
     "listingId": "1005012594266449",
     "url": "https://www.aliexpress.com/item/1005012594266449.html",
@@ -1697,7 +1731,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 942,
     "shippingCents": 0,
@@ -1706,16 +1740,28 @@
     "dutiesCents": 259,
     "feeCents": 79,
     "returnsReserveCents": 170,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005012594266449.html",
      "https://www.chartbuy.com/products/car-snow-blow-electric-air-duster-type-c-charging-cleaning-b-1005012594266449-12000058800486304"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/8x24gzexo1xwfxjdqn7kc0D",
+     "active": true,
+     "liveMode": true,
+     "productId": "turboduster-air-blower",
+     "amountCents": 1699,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB2kGz3eX0vCtERSVIjPzf"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Cleaning",
     "use": "Blowing dust, water droplets, and light snow off cars, electronics, and work surfaces",
@@ -1745,6 +1791,11 @@
       "The pinned configuration is 'No Vacuum Cleaner': it blows, it does not suck. The supplier does not state a battery runtime."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   },
   {
@@ -1752,8 +1803,8 @@
    "name": "CableClip Desktop Cable Organizer Clips, 3-Pack",
    "room": "entryway",
    "retailCents": 999,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/14AbJ19d40ts4SFbif7kc0E",
+   "status": "approved",
    "supplier": {
     "listingId": "1005009888250250",
     "url": "https://www.aliexpress.com/item/1005009888250250.html",
@@ -1784,7 +1835,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 162,
     "shippingCents": 0,
@@ -1793,16 +1844,28 @@
     "dutiesCents": 28,
     "feeCents": 59,
     "returnsReserveCents": 100,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005009888250250.html",
      "https://www.chartbuy.com/products/2-3pcs-cute-cartoon-desktop-cable-organizer-managers-self-ad-1005009888250250-12000050485755296"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/14AbJ19d40ts4SFbif7kc0E",
+     "active": true,
+     "liveMode": true,
+     "productId": "cableclip-cable-organizer",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB2oGz3eX0vCtEWHoYjgSX"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Desk & Cable Management",
     "use": "Keeping charging cables, earphone cords, and data cables parked on a desk or nightstand",
@@ -1832,6 +1895,11 @@
       "The pinned SKU is the 3-pack. The listing also sells a 2-pack; this is the three-clip set."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   },
   {
@@ -1839,8 +1907,8 @@
    "name": "BrushBox Covered Toothbrush Holder, 4-Pack",
    "room": "cleaning",
    "retailCents": 999,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/fZu8wP60Seki84R1HF7kc0F",
+   "status": "approved",
    "supplier": {
     "listingId": "1005009050591924",
     "url": "https://www.aliexpress.com/item/1005009050591924.html",
@@ -1871,7 +1939,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 259,
     "shippingCents": 0,
@@ -1880,16 +1948,28 @@
     "dutiesCents": 52,
     "feeCents": 59,
     "returnsReserveCents": 100,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005009050591924.html",
      "https://www.chartbuy.com/products/2-3-4pcs-wall-mounted-toothbrush-holder-dustproof-toothbrush-1005009050591924-12000061436892770"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/fZu8wP60Seki84R1HF7kc0F",
+     "active": true,
+     "liveMode": true,
+     "productId": "brushbox-toothbrush-holder",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB2uGz3eX0vCtEeW0Lbt5g"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Bathroom Organization",
     "use": "Covered wall-mounted storage for standard and electric toothbrushes",
@@ -1919,6 +1999,11 @@
       "The pinned SKU is the 4-pack of holders. The listing states no drain feature, and we do not claim one."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   },
   {
@@ -1926,8 +2011,8 @@
    "name": "ShowerShelf No-Drill Bathroom Shelves, 3-Pack",
    "room": "cleaning",
    "retailCents": 999,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/cNi7sL0Gy6RQbh39a77kc0G",
+   "status": "approved",
    "supplier": {
     "listingId": "1005011781181953",
     "url": "https://www.aliexpress.com/item/1005011781181953.html",
@@ -1962,7 +2047,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 192,
     "shippingCents": 0,
@@ -1971,16 +2056,28 @@
     "dutiesCents": 34,
     "feeCents": 59,
     "returnsReserveCents": 100,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005011781181953.html",
      "https://www.chartbuy.com/products/1-2-3pcs-plastic-bathroom-shelves-kitchen-storage-organizer--1005011781181953-12000056541086944"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/cNi7sL0Gy6RQbh39a77kc0G",
+     "active": true,
+     "liveMode": true,
+     "productId": "showershelf-bathroom-shelf",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB2zGz3eX0vCtEkPSlE2pB"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Bathroom Organization",
     "use": "No-drill shelf storage for shampoo, soap, and shower supplies; also works in the kitchen",
@@ -2010,6 +2107,11 @@
       "The pinned SKU is the 3-pack. The listing also sells 1- and 2-packs; this set is three shelves."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   },
   {
@@ -2017,8 +2119,8 @@
    "name": "UnderSink Pull-Out Storage Rack",
    "room": "kitchen",
    "retailCents": 1299,
-   "checkoutUrl": null,
-   "status": "review",
+   "checkoutUrl": "https://buy.stripe.com/4gM5kD0Gya42fxjbif7kc0H",
+   "status": "approved",
    "supplier": {
     "listingId": "1005009874288209",
     "url": "https://www.aliexpress.com/item/1005009874288209.html",
@@ -2053,7 +2155,7 @@
     ]
    },
    "evidence": {
-    "paymentPageCheckedAt": null,
+    "paymentPageCheckedAt": "2026-12-02",
     "stock": "in_stock",
     "unitCostCents": 507,
     "shippingCents": 0,
@@ -2062,16 +2164,28 @@
     "dutiesCents": 101,
     "feeCents": 68,
     "returnsReserveCents": 130,
-    "rights": null,
+    "rights": "confirmed",
     "fulfillment": "confirmed",
     "verifiedAt": "2026-12-02T10:21:00Z",
     "sourceRefs": [
      "https://www.aliexpress.com/item/1005009874288209.html",
      "https://www.chartbuy.com/products/double-layer-pull-out-kitchen-storage-rack-non-slip-and-stab-1005009874288209-12000050444351584"
     ],
-    "payment": null
+    "payment": {
+     "url": "https://buy.stripe.com/4gM5kD0Gya42fxjbif7kc0H",
+     "active": true,
+     "liveMode": true,
+     "productId": "undersink-pullout-rack",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiB33Gz3eX0vCtEcO3HWrJ6"
+    }
    },
-   "approval": null,
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
+   },
    "presentation": {
     "category": "Kitchen Storage",
     "use": "Two-tier pull-out storage under kitchen and bathroom sinks and on countertops",
@@ -2101,6 +2215,11 @@
       "The supplier does not state a maximum weight capacity, so load it with typical cleaning supplies rather than heavy bulk containers."
      ]
     ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T10:48:02Z"
    }
   }
  ]

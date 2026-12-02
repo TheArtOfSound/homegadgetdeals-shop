@@ -12,6 +12,8 @@ const privateIds=ledger.products.filter(p=>!visible.includes(p));
 const origin="https://shop.homegadgetdeals.com",preview="https://qa.homegadgetdeals.pages.dev";
 const request=(host,path,options)=>worker.fetch(new Request(host+path,options),{});
 let checked=0;
+const bodies=new Map();
+const allowedUrls=new Set(ledger.products.map(p=>p.checkoutUrl).filter(Boolean));
 for(const host of [origin,preview]){
  for(const path of ["/",...visible.map(p=>"/guides/"+p.id+"/")]){
   const res=await request(host,path);
@@ -20,7 +22,8 @@ for(const host of [origin,preview]){
   assert.ok(res.headers.get("x-hgd-release"));
   assert.equal(Boolean(res.headers.get("x-robots-tag")),host===preview);
   const body=await res.text();
-  assert.doesNotMatch(body,/<a\b[^>]*href="https:\/\/buy\.stripe\.com/i);
+  bodies.set(host+path,body);
+  for(const m of body.matchAll(/<a\b[^>]*href="(https:\/\/buy\.stripe\.com[^"]*)"/gi))assert.ok(allowedUrls.has(m[1]),"Unlisted checkout link: "+m[1]);
   assert.doesNotMatch(body,/QA fixture: Cable organizer/);
   if(path!=="/")assert.match(body,/id="purchase-panel"/);
   else {
@@ -54,6 +57,10 @@ for(const path of ["/art/house-arrival-v1.jpg","/art/house-arrival-small-v1.jpg"
  else assert.equal(String.fromCharCode(...bytes.slice(0,4)),"wOF2");
  checked++;
 }
+const saleApprovedIds=["sunset-lamp","spinscrub-pro","drydeck-faucet-mat","sinkcaddy-pro",...ledger.products.filter(p=>p.status==="approved").map(p=>p.id)];
+const homeBody=bodies.get(origin+"/");
+for(const id of saleApprovedIds){const p=ledger.products.find(x=>x.id===id);assert.ok(homeBody.includes('href="'+p.checkoutUrl+'"'),"Homepage buy link missing: "+id);assert.ok(bodies.get(origin+"/guides/"+id+"/").includes('href="'+p.checkoutUrl+'"'),"Guide buy link missing: "+id);}
+for(const p of visible.filter(p=>!saleApprovedIds.includes(p.id)))assert.ok(!bodies.get(origin+"/guides/"+p.id+"/").includes('href="'+p.checkoutUrl+'"'),"Buy link must stay off: "+p.id);
 assert.equal((await request(origin,"/api/cart/preview-quote",{method:"POST"})).status,404);
 assert.equal((await request(origin,"/api/cart/test-checkout",{method:"POST"})).status,404);
 console.log("Worker response smoke checks passed:",checked,"HTML/asset responses plus sitemap, robots, QA and payment isolation.");

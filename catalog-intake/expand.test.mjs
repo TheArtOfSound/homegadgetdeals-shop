@@ -8,8 +8,9 @@ const read=p=>readFileSync(new URL(p,import.meta.url),"utf8");
 const worker=read("../pages-release.mjs"),html=read("../index.html"),ledger=JSON.parse(read("./products.json"));
 const now=Date.parse("2026-11-29T00:00:00Z");
 function fixture(i){return {id:"test-expansion-"+i,name:"Synthetic internal test "+i,room:"entryway",retailCents:1099,checkoutUrl:null,status:"review",supplier:{listingId:String(9000000000000+i),url:"https://www.aliexpress.com/item/"+(9000000000000+i)+".html",seller:"TEST ONLY",variant:"Test",variantPinned:true,photos:[{url:"https://ae-pic-a1.aliexpress-media.com/kf/TEST-"+i+".jpg",alt:"Synthetic test only"}]},evidence:{rights:"confirmed",verifiedAt:"2026-11-28",sourceRefs:["https://example.invalid/test"]},publication:{state:"reviewed",reviewer:"Synthetic test",at:"2026-11-28"},presentation:{category:"Test",use:"Test",fit:"Test",limit:"Test",spec:"Test",intro:"Test",title:"Test",different:"Test",related:"doorpocket-organizer",fieldNotes:["Test","Test","Test"],sections:[["Test","Test"],["Test","Test"],["Test","Test"]]}}}
-const withItems=(...items)=>({...ledger,products:[...ledger.products,...items]});
-test("baseline source unchanged with no reviewed additions",()=>{const x=expandCatalog(worker,html,ledger,now);assert.equal(x.worker,worker);assert.equal(x.html,html)});
+const baseLedger={...ledger,products:ledger.products.map(p=>{const q={...p};delete q.publication;return q})};
+const withItems=(...items)=>({...baseLedger,products:[...baseLedger.products,...items]});
+test("baseline source unchanged with no reviewed additions",()=>{const x=expandCatalog(worker,html,baseLedger,now);assert.equal(x.worker,worker);assert.equal(x.html,html)});
 test("drafts stay private",()=>{const p=fixture(1);delete p.publication;const x=expandCatalog(worker,html,withItems(p),now);assert.equal(x.html,html);assert.equal(x.worker,worker)});
 test("fail closed on missing rights, stale evidence, duplicate variant and invalid photo host",()=>{
  for(const edit of [p=>p.evidence.rights=null,p=>p.evidence.verifiedAt="2020-01-01",p=>p.supplier.photos[0].url="https://example.invalid/p.jpg"]){const p=fixture(1);edit(p);assert.throws(()=>expandCatalog(worker,html,withItems(p),now))}

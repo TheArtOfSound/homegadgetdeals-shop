@@ -43,7 +43,7 @@ export function expandCatalog(worker,html,ledger,now=Date.now()){
   (roomAdditions[room]??=[]).push(p.id);fallbacks[first.url]=s.photos.slice(1);
  }
  if(!cards.length)return {worker,html,count:existing.size,added:[]};
- if(!worker.includes("const approvedForSale = Object.freeze({});"))throw Error("Live-sale gate changed");
+ if(!worker.includes("const approvedForSale = Object.freeze({"))throw Error("Live-sale gate changed");
  for(const [name,entry] of Object.entries(entries))worker=once(worker,entry.raw,"const "+name+" = "+json(entry.value)+";");
  for(const [room,ids] of Object.entries(roomAdditions)){
   const line=worker.split("\n").find(l=>l.startsWith(room+":{")),match=line?.match(/slugs:(\[[^\]]*\])/);

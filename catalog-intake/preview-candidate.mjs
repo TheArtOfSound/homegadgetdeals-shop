@@ -25,7 +25,7 @@ export function previewCandidate(worker,html,p){
  if(!line)throw Error("Room missing");
  const match=line.match(/slugs:(\[[^\]]*\])/);if(!match)throw Error("Room membership missing");
  worker=replaceOnce(worker,line,line.replace(match[1],safeJson([...JSON.parse(match[1]),id])));
- if(!worker.includes("const approvedForSale = Object.freeze({});"))throw Error("Sale gate missing");
+ if(!worker.includes("const approvedForSale = Object.freeze({"))throw Error("Sale gate missing");
  // Deliberately do not add showroom markers: geometry must be reviewed separately.
  // Return only isolated HTML fragments, not a deployable worker or public manifest.
  const source=worker.replace('"__HGD_CATALOG_HTML__"',()=>safeJson(html)).replace('"__HGD_EDITORIAL_ASSETS__"',"{}").replace('"__HGD_RELEASE_SHA__"','"qa-only"').replace("export default {","const app = {");

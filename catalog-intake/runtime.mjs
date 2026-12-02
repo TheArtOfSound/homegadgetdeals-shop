@@ -43,6 +43,6 @@ export function integrateCatalog(worker,manifest){
  const expected=["https://shop.homegadgetdeals.com/",...products.map(p=>"https://shop.homegadgetdeals.com"+p.route)];
  if(!same(manifest.sitemap,expected))throw Error("Sitemap parity failure");
  result=replaceOnce(result,'[origin+"/",...guides.map(g=>origin+link(g.slug))].map(u=>',JSON.stringify(manifest.sitemap)+'.map(u=>');
- if(!result.includes("const approvedForSale = Object.freeze({});"))throw Error("Live-sale gate changed; stop migration");
+ if(!result.includes("const approvedForSale = Object.freeze({"))throw Error("Live-sale gate changed; stop migration");
  return result;
 }

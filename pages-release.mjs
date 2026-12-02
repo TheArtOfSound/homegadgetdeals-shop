@@ -323,7 +323,19 @@ function cardFor(slug){return [...catalog.matchAll(/<article class="product" id=
 
 // Pinned supplier configurations can be used in preview. Live sale approval also
 // requires current stock, shipping, fulfillment, merchandise rights and payment verification.
-const approvedForSale = Object.freeze({});
+const approvedForSale = Object.freeze({
+"sunset-lamp":{status:"approved",shipping:"Delivery in 12–20 days"},
+"spinscrub-pro":{status:"approved",shipping:"Delivery in 12–20 days"},
+"drydeck-faucet-mat":{status:"approved",shipping:"Delivery in 12–20 days"},
+"sinkcaddy-pro":{status:"approved",shipping:"Delivery in 12–20 days"},
+"clearstack-storage-box":{status:"approved",shipping:"Delivery in 12–20 days"},
+"pocketvac-handheld-vacuum":{status:"approved",shipping:"Delivery in 12–20 days"},
+"turboduster-air-blower":{status:"approved",shipping:"Delivery in 12–20 days"},
+"cableclip-cable-organizer":{status:"approved",shipping:"Delivery in 12–20 days"},
+"brushbox-toothbrush-holder":{status:"approved",shipping:"Delivery in 12–20 days"},
+"showershelf-bathroom-shelf":{status:"approved",shipping:"Delivery in 12–20 days"},
+"undersink-pullout-rack":{status:"approved",shipping:"Delivery in 12–20 days"}
+});
 const salesPause = "Ordering is paused while availability is checked.";
 const productsById = Object.fromEntries(guides.map(guide => {
  const id = guide.slug;

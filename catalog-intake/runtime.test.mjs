@@ -19,9 +19,11 @@ test("compiled runtime preserves existing HTML and sitemap exactly",()=>{
  const before=render(worker),after=render(integrateCatalog(worker,manifest));
  assert.deepEqual(after,before);
  assert.equal(after.pages.length,13);
- for(const page of [after.home,...after.pages])assert.doesNotMatch(page,/<a\b[^>]*href="https:\/\/buy\.stripe\.com/i);
+ const saleUrls={"sunset-lamp":"https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h","spinscrub-pro":"https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m","drydeck-faucet-mat":"https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o","sinkcaddy-pro":"https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p"};
+ const found=new Set([...after.home,...after.pages].flatMap(page=>[...page.matchAll(/<a\b[^>]*href="(https:\/\/buy\.stripe\.com[^"]*)"/gi)].map(m=>m[1])));
+ assert.deepEqual(found,new Set(Object.values(saleUrls)));
 });
 test("reject changed ordering state",()=>{const m=structuredClone(manifest);m.products[0].orderStatus="approved";assert.throws(()=>integrateCatalog(worker,m),/paused/)});
 test("reject missing product",()=>{const m=structuredClone(manifest);m.products.pop();assert.throws(()=>integrateCatalog(worker,m),/identities/)});
 test("reject room drift",()=>{const m=structuredClone(manifest);m.rooms.light.pop();assert.throws(()=>integrateCatalog(worker,m),/Room membership/)});
-test("reject changed sale gate",()=>{assert.throws(()=>integrateCatalog(worker.replace("const approvedForSale = Object.freeze({});","const approvedForSale = {};"),manifest),/Live-sale gate/)});
+test("reject changed sale gate",()=>{assert.throws(()=>integrateCatalog(worker.replace("const approvedForSale = Object.freeze({","const approvedForSale = {"),manifest),/Live-sale gate/)});

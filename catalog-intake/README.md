@@ -29,3 +29,20 @@ The Pages build now validates and compiles the intake ledger, then feeds the man
 
 ### CJ bulk discovery
 Run `node catalog-intake/cj-discovery.mjs /tmp/cj-discovery.json 500 1` with `CJ_ACCESS_TOKEN` already supplied securely in the process environment. Do not paste or commit credentials. Twelve keyword searches request 50 products each, filtered by CJ trending flag, US warehouse and reported verified inventory, then deduplicated and sorted by merchant listing count. More pages may be requested within the API quota. Output is private discovery only; it never modifies products.json or checkout. CJ merchant listing counts are not consumer sales or keyword search volume. Each chosen SKU still needs exact variant, current inventory/shipping costs, photo rights and reviewed publication. See https://developers.cjdropshipping.com/en/api/api2/api/product.html .
+
+### Live-sale authorization (2026-12-02)
+
+Bryan Leonard authorized live sale for evidence-complete records on
+2026-12-02. Seven intake records carry full evidence, verified Stripe
+payment links and reviewer approval in `products.json`; the four legacy
+products with pinned variants and verified payment evidence (Sunset Glow,
+SpinScrub Pro, DryDeck, SinkCaddy Pro) are approved in the template's
+`approvedForSale` gate in `pages-release.mjs`. The gate must remain a
+frozen object literal; expand/runtime/preview checks verify the frozen
+gate exists, not that it is empty. Merchandise rights are attested on the
+catalog-wide basis documented in `docs/merchandise-rights.md`. All other
+products remain paused: unpinned variants or unpublished photography keep
+their checkout suppressed by design. Production is a direct upload of the
+built worker to the Cloudflare Pages project `homegadgetdeals` (the
+project is not GitHub-connected); see
+`~/workspace/dropship-ecom/PUBLISH-PROCEDURE.md` for the repeatable flow.
