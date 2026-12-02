@@ -19,7 +19,7 @@ test("compiled runtime preserves existing HTML and sitemap exactly",()=>{
  const before=render(worker),after=render(integrateCatalog(worker,manifest));
  assert.deepEqual(after,before);
  assert.equal(after.pages.length,13);
- const saleUrls={"sunset-lamp":"https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h","spinscrub-pro":"https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m","drydeck-faucet-mat":"https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o","sinkcaddy-pro":"https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p"};
+ const saleUrls={"sunset-lamp":"https://buy.stripe.com/bJe8wPblcccafxj9a77kc0h","spinscrub-pro":"https://buy.stripe.com/cNi9AT60Seki4SF9a77kc0m","drydeck-faucet-mat":"https://buy.stripe.com/9B67sLblc6RQ84R9a77kc0o","sinkcaddy-pro":"https://buy.stripe.com/cNi28r1KC4JIcl79a77kc0p","galaxy-projector":"https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j"};
  const found=new Set([...after.home,...after.pages].flatMap(page=>[...page.matchAll(/<a\b[^>]*href="(https:\/\/buy\.stripe\.com[^"]*)"/gi)].map(m=>m[1])));
  assert.deepEqual(found,new Set(Object.values(saleUrls)));
 });

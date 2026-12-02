@@ -95,22 +95,57 @@
    "room": "lighting",
    "retailCents": 1499,
    "checkoutUrl": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
-   "status": "candidate",
-   "supplier": null,
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256808219711202",
+    "url": "https://www.aliexpress.com/item/3256808219711202.html",
+    "seller": "Stone's Store",
+    "variant": "Starry Sky No Remote",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4acecd0a4f0c4b9d88b60e323661c2016.jpg",
+      "alt": "Supplier gallery: Galaxy star projector with remote"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4dee4c1623b3449899e1c799df730a17F.jpg",
+      "alt": "Supplier gallery: Galaxy projector star field effect"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a0f70b8ad6d438b8bc4a7e560d812f0Q.jpg",
+      "alt": "Supplier gallery: Galaxy projector on a surface"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S089acc40853a4c56b4236194a3736d5f3.jpg",
+      "alt": "Supplier gallery: Galaxy projector nebula effect"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S092ecb832e864fb58f6608611fe8a7d9Q.jpg",
+      "alt": "Supplier gallery: Galaxy projector lighting effect"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fb4abd0609c48ed8d7cc533f3f45f4f1.jpg",
+      "alt": "Supplier gallery: Galaxy projector detail"
+     }
+    ]
+   },
    "evidence": {
-    "paymentPageCheckedAt": "2026-11-28",
-    "stock": null,
-    "unitCostCents": null,
-    "shippingCents": null,
-    "shippingMinDays": null,
-    "shippingMaxDays": null,
-    "dutiesCents": null,
-    "feeCents": null,
-    "returnsReserveCents": null,
-    "rights": null,
-    "fulfillment": null,
-    "verifiedAt": null,
-    "sourceRefs": [],
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 299,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 75,
+    "feeCents": 73,
+    "returnsReserveCents": 150,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256808219711202.html",
+     "https://dipscout.com/product/galaxy-projector-rgb-star-projector-usb-powered-remote-control-night-light-lamp-for-birthd-i3256808219711202"
+    ],
     "payment": {
      "url": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
      "active": true,
@@ -122,7 +157,15 @@
      "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1Ug2RkGz3eX0vCtE5YGX5cbp"
     }
    },
-   "approval": null
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
   },
   {
    "id": "mini-humidifier",
@@ -636,7 +679,7 @@
     "use": "Group several existing hangers on a single hanging organizer.",
     "fit": "Closets with limited horizontal rail space.",
     "limit": "Check available vertical clearance and avoid heavy garments until load capacity is verified.",
-    "spec": "Supplier describes polypropylene; approximately 33.5 × 1.6 × 17.5 cm; one white organizer.",
+    "spec": "Supplier describes polypropylene; approximately 33.5 \u00d7 1.6 \u00d7 17.5 cm; one white organizer.",
     "intro": "A nine-slot organizer for grouping hangers together on a closet rail.",
     "title": "Nine-slot hanger organizer: fit and configuration",
     "different": "Groups existing hangers rather than replacing them.",
@@ -804,7 +847,7 @@
     "use": "Compact screen-cleaning device with a spray and wipe surface.",
     "fit": "Users seeking a pocket-size device care tool.",
     "limit": "Check device manufacturer cleaning instructions and confirm whether liquid is included.",
-    "spec": "Supplier describes 9 × 2.7 cm body and 10 ml capacity; black without shell variant selected.",
+    "spec": "Supplier describes 9 \u00d7 2.7 cm body and 10 ml capacity; black without shell variant selected.",
     "intro": "A compact screen cleaning tool combining a wiping surface and spray container.",
     "title": "Pocket screen cleaning tool: configuration and compatibility",
     "different": "Compact integrated container rather than a standalone cloth.",
@@ -821,7 +864,7 @@
      ],
      [
       "Compatibility",
-      "Follow the device manufacturer’s approved cleaning process."
+      "Follow the device manufacturer\u2019s approved cleaning process."
      ],
      [
       "Contents",
@@ -2220,6 +2263,1046 @@
     "state": "reviewed",
     "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
     "at": "2026-12-02T10:48:02Z"
+   }
+  },
+  {
+   "id": "moonbeam-scene-projector",
+   "name": "MoonBeam Rotatable Scene Projector",
+   "room": "lighting",
+   "retailCents": 1299,
+   "checkoutUrl": "https://buy.stripe.com/aFa6oH9d48ZY5WJ1HF7kc0I",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256810146049791",
+    "url": "https://www.aliexpress.com/item/3256810146049791.html",
+    "seller": "Stone's Store",
+    "variant": "10 Modes - Planetary",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa636808cf95a4a62b0f864a7f2d24848T.jpg",
+      "alt": "Supplier gallery: MoonBeam projector with rotating scene projection"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf896c7b61e534c4ea1ed407c8cc40d25f.jpg",
+      "alt": "Supplier gallery: MoonBeam projected scene on a wall"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b2d59d60e6844118f56db4332020bddW.jpg",
+      "alt": "Supplier gallery: MoonBeam projector on a table"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S10370ce7eccf4c589591753474b09acbB.jpg",
+      "alt": "Supplier gallery: MoonBeam ceiling projection"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3758a207b94047f09b85775df41b506cu.jpg",
+      "alt": "Supplier gallery: MoonBeam projector detail"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 163,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 47,
+    "feeCents": 68,
+    "returnsReserveCents": 130,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256810146049791.html",
+     "https://www.chartbuy.com/products/usb-projector-light-halloween-moon-lamp-christmas-holiday-ni-1005010332364543-12000052000911848"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/aFa6oH9d48ZY5WJ1HF7kc0I",
+     "active": true,
+     "liveMode": true,
+     "productId": "moonbeam-scene-projector",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCu6Gz3eX0vCtE1QerdWMU"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Ambient lighting",
+    "use": "Rotating projected scenes for walls and ceilings",
+    "fit": "A wall or ceiling with a clear projection path, in a room that can go dim",
+    "limit": "Decorative projection only, not a task light; the pinned SKU is the 10 Modes - Planetary scene set",
+    "spec": "USB powered, rotatable projection head, 10-mode planetary scene set",
+    "intro": "A small USB projector that throws rotating planetary scenes across a wall or ceiling, turning a plain room into the backdrop.",
+    "title": "MoonBeam Rotatable Scene Projector: Rotating Planetary Scenes for Walls and Ceilings",
+    "different": "Unlike a static lamp, the projection rotates, so the scene moves slowly instead of sitting still.",
+    "related": "sunset-lamp",
+    "fieldNotes": [
+     "The ceiling becomes the screen.",
+     "A dim room with a clear wall or ceiling path for the projection.",
+     "Decorative effect only; keep a real lamp for reading and tasks."
+    ],
+    "sections": [
+     [
+      "What it projects",
+      "The pinned 10 Modes - Planetary set rotates its scenes slowly across the surface in front of the lens."
+     ],
+     [
+      "Where it works",
+      "Bedrooms, living rooms and party backdrops where the lights can go low and the projection has room to spread."
+     ],
+     [
+      "Before you order",
+      "USB powered; it needs a USB power source nearby. The effect is decorative, not a substitute for room lighting."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "cozystep-slippers",
+   "name": "CozyStep Fluffy Cross-Strap Slippers",
+   "room": "bedroom",
+   "retailCents": 1299,
+   "checkoutUrl": "https://buy.stripe.com/14AdR9dtk6RQgBnfyv7kc0J",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256809548828320",
+    "url": "https://www.aliexpress.com/item/3256809548828320.html",
+    "seller": "Shop1104650593 Store",
+    "variant": "Beige, 38-39 (US 8)",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d146a28af164902afc83de3a32a7df4T.jpg",
+      "alt": "Supplier gallery: CozyStep fluffy cross-strap slippers"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1b4a4a019e542ebb6cb39ce71a6d801s.jpg",
+      "alt": "Supplier gallery: CozyStep slippers worn indoors"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scd61f69598a6417b9774d40df54f2800d.jpg",
+      "alt": "Supplier gallery: CozyStep plush upper detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S853dbe84f6d348d3a4dd997e80017497k.jpg",
+      "alt": "Supplier gallery: CozyStep pair from above"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1a96bca0f36249a7bb3bfa2beab32618l.jpg",
+      "alt": "Supplier gallery: CozyStep sole and profile"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 488,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 159,
+    "feeCents": 68,
+    "returnsReserveCents": 130,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256809548828320.html",
+     "https://www.chartbuy.com/products/women-s-fluffy-cross-strap-fur-slippers-lightweight-soft-war-1005009735143072-12000049990303972"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/14AdR9dtk6RQgBnfyv7kc0J",
+     "active": true,
+     "liveMode": true,
+     "productId": "cozystep-slippers",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCuAGz3eX0vCtE2wQiQAWE"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Comfort",
+    "use": "Warm plush house slippers for indoor floors",
+    "fit": "Indoor use on hard floors or carpet; the pinned SKU is Beige in size 38-39 (US 8)",
+    "limit": "Sold as one pair in Beige, size 38-39 (US 8) only; indoor use, not outdoor footwear",
+    "spec": "Plush faux-fur cross straps, flat lightweight sole, slip-on slide",
+    "intro": "Soft, warm cross-strap slippers with a plush faux-fur upper, made for cold floors and slow mornings.",
+    "title": "CozyStep Fluffy Cross-Strap Slippers: Warm Plush Slides for Indoor Floors",
+    "different": "The cross-strap plush upper wraps more of the foot than a thin hotel-style slipper, so they stay warm and stay on.",
+    "related": "dreamlight-sleep-mask",
+    "fieldNotes": [
+     "Warmth you put on at the door of the bedroom.",
+     "Cold hard floors in autumn and winter, or a cozy gift under 30 dollars.",
+     "One pair, Beige, size 38-39 (US 8); check the size before ordering."
+    ],
+    "sections": [
+     [
+      "What they feel like",
+      "A plush faux-fur upper over a flat, lightweight sole: soft on the foot, quiet on hard floors."
+     ],
+     [
+      "Where they work",
+      "Around the house in the cold months: bedroom, bathroom runs, and kitchen trips on indoor floors."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is Beige in size 38-39 (US 8), one pair. Indoor use only; they are not outdoor shoes."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "solarglow-string-lights",
+   "name": "SolarGlow Solar Fairy String Lights",
+   "room": "lighting",
+   "retailCents": 1299,
+   "checkoutUrl": "https://buy.stripe.com/eVqfZh1KCfom2Kxfyv7kc0K",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256809923254053",
+    "url": "https://www.aliexpress.com/item/3256809923254053.html",
+    "seller": "Stone's Store",
+    "variant": "Warm, 33M 300 LED",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf7984549f1364f1c89953b3e6cd818627.jpg",
+      "alt": "Supplier gallery: SolarGlow string lights lit at dusk"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S30892d03d23f4b7ba850379564dea4baz.jpg",
+      "alt": "Supplier gallery: SolarGlow string lights on a tree"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S564f5374015e45a18bf62b39fef43d18P.jpg",
+      "alt": "Supplier gallery: SolarGlow solar panel and string"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S53bd259242ff4f2dad04abb07decb8e8d.jpg",
+      "alt": "Supplier gallery: SolarGlow string lights along a fence"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8372a086f9314bb295ec243404013639s.jpg",
+      "alt": "Supplier gallery: SolarGlow warm LED detail"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 155,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 27,
+    "feeCents": 68,
+    "returnsReserveCents": 130,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256809923254053.html",
+     "https://www.chartbuy.com/products/outdoor-solar-power-string-lights-led-solar-fairy-lights-wat-1005010109568805-12000051178886674"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/eVqfZh1KCfom2Kxfyv7kc0K",
+     "active": true,
+     "liveMode": true,
+     "productId": "solarglow-string-lights",
+     "amountCents": 1299,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCuEGz3eX0vCtE05JNCSvC"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Ambient lighting",
+    "use": "Solar fairy lights for gardens, trees, fences and parties",
+    "fit": "An outdoor spot where the solar panel gets direct sun during the day",
+    "limit": "Solar powered: it charges in sunlight and lights at dusk; the pinned SKU is Warm, 33M with 300 LEDs",
+    "spec": "300 LEDs on a 33M string, warm light, 8 modes, waterproof outdoor string, solar panel",
+    "intro": "A 33-metre string of 300 warm solar LEDs that charges by day and comes on at dusk, with no outlet and no wiring.",
+    "title": "SolarGlow Solar Fairy String Lights: 300 Warm LEDs, Charged by the Sun",
+    "different": "No outlet, no extension cord: the panel charges in daylight and the string lights itself at dusk.",
+    "related": "sunset-lamp",
+    "fieldNotes": [
+     "Dusk is the switch.",
+     "A fence, tree or railing where the panel can sit in direct sun.",
+     "Solar only: a shaded panel means a dim, short night."
+    ],
+    "sections": [
+     [
+      "How it works",
+      "The solar panel charges during the day; at dusk the string switches on across 8 lighting modes."
+     ],
+     [
+      "Where it works",
+      "Gardens, trees, fences, patios and party setups where running power outdoors is a hassle."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is the Warm 33M / 300 LED string. Place the panel in direct sun or the charge will not last the night."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "sinkhook-wall-rack",
+   "name": "SinkHook Stainless Sponge & Board Wall Rack",
+   "room": "kitchen",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/6oUcN59d46RQgBncmj7kc0L",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256807731670836",
+    "url": "https://www.aliexpress.com/item/3256807731670836.html",
+    "seller": "YSCY Life Boutique Store",
+    "variant": "1PC Black",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S695a4583d33146c3bd39019e95ea972ck.jpg",
+      "alt": "Supplier gallery: SinkHook wall rack by a sink"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab996ff1020d4b71abd5d4165471ae54h.jpg",
+      "alt": "Supplier gallery: SinkHook rack holding a sponge"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf93ffa8fffd54e6faf6b10559d8f7fc1C.jpg",
+      "alt": "Supplier gallery: SinkHook rack with chopping board"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9de918c8dba84c12a3f8032cae40953bE.jpg",
+      "alt": "Supplier gallery: SinkHook adhesive mount detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S58840e238220407f990e520f5565a898j.jpg",
+      "alt": "Supplier gallery: SinkHook stainless rack profile"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 133,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 27,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256807731670836.html",
+     "https://www.chartbuy.com/products/kitchen-stainless-steel-sink-cover-sponges-holder-self-adhes-1005007917985588-12000042838916592"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/6oUcN59d46RQgBncmj7kc0L",
+     "active": true,
+     "liveMode": true,
+     "productId": "sinkhook-wall-rack",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCuIGz3eX0vCtEpn9uN5jl"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Kitchen organization",
+    "use": "Self-adhesive wall rack for sponges and a chopping board by the sink",
+    "fit": "A smooth, clean wall or tile surface beside the sink",
+    "limit": "Adhesive mount: needs a smooth surface and cure time; the pinned SKU is 1PC in Black",
+    "spec": "Stainless steel, self-adhesive mount with no drilling, sponge holder with board hook",
+    "intro": "A stainless wall rack that sticks up beside the sink, holding the sponge off the counter and the chopping board upright to dry.",
+    "title": "SinkHook Stainless Sponge & Board Wall Rack: Off the Counter, Next to the Sink",
+    "different": "One adhesive rack replaces the sponge puddle and the board leaning against the faucet.",
+    "related": "sinkcaddy-pro",
+    "fieldNotes": [
+     "Wet tools belong on the wall, not the counter.",
+     "Smooth tile or steel beside the sink, cleaned before sticking.",
+     "Adhesive needs a smooth surface and time to cure before loading."
+    ],
+    "sections": [
+     [
+      "What it holds",
+      "A sponge in the holder and a chopping board on the hook, both upright and draining instead of sitting in sink water."
+     ],
+     [
+      "How it mounts",
+      "Self-adhesive on smooth surfaces: no drilling, no screws. Clean and dry the spot first, then let the adhesive cure."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is 1PC in Black. Adhesive mounts do not hold on rough, painted, or crumbling surfaces."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "spatulaset-silicone-set",
+   "name": "SpatulaSet 6-Piece Silicone Spatula Set",
+   "room": "kitchen",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/bJe4gz1KCfom98V5XV7kc0M",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256806491746894",
+    "url": "https://www.aliexpress.com/item/3256806491746894.html",
+    "seller": "Stone's Store",
+    "variant": "6-piece set, Red",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S20db0857d8f542d98a9c095c32b9e39c7.png",
+      "alt": "Supplier gallery: SpatulaSet six-piece silicone set"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9b5cbe28ae884988b42e5e9870f059d15.jpg",
+      "alt": "Supplier gallery: SpatulaSet spatulas in use"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S70b14445102a4e4d9b8e528bb5092c056.jpg",
+      "alt": "Supplier gallery: SpatulaSet basting brush detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ef02dba7a3e4a5086901b916fae75e8i.jpg",
+      "alt": "Supplier gallery: SpatulaSet jar scraper detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S92703b3f15a54353b3c52e70a4978497o.png",
+      "alt": "Supplier gallery: SpatulaSet handles with hanging loops"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 285,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 78,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256806491746894.html",
+     "https://www.chartbuy.com/products/6-pieces-silicone-spatula-set-food-grade-split-type-heat-res-1005006678061646-12000037991499896"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/bJe4gz1KCfom98V5XV7kc0M",
+     "active": true,
+     "liveMode": true,
+     "productId": "spatulaset-silicone-set",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCuOGz3eX0vCtE2AG7VRML"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Kitchen tools",
+    "use": "Six food-grade silicone spatulas, turners and a basting brush for everyday cooking and baking",
+    "fit": "Non-stick pans and bowls where metal tools would scratch",
+    "limit": "Sold as the 6-piece set in Red; silicone tools, not for open flame",
+    "spec": "Food-grade silicone, split-type heat-resistant heads, hanging loops on handles, 6 pieces",
+    "intro": "Six silicone kitchen workhorses in one set: spatulas and turners for the pan, a jar scraper for the last of the sauce, and a basting brush.",
+    "title": "SpatulaSet 6-Piece Silicone Spatula Set: The Everyday Tools in One Drawer",
+    "different": "One matched set covers folding, flipping, scraping and basting instead of a drawer of mismatched singles.",
+    "related": "chopbox-vegetable-chopper",
+    "fieldNotes": [
+     "Six pieces, one job each.",
+     "Non-stick pans and mixing bowls that metal would scratch.",
+     "Silicone is heat resistant, not flame proof; keep heads off open burners."
+    ],
+    "sections": [
+     [
+      "What is in the set",
+      "Six food-grade silicone pieces: spatulas and turners in working sizes, a jar scraper, and a pastry basting brush, each with a hanging loop."
+     ],
+     [
+      "How they cook",
+      "Soft silicone edges flex into pan corners and bowl curves and will not scratch non-stick coatings."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is the 6-piece set in Red. The listing does not state a temperature figure, so treat them as stovetop tools, not oven tools."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "doughscraper-cutter-set",
+   "name": "DoughScraper Scraper & Cutter Set",
+   "room": "kitchen",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/00wcN54WO6RQetfdqn7kc0N",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256811875393315",
+    "url": "https://www.aliexpress.com/item/3256811875393315.html",
+    "seller": "Stone's Store",
+    "variant": "1 Pack",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S973dc6e5149f4199bc47e3099e07cb15e.jpg",
+      "alt": "Supplier gallery: DoughScraper three-tool set"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa29d8db86ecf47d2957249acc0001df9I.jpg",
+      "alt": "Supplier gallery: DoughScraper bench scraper with scale"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S281e638ef30649aeb5e8c28a8c79c568T.jpg",
+      "alt": "Supplier gallery: DoughScraper bowl scraper in use"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3318e9885d4b472789e74617cd42dc71C.jpg",
+      "alt": "Supplier gallery: DoughScraper pizza cutter detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8755630944134fff9e42f6137cabbcd4K.jpg",
+      "alt": "Supplier gallery: DoughScraper set on a bench"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 271,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 75,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256811875393315.html",
+     "https://www.chartbuy.com/products/dough-scraper-bowl-scraper-bread-cream-cake-pizza-cutter-ben-1005012061708067-12000057416056450"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/00wcN54WO6RQetfdqn7kc0N",
+     "active": true,
+     "liveMode": true,
+     "productId": "doughscraper-cutter-set",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCuTGz3eX0vCtE2bvm5Yph"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Kitchen tools",
+    "use": "Bowl scraper, bench scraper and pizza cutter set for dough and baking prep",
+    "fit": "A home baking bench or counter where dough gets portioned and moved",
+    "limit": "Sold as the 1 Pack set of three tools; blades are sharp, keep out of reach of children",
+    "spec": "Flexible bowl scraper, stainless bench scraper, pizza cutter wheel, measuring scale printed on the bench blade",
+    "intro": "The three tools bakers reach for together: a flexible bowl scraper, a stainless bench scraper with a measuring scale, and a pizza cutter.",
+    "title": "DoughScraper Scraper & Cutter Set: Bowl, Bench and Pizza Tools in One Pack",
+    "different": "The bench blade carries a printed scale, so portioning dough by size stops being guesswork.",
+    "related": "chopbox-vegetable-chopper",
+    "fieldNotes": [
+     "Portion by the scale, not by eye.",
+     "A floured bench and a bowl of dough that needs dividing.",
+     "Three sharp-edged tools; store them dry and out of children's reach."
+    ],
+    "sections": [
+     [
+      "What is in the pack",
+      "A flexible bowl scraper for getting dough out cleanly, a stainless bench scraper for cutting and lifting portions, and a pizza cutter wheel."
+     ],
+     [
+      "How the scale helps",
+      "The bench scraper's printed measuring scale lets you cut even pieces for rolls, buns and pizza bases."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is the 1 Pack three-tool set. Wash and dry the stainless blade after use to keep the edge clean."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "soapdish-wall-dish",
+   "name": "SoapDish No-Drill Wall Soap Dish",
+   "room": "cleaning",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/eVq4gzexoa42bh3gCz7kc0O",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256806808658152",
+    "url": "https://www.aliexpress.com/item/3256806808658152.html",
+    "seller": "Stone's Store",
+    "variant": "Silvery, 1pcs",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S63c346756e2640dc8200af1d01ceb5fbE.png",
+      "alt": "Supplier gallery: SoapDish wall-mounted soap dish"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S644b1d60462940549d373a0b11cc4613i.png",
+      "alt": "Supplier gallery: SoapDish draining tray detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4cc089a4f03e4f0e872bd4f14fb246beZ.png",
+      "alt": "Supplier gallery: SoapDish mounted by a sink"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scee18771cb684ae59cb96ae1b58287a59.png",
+      "alt": "Supplier gallery: SoapDish adhesive mount detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S61e6b737f7f6471e98d12896f09a7e17n.png",
+      "alt": "Supplier gallery: SoapDish with a bar of soap"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 145,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 29,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256806808658152.html",
+     "https://www.chartbuy.com/products/wall-mounted-soap-dish-no-drill-hanging-soap-holder-drainabl-1005006994972904-12000038985392000"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/eVq4gzexoa42bh3gCz7kc0O",
+     "active": true,
+     "liveMode": true,
+     "productId": "soapdish-wall-dish",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCuYGz3eX0vCtEvwTuGvvd"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Bathroom organization",
+    "use": "Wall-mounted draining soap dish for bathroom or kitchen sinks",
+    "fit": "A smooth tile, glass or steel surface next to a sink or shower",
+    "limit": "No-drill adhesive mount on smooth surfaces only; the pinned SKU is Silvery, 1pcs",
+    "spec": "Wall-mounted with no drilling, drainable tray so soap dries between uses, Silvery finish, 1 piece",
+    "intro": "A soap dish that mounts on the wall and drains, so the bar dries between uses instead of dissolving in a puddle.",
+    "title": "SoapDish No-Drill Wall Soap Dish: A Bar That Dries Instead of Dissolving",
+    "different": "The drainable tray is the whole point: a dry bar lasts longer and the sink edge stays clean.",
+    "related": "sinkcaddy-pro",
+    "fieldNotes": [
+     "Dry soap lasts longer.",
+     "Smooth tile or glass beside the sink or in the shower.",
+     "Adhesive mount: rough or painted walls will not hold it."
+    ],
+    "sections": [
+     [
+      "Why draining matters",
+      "A bar sitting in water turns to mush. The tray lets water run off so the bar firms up between uses."
+     ],
+     [
+      "How it mounts",
+      "It hangs on the wall with a no-drill adhesive mount: clean the surface, stick it up, and let it cure before loading."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is Silvery, 1pcs. It needs a smooth surface; it is a soap dish only, not a shelf for bottles."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "puckscreen-espresso",
+   "name": "PuckScreen Espresso Puck Screen",
+   "room": "kitchen",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/00waEX0Gydgecl72LJ7kc0P",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256806541394615",
+    "url": "https://www.aliexpress.com/item/3256806541394615.html",
+    "seller": "Stone's Store",
+    "variant": "58.5mm 0.2mm",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S47401cc5553240f68b548d9f7253da2fF.jpg",
+      "alt": "Supplier gallery: PuckScreen stainless espresso puck screen"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b25516875e24d2b91c5699661bcddd3U.jpg",
+      "alt": "Supplier gallery: PuckScreen mesh detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd43b06b510f0484faf86d8a78fd927a9n.jpg",
+      "alt": "Supplier gallery: PuckScreen in a portafilter"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sed921ea17cd6486fb5d9770332a09cd9X.jpg",
+      "alt": "Supplier gallery: PuckScreen on a coffee puck"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f4e57e60caf4c9d90eab2c69008df95e.jpg",
+      "alt": "Supplier gallery: PuckScreen held for scale"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 149,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 41,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256806541394615.html",
+     "https://www.chartbuy.com/products/stainless-steel-coffee-puck-screen-ultra-fine-mesh-filter-pl-1005006727709367-12000038107498954"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/00waEX0Gydgecl72LJ7kc0P",
+     "active": true,
+     "liveMode": true,
+     "productId": "puckscreen-espresso",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCubGz3eX0vCtEEfNVSpdd"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Coffee & barista",
+    "use": "Reusable stainless puck screen for more even espresso extraction",
+    "fit": "Portafilters that take a 58.5mm screen; check your basket size first",
+    "limit": "The pinned SKU is the 58.5mm / 0.2mm screen, one piece; it will not fit smaller baskets",
+    "spec": "Stainless steel fine mesh, 58.5mm diameter, 0.2mm thickness class, reusable and rinse-clean",
+    "intro": "A fine stainless mesh disc that sits on the coffee puck, spreading brew water evenly and keeping grounds off the shower screen.",
+    "title": "PuckScreen Espresso Puck Screen: Even Water, Cleaner Group Head",
+    "different": "It evens out the water hitting the puck and keeps the shower screen cleaner, shot after shot, with nothing to throw away.",
+    "related": "chopbox-vegetable-chopper",
+    "fieldNotes": [
+     "Even water, cleaner group head.",
+     "A 58.5mm portafilter basket; measure before ordering.",
+     "One size only: 58.5mm does not fit 51mm or 54mm baskets."
+    ],
+    "sections": [
+     [
+      "What it does",
+      "The screen sits on top of the tamped puck and distributes water across the surface instead of letting it channel through one spot."
+     ],
+     [
+      "How you use it",
+      "Drop it on the puck before locking in, pull the shot as usual, then knock it out and rinse it with the puck."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is 58.5mm / 0.2mm, one screen. Measure your basket: smaller portafilters need a different size."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "frothwhisk-milk-frother",
+   "name": "FrothWhisk Electric Milk Frother",
+   "room": "kitchen",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/5kQ00jblcfom1Gt9a77kc0Q",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256806851574978",
+    "url": "https://www.aliexpress.com/item/3256806851574978.html",
+    "seller": "Stone's Store",
+    "variant": "Black",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S715ee163be1f4322b9ab831fb2ee3d78D.jpg",
+      "alt": "Supplier gallery: FrothWhisk electric milk frother"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S002948bdac3c47d4b380b1ee5f2d843aP.jpg",
+      "alt": "Supplier gallery: FrothWhisk frothing milk"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scc073606ce4146d4886f0881204b6fe14.jpg",
+      "alt": "Supplier gallery: FrothWhisk whisk head detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ce2468a335646f09a4006c49fe87aa71.jpg",
+      "alt": "Supplier gallery: FrothWhisk with both heads"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S234c050a8f144290bd5190332dcdbd6cj.jpg",
+      "alt": "Supplier gallery: FrothWhisk charging port detail"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 151,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 42,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256806851574978.html",
+     "https://www.chartbuy.com/products/hot-electric-milk-frother-egg-beater-wireless-type-c-chargin-1005007037889730-12000039179101456"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/5kQ00jblcfom1Gt9a77kc0Q",
+     "active": true,
+     "liveMode": true,
+     "productId": "frothwhisk-milk-frother",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCugGz3eX0vCtEIyLrwI0x"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Coffee & barista",
+    "use": "Rechargeable handheld milk frother and egg beater with two stainless heads",
+    "fit": "Mugs, small pitchers and mixing bowls at a home coffee corner",
+    "limit": "It froths and beats but does NOT heat milk; the pinned SKU is the Black main unit",
+    "spec": "USB Type-C rechargeable, 3 speeds, spring-coil frother head plus balloon whisk head, food-grade stainless shafts",
+    "intro": "A rechargeable handheld frother with two stainless heads: a spring coil for milk foam and a balloon whisk for eggs and batters.",
+    "title": "FrothWhisk Electric Milk Frother: Foam and Whisk in One Rechargeable Wand",
+    "different": "Two swappable heads and three speeds cover lattes, matcha, eggs and dressings with one USB-charged tool.",
+    "related": "chopbox-vegetable-chopper",
+    "fieldNotes": [
+     "Foam in under a minute.",
+     "A mug or small pitcher; it froths cold or warm milk but never heats it.",
+     "Rechargeable by USB Type-C; no batteries to buy."
+    ],
+    "sections": [
+     [
+      "What it does",
+      "The coil head foams milk for coffee drinks; the balloon whisk beats eggs, matcha and light batters. Three speeds cover both."
+     ],
+     [
+      "How it charges",
+      "Wireless and rechargeable over USB Type-C, so it lives in a drawer instead of on a charger base."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is the Black unit. It does not heat milk: warm the milk first if you want a hot drink."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   }
+  },
+  {
+   "id": "lintremover-fabric-shaver",
+   "name": "LintRemover Electric Fabric Shaver",
+   "room": "bedroom",
+   "retailCents": 999,
+   "checkoutUrl": "https://buy.stripe.com/8x214nexob864SFdqn7kc0R",
+   "status": "approved",
+   "supplier": {
+    "listingId": "3256806910700902",
+    "url": "https://www.aliexpress.com/item/3256806910700902.html",
+    "seller": "Stone's Store",
+    "variant": "White main unit",
+    "variantPinned": true,
+    "photos": [
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S99bdcc5e082543ec8b8f54f9c28e18d9p.jpg",
+      "alt": "Supplier gallery: LintRemover electric fabric shaver"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S868f80221292481eb46e636bfebd0a1ep.jpg",
+      "alt": "Supplier gallery: LintRemover shaving a sweater"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa12f2a2a86964a06abad2791ae1ecc12z.jpg",
+      "alt": "Supplier gallery: LintRemover blade and mesh detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8bb7eed4cc014b9ab2f1a351dbd25b505.jpg",
+      "alt": "Supplier gallery: LintRemover LED display detail"
+     },
+     {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1af27c0adfae4858868cfed6c8d14836f.jpg",
+      "alt": "Supplier gallery: LintRemover with USB cable"
+     }
+    ]
+   },
+   "evidence": {
+    "paymentPageCheckedAt": "2026-12-02",
+    "stock": "in_stock",
+    "unitCostCents": 309,
+    "shippingCents": 0,
+    "shippingMinDays": 12,
+    "shippingMaxDays": 20,
+    "dutiesCents": 85,
+    "feeCents": 59,
+    "returnsReserveCents": 100,
+    "rights": "confirmed",
+    "fulfillment": "confirmed",
+    "verifiedAt": "2026-12-02T12:48:07Z",
+    "sourceRefs": [
+     "https://www.aliexpress.com/item/3256806910700902.html",
+     "https://www.chartbuy.com/products/lint-remover-portable-electric-fuzz-pellet-remover-for-cloth-1005007097015654-12000039392227052"
+    ],
+    "payment": {
+     "url": "https://buy.stripe.com/8x214nexob864SFdqn7kc0R",
+     "active": true,
+     "liveMode": true,
+     "productId": "lintremover-fabric-shaver",
+     "amountCents": 999,
+     "currency": "USD",
+     "merchant": "Trend",
+     "sourceRef": "https://api.stripe.com/v1/payment_links/plink_1UiCulGz3eX0vCtEwT9jpCQp"
+    }
+   },
+   "approval": {
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
+   },
+   "presentation": {
+    "category": "Laundry & wardrobe care",
+    "use": "Rechargeable electric fabric shaver that removes pills and fuzz from clothing",
+    "fit": "Sweaters, coats and upholstery that have pilled with wear",
+    "limit": "The pinned SKU is the White main unit with USB cable; test delicate fabrics on a hidden spot first",
+    "spec": "Rotary blades behind a protective mesh, LED battery display, USB rechargeable, lint collection chamber",
+    "intro": "A rechargeable electric shaver for clothes: run it over pilled sweaters and coats and the fuzz collects inside instead of on the fabric.",
+    "title": "LintRemover Electric Fabric Shaver: Pilled Sweaters Look New Again",
+    "different": "The LED display shows the battery, the mesh guard protects the fabric, and the chamber catches the lint as you go.",
+    "related": "dreamlight-sleep-mask",
+    "fieldNotes": [
+     "Pills off, fabric safe.",
+     "Sweaters and coats laid flat on a firm surface.",
+     "Electric shaver, not a sticky roller; keep blades off skin and loose threads."
+    ],
+    "sections": [
+     [
+      "What it does",
+      "Rotary blades behind a protective mesh shear off pills and fuzz balls; the shavings collect in a chamber you empty as you work."
+     ],
+     [
+      "How it charges",
+      "USB rechargeable with an LED battery display, so you know before you start whether it will finish the garment."
+     ],
+     [
+      "Before you order",
+      "The pinned SKU is the White main unit with its USB cable. Work on a flat surface and test delicate knits on a hidden area first."
+     ]
+    ]
+   },
+   "publication": {
+    "state": "reviewed",
+    "reviewer": "Watt (sale approval authorized by Bryan Leonard, 2026-12-02)",
+    "at": "2026-12-02T12:48:07Z"
    }
   }
  ]

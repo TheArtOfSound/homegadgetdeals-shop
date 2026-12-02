@@ -89,15 +89,40 @@
    "price": "14.99",
    "url": "https://buy.stripe.com/6oUfZhdtk6RQ4SF5XV7kc0j",
    "supplierListing": "https://www.aliexpress.com/item/3256808219711202.html",
-   "supplierVariant": "Fulfillment variant not pinned",
-   "photos": [],
-   "status": "blocked_variant_pin_pending",
+   "supplierVariant": "Starry Sky No Remote",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4acecd0a4f0c4b9d88b60e323661c2016.jpg",
+     "alt": "Supplier gallery: Galaxy star projector with remote"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4dee4c1623b3449899e1c799df730a17F.jpg",
+     "alt": "Supplier gallery: Galaxy projector star field effect"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a0f70b8ad6d438b8bc4a7e560d812f0Q.jpg",
+     "alt": "Supplier gallery: Galaxy projector on a surface"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S089acc40853a4c56b4236194a3736d5f3.jpg",
+     "alt": "Supplier gallery: Galaxy projector nebula effect"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S092ecb832e864fb58f6608611fe8a7d9Q.jpg",
+     "alt": "Supplier gallery: Galaxy projector lighting effect"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fb4abd0609c48ed8d7cc533f3f45f4f1.jpg",
+     "alt": "Supplier gallery: Galaxy projector detail"
+    }
+   ],
+   "status": "photos_approved_variant_pinned",
    "supplierListingId": "3256808219711202",
    "supplierSeller": "Stone's Store",
    "supplierCostUSD": "2.99",
-   "variantPinned": false,
-   "publicationApproved": false,
-   "storefrontState": "text_only",
+   "variantPinned": true,
+   "publicationApproved": true,
+   "storefrontState": "published",
    "evidenceHandoff": "Watt, 2026-11-26",
    "permission": "Supplier reuse permission not independently documented",
    "supplierListingTitle": "Galaxy Projector RGB Star Projector USB Powered Remote Control Night Light Lamp for Birthday Gifts Holiday Party Room Decoration",
@@ -722,6 +747,406 @@
    "supplierListingId": "1005009874288209",
    "supplierSeller": "Stone's Store",
    "supplierCostUSD": "5.07",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "moonbeam-scene-projector",
+   "name": "MoonBeam Rotatable Scene Projector",
+   "price": "12.99",
+   "url": "https://buy.stripe.com/aFa6oH9d48ZY5WJ1HF7kc0I",
+   "supplierListing": "https://www.aliexpress.com/item/3256810146049791.html",
+   "supplierVariant": "10 Modes - Planetary",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa636808cf95a4a62b0f864a7f2d24848T.jpg",
+     "alt": "Supplier gallery: MoonBeam projector with rotating scene projection"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf896c7b61e534c4ea1ed407c8cc40d25f.jpg",
+     "alt": "Supplier gallery: MoonBeam projected scene on a wall"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b2d59d60e6844118f56db4332020bddW.jpg",
+     "alt": "Supplier gallery: MoonBeam projector on a table"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S10370ce7eccf4c589591753474b09acbB.jpg",
+     "alt": "Supplier gallery: MoonBeam ceiling projection"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3758a207b94047f09b85775df41b506cu.jpg",
+     "alt": "Supplier gallery: MoonBeam projector detail"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256810146049791",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "1.63",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "cozystep-slippers",
+   "name": "CozyStep Fluffy Cross-Strap Slippers",
+   "price": "12.99",
+   "url": "https://buy.stripe.com/14AdR9dtk6RQgBnfyv7kc0J",
+   "supplierListing": "https://www.aliexpress.com/item/3256809548828320.html",
+   "supplierVariant": "Beige, 38-39 (US 8)",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d146a28af164902afc83de3a32a7df4T.jpg",
+     "alt": "Supplier gallery: CozyStep fluffy cross-strap slippers"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1b4a4a019e542ebb6cb39ce71a6d801s.jpg",
+     "alt": "Supplier gallery: CozyStep slippers worn indoors"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scd61f69598a6417b9774d40df54f2800d.jpg",
+     "alt": "Supplier gallery: CozyStep plush upper detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S853dbe84f6d348d3a4dd997e80017497k.jpg",
+     "alt": "Supplier gallery: CozyStep pair from above"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1a96bca0f36249a7bb3bfa2beab32618l.jpg",
+     "alt": "Supplier gallery: CozyStep sole and profile"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256809548828320",
+   "supplierSeller": "Shop1104650593 Store",
+   "supplierCostUSD": "4.88",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "solarglow-string-lights",
+   "name": "SolarGlow Solar Fairy String Lights",
+   "price": "12.99",
+   "url": "https://buy.stripe.com/eVqfZh1KCfom2Kxfyv7kc0K",
+   "supplierListing": "https://www.aliexpress.com/item/3256809923254053.html",
+   "supplierVariant": "Warm, 33M 300 LED",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf7984549f1364f1c89953b3e6cd818627.jpg",
+     "alt": "Supplier gallery: SolarGlow string lights lit at dusk"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S30892d03d23f4b7ba850379564dea4baz.jpg",
+     "alt": "Supplier gallery: SolarGlow string lights on a tree"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S564f5374015e45a18bf62b39fef43d18P.jpg",
+     "alt": "Supplier gallery: SolarGlow solar panel and string"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S53bd259242ff4f2dad04abb07decb8e8d.jpg",
+     "alt": "Supplier gallery: SolarGlow string lights along a fence"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8372a086f9314bb295ec243404013639s.jpg",
+     "alt": "Supplier gallery: SolarGlow warm LED detail"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256809923254053",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "1.55",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "sinkhook-wall-rack",
+   "name": "SinkHook Stainless Sponge & Board Wall Rack",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/6oUcN59d46RQgBncmj7kc0L",
+   "supplierListing": "https://www.aliexpress.com/item/3256807731670836.html",
+   "supplierVariant": "1PC Black",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S695a4583d33146c3bd39019e95ea972ck.jpg",
+     "alt": "Supplier gallery: SinkHook wall rack by a sink"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab996ff1020d4b71abd5d4165471ae54h.jpg",
+     "alt": "Supplier gallery: SinkHook rack holding a sponge"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf93ffa8fffd54e6faf6b10559d8f7fc1C.jpg",
+     "alt": "Supplier gallery: SinkHook rack with chopping board"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9de918c8dba84c12a3f8032cae40953bE.jpg",
+     "alt": "Supplier gallery: SinkHook adhesive mount detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S58840e238220407f990e520f5565a898j.jpg",
+     "alt": "Supplier gallery: SinkHook stainless rack profile"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256807731670836",
+   "supplierSeller": "YSCY Life Boutique Store",
+   "supplierCostUSD": "1.33",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "spatulaset-silicone-set",
+   "name": "SpatulaSet 6-Piece Silicone Spatula Set",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/bJe4gz1KCfom98V5XV7kc0M",
+   "supplierListing": "https://www.aliexpress.com/item/3256806491746894.html",
+   "supplierVariant": "6-piece set, Red",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S20db0857d8f542d98a9c095c32b9e39c7.png",
+     "alt": "Supplier gallery: SpatulaSet six-piece silicone set"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9b5cbe28ae884988b42e5e9870f059d15.jpg",
+     "alt": "Supplier gallery: SpatulaSet spatulas in use"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S70b14445102a4e4d9b8e528bb5092c056.jpg",
+     "alt": "Supplier gallery: SpatulaSet basting brush detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ef02dba7a3e4a5086901b916fae75e8i.jpg",
+     "alt": "Supplier gallery: SpatulaSet jar scraper detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S92703b3f15a54353b3c52e70a4978497o.png",
+     "alt": "Supplier gallery: SpatulaSet handles with hanging loops"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256806491746894",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "2.85",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "doughscraper-cutter-set",
+   "name": "DoughScraper Scraper & Cutter Set",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/00wcN54WO6RQetfdqn7kc0N",
+   "supplierListing": "https://www.aliexpress.com/item/3256811875393315.html",
+   "supplierVariant": "1 Pack",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S973dc6e5149f4199bc47e3099e07cb15e.jpg",
+     "alt": "Supplier gallery: DoughScraper three-tool set"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa29d8db86ecf47d2957249acc0001df9I.jpg",
+     "alt": "Supplier gallery: DoughScraper bench scraper with scale"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S281e638ef30649aeb5e8c28a8c79c568T.jpg",
+     "alt": "Supplier gallery: DoughScraper bowl scraper in use"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3318e9885d4b472789e74617cd42dc71C.jpg",
+     "alt": "Supplier gallery: DoughScraper pizza cutter detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8755630944134fff9e42f6137cabbcd4K.jpg",
+     "alt": "Supplier gallery: DoughScraper set on a bench"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256811875393315",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "2.71",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "soapdish-wall-dish",
+   "name": "SoapDish No-Drill Wall Soap Dish",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/eVq4gzexoa42bh3gCz7kc0O",
+   "supplierListing": "https://www.aliexpress.com/item/3256806808658152.html",
+   "supplierVariant": "Silvery, 1pcs",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S63c346756e2640dc8200af1d01ceb5fbE.png",
+     "alt": "Supplier gallery: SoapDish wall-mounted soap dish"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S644b1d60462940549d373a0b11cc4613i.png",
+     "alt": "Supplier gallery: SoapDish draining tray detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4cc089a4f03e4f0e872bd4f14fb246beZ.png",
+     "alt": "Supplier gallery: SoapDish mounted by a sink"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scee18771cb684ae59cb96ae1b58287a59.png",
+     "alt": "Supplier gallery: SoapDish adhesive mount detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S61e6b737f7f6471e98d12896f09a7e17n.png",
+     "alt": "Supplier gallery: SoapDish with a bar of soap"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256806808658152",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "1.45",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "puckscreen-espresso",
+   "name": "PuckScreen Espresso Puck Screen",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/00waEX0Gydgecl72LJ7kc0P",
+   "supplierListing": "https://www.aliexpress.com/item/3256806541394615.html",
+   "supplierVariant": "58.5mm 0.2mm",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S47401cc5553240f68b548d9f7253da2fF.jpg",
+     "alt": "Supplier gallery: PuckScreen stainless espresso puck screen"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b25516875e24d2b91c5699661bcddd3U.jpg",
+     "alt": "Supplier gallery: PuckScreen mesh detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd43b06b510f0484faf86d8a78fd927a9n.jpg",
+     "alt": "Supplier gallery: PuckScreen in a portafilter"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sed921ea17cd6486fb5d9770332a09cd9X.jpg",
+     "alt": "Supplier gallery: PuckScreen on a coffee puck"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f4e57e60caf4c9d90eab2c69008df95e.jpg",
+     "alt": "Supplier gallery: PuckScreen held for scale"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256806541394615",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "1.49",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "frothwhisk-milk-frother",
+   "name": "FrothWhisk Electric Milk Frother",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/5kQ00jblcfom1Gt9a77kc0Q",
+   "supplierListing": "https://www.aliexpress.com/item/3256806851574978.html",
+   "supplierVariant": "Black",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S715ee163be1f4322b9ab831fb2ee3d78D.jpg",
+     "alt": "Supplier gallery: FrothWhisk electric milk frother"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S002948bdac3c47d4b380b1ee5f2d843aP.jpg",
+     "alt": "Supplier gallery: FrothWhisk frothing milk"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scc073606ce4146d4886f0881204b6fe14.jpg",
+     "alt": "Supplier gallery: FrothWhisk whisk head detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ce2468a335646f09a4006c49fe87aa71.jpg",
+     "alt": "Supplier gallery: FrothWhisk with both heads"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S234c050a8f144290bd5190332dcdbd6cj.jpg",
+     "alt": "Supplier gallery: FrothWhisk charging port detail"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256806851574978",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "1.51",
+   "variantPinned": true,
+   "publicationApproved": false,
+   "storefrontState": "not_published",
+   "evidenceHandoff": "Watt, 2026-12-02",
+   "permission": "Supplier reuse permission not independently documented",
+   "photoSource": "Exact listing gallery captured from supplier listing mirror and verified HTTP 200 (see SUPPLIER-SHEET.md)"
+  },
+  {
+   "id": "lintremover-fabric-shaver",
+   "name": "LintRemover Electric Fabric Shaver",
+   "price": "9.99",
+   "url": "https://buy.stripe.com/8x214nexob864SFdqn7kc0R",
+   "supplierListing": "https://www.aliexpress.com/item/3256806910700902.html",
+   "supplierVariant": "White main unit",
+   "photos": [
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S99bdcc5e082543ec8b8f54f9c28e18d9p.jpg",
+     "alt": "Supplier gallery: LintRemover electric fabric shaver"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S868f80221292481eb46e636bfebd0a1ep.jpg",
+     "alt": "Supplier gallery: LintRemover shaving a sweater"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa12f2a2a86964a06abad2791ae1ecc12z.jpg",
+     "alt": "Supplier gallery: LintRemover blade and mesh detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8bb7eed4cc014b9ab2f1a351dbd25b505.jpg",
+     "alt": "Supplier gallery: LintRemover LED display detail"
+    },
+    {
+     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1af27c0adfae4858868cfed6c8d14836f.jpg",
+     "alt": "Supplier gallery: LintRemover with USB cable"
+    }
+   ],
+   "status": "publish_ready_pending_review",
+   "supplierListingId": "3256806910700902",
+   "supplierSeller": "Stone's Store",
+   "supplierCostUSD": "3.09",
    "variantPinned": true,
    "publicationApproved": false,
    "storefrontState": "not_published",
