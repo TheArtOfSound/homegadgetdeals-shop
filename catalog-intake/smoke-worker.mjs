@@ -61,6 +61,15 @@ for(const path of ["/art/house-arrival-v1.jpg","/art/house-arrival-small-v1.jpg"
 }
 const saleApprovedIds=["sunset-lamp","spinscrub-pro","drydeck-faucet-mat","sinkcaddy-pro",...ledger.products.filter(p=>p.status==="approved").map(p=>p.id)];
 const homeBody=bodies.get(origin+"/");
+const projectorCard=homeBody.match(/<article class="product" id="galaxy-projector"[\s\S]*?<\/article>/)?.[0];
+const projectorPage=bodies.get(origin+"/guides/galaxy-projector/");
+assert.match(projectorCard, /\$14\.99<\/p><p class="small"><strong>Remote not included\./);
+assert.match(projectorPage, /class="pdp-price-note"><strong>Remote not included\./);
+assert.match(projectorPage, /id="purchase-panel"[\s\S]*?Remote not included\.[\s\S]*?Buy securely/);
+for(const html of [projectorCard,projectorPage]){
+ assert.doesNotMatch(html,/S4dee4c1623b3449899e1c799df730a17F|S089acc40853a4c56b4236194a3736d5f3|USB power · remote<\//);
+}
+
 for(const id of saleApprovedIds){const p=ledger.products.find(x=>x.id===id);assert.ok(homeBody.includes('href="'+p.checkoutUrl+'"'),"Homepage buy link missing: "+id);assert.ok(bodies.get(origin+"/guides/"+id+"/").includes('href="'+p.checkoutUrl+'"'),"Guide buy link missing: "+id);}
 for(const p of visible.filter(p=>!saleApprovedIds.includes(p.id)))assert.ok(!bodies.get(origin+"/guides/"+p.id+"/").includes('href="'+p.checkoutUrl+'"'),"Buy link must stay off: "+p.id);
 assert.equal((await request(origin,"/api/cart/preview-quote",{method:"POST"})).status,404);
