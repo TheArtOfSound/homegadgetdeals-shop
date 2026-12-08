@@ -28,9 +28,12 @@ for(const host of [origin,preview]){
   if(path!=="/")assert.match(body,/id="purchase-panel"/);
   else {
    assert.match(body,/<body class="simple-shop">/);
-   assert.match(body, /Availability varies by product\./);
+   assert.match(body, /The collection is what you can order\./);
    assert.doesNotMatch(body, /Ordering is temporarily paused while supplier availability is checked/);
-   assert.equal([...body.matchAll(/<article class="product" id="([^"]+)"/g)].length,visible.length);
+   const buyableCards=[...body.matchAll(/<article class="product" id="([^"]+)"/g)].length;
+   const heldCards=[...body.matchAll(/<article class="held-product" id="([^"]+)"/g)].length;
+   assert.equal(buyableCards+heldCards,visible.length,"Buyable and held cards cover the visible catalog");
+   assert.ok(heldCards>0,"Paused, unpinned, or photo-less products stay out of the buyable grid");
    assert.match(body,/id="simple-search"/);
    assert.match(body,/id="simple-sort"/);
    assert.match(body,/id="simple-count"/);
@@ -43,7 +46,7 @@ for(const host of [origin,preview]){
  }
  const sitemap=await request(host,"/sitemap.xml");
  assert.equal(sitemap.status,200);
- assert.equal((await sitemap.text()).match(/<loc>/g).length,visible.length+1);
+ assert.equal((await sitemap.text()).match(/<loc>/g).length,visible.length+1+8);
  const robots=await request(host,"/robots.txt");
  assert.match(await robots.text(),host===preview?/Disallow: \//:/Allow: \//);
  assert.equal((await request(host,"/guides/qa-cable-organizer/")).status,404);

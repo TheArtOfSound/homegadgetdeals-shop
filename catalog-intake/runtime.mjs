@@ -42,7 +42,9 @@ export function integrateCatalog(worker,manifest){
  }
  const expected=["https://shop.homegadgetdeals.com/",...products.map(p=>"https://shop.homegadgetdeals.com"+p.route)];
  if(!same(manifest.sitemap,expected))throw Error("Sitemap parity failure");
- result=replaceOnce(result,'[origin+"/",...guides.map(g=>origin+link(g.slug))].map(u=>',JSON.stringify(manifest.sitemap)+'.map(u=>');
+ const policyPaths=["/shipping","/delivery","/returns","/refund-policy","/terms","/policies","/help","/contact"];
+ const published=[expected[0],...policyPaths.map(path=>"https://shop.homegadgetdeals.com"+path),...expected.slice(1)];
+ result=replaceOnce(result,'[origin+"/",...["/shipping","/delivery","/returns","/refund-policy","/terms","/policies","/help","/contact"].map(path=>origin+path),...guides.map(g=>origin+link(g.slug))].map(u=>',JSON.stringify(published)+'.map(u=>');
  if(!result.includes("const approvedForSale = Object.freeze({"))throw Error("Live-sale gate changed; stop migration");
  return result;
 }
