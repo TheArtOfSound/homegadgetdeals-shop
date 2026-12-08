@@ -109,10 +109,12 @@ const styles = `
     .hero { gap: 2rem; }
     h1 { font-size: clamp(2.8rem, 6vw, 4.2rem); }
   }
+  body { overflow-x: clip; }
   @media (max-width: 675px) {
     .hero { grid-template-columns: 1fr; align-items: start; gap: 1.75rem; padding-block: 2.3rem; }
     .notes { grid-template-columns: 1fr; }
-    .nav { gap: .6rem; }
+    .top-inner { flex-wrap: wrap; align-items: flex-start; }
+    .nav { flex-wrap: wrap; gap: .35rem 1rem; width: 100%; }
     .nav .shop-link { padding-inline: .6rem; }
     .top-inner { min-height: 62px; }
     .footer .wrap { flex-direction: column; gap: .45rem; }
@@ -154,6 +156,7 @@ function layout(content, { missing = false } = {}) {
       <nav class="nav" aria-label="Primary">
         <a href="/#guides">Guides</a>
         <a class="shop-link" href="${shop}/">Shop ${arrow}</a>
+        <a href="${shop}/contact">Order support</a>
       </nav>
     </div>
   </header>
@@ -163,7 +166,7 @@ function layout(content, { missing = false } = {}) {
       <span>Home Gadget Deals</span>
       <nav aria-label="Footer">
         <a href="${shop}/">The Everyday House</a>
-        <a href="${shop}/#contact">Order support</a>
+        <a href="${shop}/contact">Order support</a>
       </nav>
     </div>
   </footer>
