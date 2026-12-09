@@ -324,28 +324,28 @@ function cardFor(slug){return [...catalog.matchAll(/<article class="product" id=
 // Pinned supplier configurations can be used in preview. Live sale approval also
 // requires current stock, shipping, fulfillment, merchandise rights and payment verification.
 const approvedForSale = Object.freeze({
-"sunset-lamp":{status:"approved",shipping:"Delivery in 12–20 days"},
-"spinscrub-pro":{status:"approved",shipping:"Delivery in 12–20 days"},
-"drydeck-faucet-mat":{status:"approved",shipping:"Delivery in 12–20 days"},
-"sinkcaddy-pro":{status:"approved",shipping:"Delivery in 12–20 days"},
-"clearstack-storage-box":{status:"approved",shipping:"Delivery in 12–20 days"},
-"pocketvac-handheld-vacuum":{status:"approved",shipping:"Delivery in 12–20 days"},
-"turboduster-air-blower":{status:"approved",shipping:"Delivery in 12–20 days"},
-"cableclip-cable-organizer":{status:"approved",shipping:"Delivery in 12–20 days"},
-"brushbox-toothbrush-holder":{status:"approved",shipping:"Delivery in 12–20 days"},
-"showershelf-bathroom-shelf":{status:"approved",shipping:"Delivery in 12–20 days"},
-"undersink-pullout-rack":{status:"approved",shipping:"Delivery in 12–20 days"},
-"galaxy-projector":{status:"approved",shipping:"Delivery in 12–20 days"},
-"moonbeam-scene-projector":{status:"approved",shipping:"Delivery in 12–20 days"},
-"cozystep-slippers":{status:"approved",shipping:"Delivery in 12–20 days"},
-"solarglow-string-lights":{status:"approved",shipping:"Delivery in 12–20 days"},
-"sinkhook-wall-rack":{status:"approved",shipping:"Delivery in 12–20 days"},
-"spatulaset-silicone-set":{status:"approved",shipping:"Delivery in 12–20 days"},
-"doughscraper-cutter-set":{status:"approved",shipping:"Delivery in 12–20 days"},
-"soapdish-wall-dish":{status:"approved",shipping:"Delivery in 12–20 days"},
-"puckscreen-espresso":{status:"approved",shipping:"Delivery in 12–20 days"},
-"frothwhisk-milk-frother":{status:"approved",shipping:"Delivery in 12–20 days"},
-"lintremover-fabric-shaver":{status:"approved",shipping:"Delivery in 12–20 days"}
+"sunset-lamp":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"spinscrub-pro":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"drydeck-faucet-mat":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"sinkcaddy-pro":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"clearstack-storage-box":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"pocketvac-handheld-vacuum":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"turboduster-air-blower":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"cableclip-cable-organizer":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"brushbox-toothbrush-holder":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"showershelf-bathroom-shelf":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"undersink-pullout-rack":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"galaxy-projector":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"moonbeam-scene-projector":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"cozystep-slippers":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"solarglow-string-lights":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"sinkhook-wall-rack":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"spatulaset-silicone-set":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"doughscraper-cutter-set":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"soapdish-wall-dish":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"puckscreen-espresso":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"frothwhisk-milk-frother":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"},
+"lintremover-fabric-shaver":{status:"approved",shipping:"Estimated U.S. delivery: 12–20 days after handoff to fulfillment"}
 });
 const recordedShippingCents = Object.freeze({
 "galaxy-projector":0,
@@ -483,7 +483,7 @@ function guide(g){
  const sticky=retailer?'<aside class="pdp-purchase-dock" hidden aria-label="Product purchase shortcut"><div><strong>$'+item.price+'</strong><span>'+escape(item.name)+'</span></div><a href="#purchase-panel" class="pdp-dock-cta">Review &amp; buy <span class="ui-arrow" aria-hidden="true"></span></a></aside>':'';
  const variant='<div class="pdp-variant" data-state="'+(evidence?.pinned?'listing':evidence?'confirm':'unpublished')+'"><strong>'+(evidence?.pinned?'Recorded supplier configuration':evidence?'Configuration pending':'Supplier configuration pending')+'</strong><p>'+(evidence?escape(evidence.variant)+'.':'Exact supplier configuration and product photography are pending.')+'</p></div>';
  const alternatives=[g.related,...guides.filter(other=>other.slug!==g.slug&&other.slug!==g.related&&cardFor(other.slug).includes('data-category="'+tone+'"')).map(other=>other.slug)].filter((id,i,all)=>id!==g.slug&&retail[id]&&all.indexOf(id)===i).slice(0,3);
- const alternativeCards=alternatives.map(id=>{const other=productsById[id],photo=other.photos[0],record=other.supplier,state=record?.pinned?"Configuration recorded":record?"Variant confirmation needed":"Photo not published";return '<a class="pdp-alternative" href="'+link(id)+'"><span class="pdp-alt-media">'+(photo?'<img src="'+escape(photo.url)+'" alt="'+escape(photo.alt)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'<span class="pdp-alt-placeholder">Photography not published</span>')+'</span><span class="pdp-alt-copy"><small>'+(id===g.related?"ALTERNATIVE":"RELATED PRODUCT")+'</small><strong>'+escape(other.name)+'</strong><span class="pdp-alt-status">'+state+'</span><span class="pdp-alt-price">$'+other.price+' <span aria-hidden="true">→</span></span></span></a>'}).join("");
+ const alternativeCards=alternatives.map(id=>{const other=productsById[id],photo=other.photos[0],record=other.supplier,state=record?.pinned?"Configuration recorded":record?"Variant confirmation needed":"Photo not published";return '<a class="pdp-alternative" href="'+link(id)+'">'+(photo?'<span class="pdp-alt-media"><img src="'+escape(photo.url)+'" alt="'+escape(photo.alt)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>':'')+'<span class="pdp-alt-copy"><small>'+(id===g.related?"ALTERNATIVE":"RELATED PRODUCT")+'</small><strong>'+escape(other.name)+'</strong><span class="pdp-alt-status">'+state+'</span><span class="pdp-alt-price">$'+other.price+' <span aria-hidden="true">→</span></span></span></a>'}).join("");
  const field=merchandiseFieldNotes[g.slug];
  if(!field)throw Error("Missing merchandise field note: "+g.slug);
  const fieldNote='<section class="merchandise-field" aria-labelledby="merchandise-field-title"><div class="merchandise-field-head"><span>THE HOUSE / FIELD NOTES</span><span>ROOM '+room.no+'</span></div><h2 id="merchandise-field-title">'+escape(field[0])+'</h2><dl><div><dt>01 / Where it belongs</dt><dd>'+escape(field[1])+'</dd></div><div><dt>02 / What to confirm</dt><dd>'+escape(field[2])+'</dd></div></dl><div class="merchandise-field-foot"><span>Placement guidance · not a tested product claim</span><a href="#product-fit">Check fit &amp; specs <span aria-hidden="true">→</span></a></div></section>';
