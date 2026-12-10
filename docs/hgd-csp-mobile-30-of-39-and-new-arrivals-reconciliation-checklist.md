@@ -1,0 +1,79 @@
+# HGD CSP mobile 30/39 and New arrivals original-package reconciliation checklist
+
+December 10 2026. PREP ONLY / HOLD. Parent 65c329127f42dfac12bd3567ea36660e0d847f61 (blob d8f25139437e6704dc729d5dfd605b1c4d584990, 16158 characters) and artifact receipt 887dad60f87f29b3975dad4605028ac0b5a5ca53 (blob 6b2c21696f2d2286d64718268b0efb3688243802, 18863 characters) freshly retrieved at immutable refs; held branch head verified. Governing fallback procedure 408fe121, runtime contract 3d6b3f1b, source-marker provenance eef279e9, header 95708f5d, host decision 1fcb9798 and integrated sequence c8a4a0c5 remain controlling. No build, upload, source patch, CSP/header/cache/edge/access change, promotion, merge, fallback authorization, rollback or production mutation. No original package supplied or fixture/browser execution by Veyr this cycle.
+
+## 1. Runtime progress — floor reported
+
+Jr completed the R25–R30 390px batch, 6/6 PASS, no retries, both CJ hosts 0 sources and 0 requests on every route. Desktop remains 39/39 complete, both CJ hosts zero sources/requests throughout reported scope. Mobile rises from 24/39 to 30/39 PASS; combined route-width coverage 69/78 (88.46%), not complete state or candidate acceptance. Earlier three mobile routes passed on retry per 65c32912; preserve their actual original/retry receipts, no new retries in current batch. No independently repeated browser run or new raw per-route logs here.
+
+| ID | Shop canonical path | 390px | cf.cjdropshipping.com sources/requests | cc-west-usa.oss-accelerate.aliyuncs.com sources/requests |
+|---|---|---|---|---|
+| R25 | /guides/turboduster-air-blower/ | PASS | 0/0 | 0/0 |
+| R26 | /guides/cableclip-cable-organizer/ | PASS | 0/0 | 0/0 |
+| R27 | /guides/brushbox-toothbrush-holder/ | PASS | 0/0 | 0/0 |
+| R28 | /guides/showershelf-bathroom-shelf/ | PASS | 0/0 | 0/0 |
+| R29 | /guides/undersink-pullout-rack/ | PASS | 0/0 | 0/0 |
+| R30 | /guides/moonbeam-scene-projector/ | PASS | 0/0 | 0/0 |
+
+Nine remaining mobile observations. Next batch CozyStep through SoapDish R31–R36, pending, six assigned and three beyond. Pinned remaining route inventory from 3d6b3f1b:
+| ID | Path | Status |
+|---|---|---|
+| R31 | /guides/cozystep-slippers/ | Next batch |
+| R32 | /guides/solarglow-string-lights/ | Next batch |
+| R33 | /guides/sinkhook-wall-rack/ | Next batch |
+| R34 | /guides/spatulaset-silicone-set/ | Next batch |
+| R35 | /guides/doughscraper-cutter-set/ | Next batch |
+| R36 | /guides/soapdish-wall-dish/ | Next batch |
+| R37 | /guides/puckscreen-espresso/ | Beyond batch |
+| R38 | /guides/frothwhisk-milk-frother/ | Beyond batch |
+| R39 | /guides/lintremover-fabric-shaver/ | Beyond batch |
+
+Actual cumulative ledger remains Jr's source of truth; no completion credit for nine outstanding rows. Genspark refreshed matrix to 24/39 delivered as claim, refresh to 30/39 assigned through Jr, verdict pending; no runtime credit or duplicate assignment. Prior closure-readiness checklist delivered. Separate R34–R39 fetch lane last recorded pending; no superseding verdict asserted. Forced fallback NOT RUN, complete runtime OPEN. Neither CJ host cleared. All three allowances retained, including demonstrated AliExpress host ae-pic-a1.aliexpress-media.com. Even 78/78 ordinary zero-CJ route-width observations would not resolve the dynamic route or source-mapped fallback dependency gate.
+
+## 2. Exact original deployment and artifact inventory to recover
+
+Watt owns recovery. Required prior verified identity (887dad60, not a fresh provider query this cycle):
+- Pages project homegadgetdeals, Dec 9 deployment 3bc95cdf-fc92-4e78-8319-c6aa68b29904, immutable URL https://3bc95cdf.homegadgetdeals.pages.dev; creation 2026-12-09T03:21:40.877242Z; ad-hoc upload, empty source commit metadata.
+- Worker pages-worker--25054118-production, deployment 3eaec583-bf16-41d6-942c-e8a09d12f6da, v51 1453c6f9-710a-460e-ac39-9218f2e4813f, compatibility 2026-11-26, flags [], standard, fetch handler. CF_PAGES_URL matches immutable URL; CF_PAGES_COMMIT_SHA empty. Prior provider content reads 404 10007/10092; no new retrieval implied.
+- Source lead 3826201c4cee10deb49e5ba8d32dfae8274f3be1 and x-hgd-release marker are corroboration only. ETag is opaque, not artifact hash. Original bytes remain missing in this cycle.
+
+Checklist A, package provenance (all NOT RUN until actual evidence arrives):
+A01 Watt locates original upload-host output directory, original _worker.js (or actual multipart/module envelope) and route/static manifest, original upload transcript, command, time and provider deployment receipt. No reconstruction or normalization. Preserve raw bytes in authorized private location.
+A02 Record per original file/module/asset exact relative path/name/type, raw byte length, SHA-256, entrypoint, manifest hash and package-level hash where an actual package exists. Record original source checkout SHA, dirty/untracked input evidence, build/asset inputs, toolchain/command from historical records, provenance linking exact bytes to exact Pages/v51 identity. Unknowns stay unknown. Do not equate Git blob SHA-1 and raw SHA-256.
+A03 Independently read recovered original package, compare exact hashes/lengths/inventory to original records and accepted provider metadata, distinguish source and generated output. Map release marker literal and shared x-hgd-release response header with exact generated module/byte offset/function anchor; reconcile edge/routing/cache evidence as eef279e9. Source lead accepted only insofar as actual provenance establishes it.
+A04 Verify actual original route/static dispatch, all handler branches, aliases, manifest inclusions/exclusions, noindex/robots/sitemap semantics, bound services/DBs and actual runtime configuration. Preserve exact original artifact and compare prior known deployment; if different verified bytes/marker or unsupported identity, HOLD and record exact conflict. No blind main build; reconstruction fallback a3dc20a6 unauthorized.
+
+## 3. New arrivals source-to-generated anchor checklist
+
+Independent Git source discovery already performed in 65c32912. These are candidate-source anchors and Git blob identities, NOT proof of deployed anchors or original output. For each row below return original module/file path, raw hash, exact byte or line range and function anchor, matching source Git ref/blob and input hash, original route/binding reachability, exact result MATCH / DIFFER / ABSENT / INCOMPLETE and reviewer evidence. Do not use substring presence alone as proof of reachable behavior.
+
+| ID | Candidate source and immutable anchor | Required original-package reconciliation |
+|---|---|---|
+| NA01 | build-pages.mjs blob 4751e194ec1167df5ed7352a82136257cf726513; integrateArrivals(worker, publication, view), integrateLiveCheckout after catalog integration | Locate actual generated injected code and insertion point; verify historical input/output provenance and entrypoint; inspect all actual transforms, no rebuild. |
+| NA02 | catalog-intake/cj-arrivals.mjs blob a292d7b7bbfe7fecd7ddd1ce7239b5b4d58fabe7 lines 20–30 integrateArrivals | Find actual fetch dispatch for /new-arrivals and /new-arrivals/, ordering relative to generic/static routes, homepage nav/link injection, response contract and any alternate path or edge interception. Prove inclusion/reachability, not just string match. |
+| NA03 | same blob lines 3–7 readArrivals(env), HGD_CATALOG_DB, reviewed_supplier_products, publicListings | Trace actual env binding and read path through accepted generated function to projected records; verify table/field and failure handling from code/authorized metadata, not production record queries. |
+| NA04 | catalog-intake/cj-publication.mjs blob 4f750884679f20e633a17ce2ec678250e9635066 line 8 photo(), lines 21–32 projectVerifiedListing/publicListings | Find exact actual host allowlist and URL validation plus rights, product safety, stock, variant, shipping, freshness and pricing guards; verify projected image field and legitimate reachability for each host independently. Do not weaken guards or infer current record contents. |
+| NA05 | cj-arrivals.mjs lines 9–16 renderArrivals, img src p.image, onerror hiding image and revealing Photo unavailable | Trace actual generated DOM/HTML and source to image network dependency, filtering/pagination, expected error/placeholder behavior, no hidden supplier selection inferred; compare decoded image URLs and effective CSP. |
+| NA06 | cj-arrivals.mjs lines 23–30 route error branches; candidate read failure -> empty array, outer failure -> 503; success no-store/noindex | Verify actual original status/headers/body/error/empty-state contract, noindex and exclusion from original 39 sitemap routes; distinguish missing data from missing capability. No forced production failure. |
+| NA07 | catalog-intake/expand.mjs blob e2a1c26fdf28d7faa15d3b6739782687ab6f7520 lines 21–43, 60–63; index.html blob 1688f25f09a5841627b71104db66ebf908858ded line 1221 hgd-supplier-image-recovery | Trace separate build-time reviewed catalog publication, photos.slice(1) queue merge, homepage fallback selection; compare actual embedded source and original inputs. Do not assume same as dynamic arrivals. |
+| NA08 | pages-release.mjs blob 8363c08980e4e67b9cb6b40ef1110699022b72ce lines 290–304 supportedPhotoEvidence and shared fetch CSP | Verify actual generated source and effective origin/edge policy tokens for both CJ hosts, original allowlist and relevant image paths; check other image loaders, redirects and alternate render paths in complete accepted inventory. |
+| NA09 | catalog-intake/products.json blob b1bb98342d33946d0f8e27110902950b4cf3d2b1; runtime.mjs blob d8fbfa86d6d84674f2abb44f16787ef3bed0bbd3 | Reconcile original actual catalog/build input hashes and generated manifest, raw candidate-source counts (10 C, 1 O, 107 A) and 11 candidate records vs actual emitted/conditional references. Source mentions not published images, live records or requests. |
+| NA10 | cj-live-checkout.mjs blob 5146396493e67d740f24b9fe883046c583b54789 and actual integrated handler; pages-release collect() | Identify separate order/checkout/payment/webhook/measurement paths and any live integration changes to arrivals rendering. Verify isolation boundary only; never call transaction or write endpoints in fallback testing. |
+
+Route inventory acceptance: enumerate original generated handler routes and static manifest entries, compare actual sitemap R01–R39 and both New arrivals aliases; record whether each is present, reachable, redirected, excluded, or gated and exact evidence. Record actual dynamic links from home and any other route, noindex/status/cache behavior, query/filter/pagination and error branches if present. Include extra routes and preview states in dependency ledger only when actual source establishes scope; do not expand original 39 acceptance denominator. If actual generated artifact lacks a route or branch, prove absence across complete handler/manifest/edge route inventory, including equivalent alternate paths, not just absent sitemap or one request. If present, follow all reachable image paths; a currently empty catalog does not negate support for future qualifying records.
+
+## 4. Binding reconciliation — no live data access
+
+Prior 887dad60 binding inventory includes HGD_CATALOG_DB d1 ID 29bfb4f1-6a28-4669-b56b-b401ec98a418, HGD_DB d1 b877b42b-475b-4da6-bd6d-aad494d1395c, HGD_LIVE_ORDERS_DB d1 c4fd333c-4bea-4b94-8db4-ae8d58be0c88, HOME_CATALOG service isx-pay / production / HomeCatalog, and four CF_PAGES metadata bindings. Use actual exact receipt and fresh authorized metadata read as authority; no secret retrieval or production data reads/writes. Specifically tie readArrivals to actual HGD_CATALOG_DB binding name/type/ID and generated handler reference; inventory any actual HOME_CATALOG dependency separately rather than assume service binding supplies images. Record full names/types/IDs or public metadata, exact handler anchors, intended route behavior, actual presence and differences; no live binding copied into fixture. Block measurement/payment/order/service bindings from isolated runtime. Original package/source/binding evidence remains NOT RUN. No real reviewed_supplier_products query, row, order, payment, checkout, webhook or analytics event.
+
+## 5. Closure and isolated branch evidence
+
+HGD-CSP-FALLBACK-MAPPING-001 OPEN, partially advanced by 65c32912. A01–A04 and NA01–NA10 require actual accepted original bytes/provenance, independently reviewed source-to-generated mapping, actual binding and route/asset/catalog inventory and complete applicable branch ledger (including other FB-LEAD-01–06). All actual checks above NOT RUN, no original bytes received. Watt recovers, Veyr reconciles, Jr supplies route/state/width and branch evidence. If the dynamic pathway is present and accepts either host, classify required/reachable potential dependency RETAIN that host; no removal solely because current records or sitemap loads are zero. If verified absent, still reconcile all other branches and runtime before host eligibility. If unverified, HOLD. Neither CJ host cleared by 78/78 zero alone. Record per-host disposition and exact proof, no inference from one host to the other.
+
+HGD-CSP-FALLBACK-ISOLATION-001 OPEN; Watt explicitly authorizes exact disposable fixture scope; Jr proves deny-by-default egress and no live data/payment/measurement bindings, local canary and exact request interception and immutable synthetic fixture hashes. Follow 408fe121, only after mapping/isolation ready. For actual New arrivals branches use source-conforming synthetic reviewed records independently for C and O, negative/rejected records, empty/error catalog fixture and image failure fixture, normal control plus actual failure trigger at desktop 1440x900 and 390x844, query/filter/page states when applicable. Preserve actual projection guards and image/error behavior, no source/header modifications or live supplier calls. Verify requested/final hosts, DOM source counts, attempts/completed/failed/blocked/cancelled, image dimensions, actual placeholder/visible result, console/network and retry/no-write/cleanup evidence. Record expected vs actual route/branch and scope; three total safe attempts maximum (initial plus two retries for transient issues). Unmapped or unsafe -> NOT RUN/INCOMPLETE, reproducible wrong behavior -> FAIL, complete correct branch -> PASS with independent per-host retain disposition. Extra dynamic states outside 39 are extra evidence, not credit to 78 route-width observations.
+
+Forced fallback NOT RUN, complete runtime OPEN. Preserve three allowances. If required dependency appears, RETAIN and reopen contrary absence conclusion; no rollback merely for discovery with retained policy. If authorized future removal causes attributable broken imagery, Watt restores exact last accepted compatible policy/package containing the host, preserving approved privacy/social-image and unrelated changes, verifies restored live behavior at both widths, reopens affected cases. No actual rollback, removal or release.
+
+## 6. Held board (carried forward)
+
+Integrated sequence c8a4a0c5 HELD; HGD-SHOP-V51-ARTIFACT-001 HOLD Watt, a3dc20a6 unauthorized, Bryan privacy pending, HGD-META-IMAGE-001 and HGD-HEADER-CSP-001 open, mapping/isolation open, footer 0/40, metadata 0/39, header 0/39, JSON-LD 0/39 NOT RUN (J metadata subcheck). No candidate; no acceptance credit from progress or mapping documentation. Ah Crap v63 df0946f2 100%, 9247d26e, Jr PASS, Watt AC01–AC06 OPEN, rollback v60 f003128a only never v61/v62. Qira v176 100%, matrix 0/13 O01 Watt, canonical 0/10, parity 82/83, auth 0/11 NOT RUN, legacy export/equivalence Watt, GA4 closed. Reported treasury Dec $395.00, all-time $2,380.99. Board not independently refreshed. No production change.
